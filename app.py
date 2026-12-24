@@ -3,13 +3,14 @@ import os
 import gradio as gr
 
 from src.filters import MEDAL_TYPES, country_choices, filter_data, sport_choices
-from src.tabs import overview
+from src.tabs import overview, world
 
-pending = ["Global & Continental", "Athletes", "Schedule & Venues", "Forecast"]
+pending = ["Athletes", "Schedule & Venues", "Forecast"]
 
 
-def refresh_overview(nocs, sports, medal_types):
-    return overview.update(filter_data(nocs, sports, medal_types), sports)
+def refresh(nocs, sports, medal_types):
+    selection = filter_data(nocs, sports, medal_types)
+    return overview.update(selection, sports) + world.update(selection, nocs)
 
 
 with gr.Blocks(title="Olympic Forecast Engine") as demo:
@@ -22,6 +23,8 @@ with gr.Blocks(title="Olympic Forecast Engine") as demo:
     gr.Markdown("# Olympic Forecast Engine")
     with gr.Tab("Overview"):
         overview_outputs = overview.build()
+    with gr.Tab("Global & Continental"):
+        world_outputs = world.build()
     for name in pending:
         with gr.Tab(name):
             gr.Markdown("Coming soon.")
@@ -29,9 +32,9 @@ with gr.Blocks(title="Olympic Forecast Engine") as demo:
     filters = [country, sport, medal]
     gr.on(
         [demo.load] + [item.change for item in filters],
-        refresh_overview,
+        refresh,
         inputs=filters,
-        outputs=overview_outputs,
+        outputs=overview_outputs + world_outputs,
     )
 
 if __name__ == "__main__":
