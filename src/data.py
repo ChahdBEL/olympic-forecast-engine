@@ -67,6 +67,14 @@ def clean_medals(raw):
     return medals[columns]
 
 
+def clean_medallists(raw):
+    medallists = raw.rename(
+        columns={"country_code": "noc", "discipline": "sport", "code_athlete": "athlete_code"}
+    ).copy()
+    medallists["medal_type"] = medallists["medal_type"].map(MEDAL_NAMES)
+    return medallists[["athlete_code", "noc", "sport", "event", "medal_type"]]
+
+
 def clean_schedule(raw):
     schedule = raw.copy()
     schedule["start_date"] = pd.to_datetime(schedule["start_date"], utc=True).dt.tz_convert("Europe/Paris")
@@ -132,6 +140,7 @@ def build():
     medals = clean_medals(pd.read_csv(PARIS / "medals.csv"))
     schedule = clean_schedule(pd.read_csv(PARIS / "schedules.csv"))
     events = pd.read_csv(PARIS / "events.csv")
+    medallists = clean_medallists(pd.read_csv(PARIS / "medallists.csv"))
     results = pd.read_csv(HISTORY / "Olympic_Athlete_Event_Results.csv")
     panel = pd.concat(
         [history_panel(results), paris_panel(athletes, medals, events)], ignore_index=True
@@ -142,6 +151,7 @@ def build():
         PROCESSED / "athletes.csv", index=False
     )
     medals.to_csv(PROCESSED / "medals.csv", index=False)
+    medallists.to_csv(PROCESSED / "medallists.csv", index=False)
     schedule.to_csv(PROCESSED / "schedule.csv", index=False)
     events.to_csv(PROCESSED / "events.csv", index=False)
     pd.read_csv(PARIS / "venues.csv").to_csv(PROCESSED / "venues.csv", index=False)

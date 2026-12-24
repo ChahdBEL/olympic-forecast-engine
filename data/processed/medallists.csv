@@ -1,0 +1,2316 @@
+athlete_code,noc,sport,event,medal_type
+1903136,BEL,Cycling Road,Men's Individual Time Trial,Gold
+1923520,ITA,Cycling Road,Men's Individual Time Trial,Silver
+1903147,BEL,Cycling Road,Men's Individual Time Trial,Bronze
+1940173,AUS,Cycling Road,Women's Individual Time Trial,Gold
+1912525,GBR,Cycling Road,Women's Individual Time Trial,Silver
+1955079,USA,Cycling Road,Women's Individual Time Trial,Bronze
+1927149,KOR,Fencing,Men's Sabre Individual,Gold
+1937783,TUN,Fencing,Men's Sabre Individual,Silver
+1924595,ITA,Fencing,Men's Sabre Individual,Bronze
+1963262,HKG,Fencing,Women's Épée Individual,Gold
+1916183,FRA,Fencing,Women's Épée Individual,Silver
+1946375,HUN,Fencing,Women's Épée Individual,Bronze
+1935408,KAZ,Judo,Men -60 kg,Gold
+1891304,FRA,Judo,Men -60 kg,Silver
+1896752,JPN,Judo,Men -60 kg,Bronze
+1563544,ESP,Judo,Men -60 kg,Bronze
+1896735,JPN,Judo,Women -48 kg,Gold
+1914467,MGL,Judo,Women -48 kg,Silver
+1891280,FRA,Judo,Women -48 kg,Bronze
+1571911,SWE,Judo,Women -48 kg,Bronze
+1907192,GER,Swimming,Men's 400m Freestyle,Gold
+1946172,AUS,Swimming,Men's 400m Freestyle,Silver
+4654306,KOR,Swimming,Men's 400m Freestyle,Bronze
+1946150,AUS,Swimming,Women's 400m Freestyle,Gold
+1967140,CAN,Swimming,Women's 400m Freestyle,Silver
+1935938,USA,Swimming,Women's 400m Freestyle,Bronze
+1940205,AUS,Canoe Slalom,Women's Kayak Single,Gold
+1942126,POL,Canoe Slalom,Women's Kayak Single,Silver
+1896045,GBR,Canoe Slalom,Women's Kayak Single,Bronze
+1895672,FRA,Cycling Mountain Bike,Women's Cross-country,Gold
+1955070,USA,Cycling Mountain Bike,Women's Cross-country,Silver
+1564023,SWE,Cycling Mountain Bike,Women's Cross-country,Bronze
+1896548,JPN,Fencing,Men's Épée Individual,Gold
+1916194,FRA,Fencing,Men's Épée Individual,Silver
+1936462,EGY,Fencing,Men's Épée Individual,Bronze
+1950611,USA,Fencing,Women's Foil Individual,Gold
+1950643,USA,Fencing,Women's Foil Individual,Silver
+1973213,CAN,Fencing,Women's Foil Individual,Bronze
+1896763,JPN,Judo,Men -66 kg,Gold
+1953840,BRA,Judo,Men -66 kg,Silver
+1935410,KAZ,Judo,Men -66 kg,Bronze
+1561138,MDA,Judo,Men -66 kg,Bronze
+1566997,UZB,Judo,Women -52 kg,Gold
+1550162,KOS,Judo,Women -52 kg,Silver
+1953817,BRA,Judo,Women -52 kg,Bronze
+1891283,FRA,Judo,Women -52 kg,Bronze
+1913907,CHN,Shooting,10m Air Pistol Men,Gold
+1551388,ITA,Shooting,10m Air Pistol Men,Silver
+1551387,ITA,Shooting,10m Air Pistol Men,Bronze
+1893972,KOR,Shooting,10m Air Pistol Women,Gold
+1893930,KOR,Shooting,10m Air Pistol Women,Silver
+1538159,IND,Shooting,10m Air Pistol Women,Bronze
+1902055,JPN,Skateboarding,Women's Street,Gold
+1902069,JPN,Skateboarding,Women's Street,Silver
+1955689,BRA,Skateboarding,Women's Street,Bronze
+1925633,ITA,Swimming,Men's 100m Breaststroke,Gold
+1956469,GBR,Swimming,Men's 100m Breaststroke,Silver
+1935901,USA,Swimming,Men's 100m Breaststroke,Silver
+1909294,FRA,Swimming,Men's 400m Individual Medley,Gold
+1963635,JPN,Swimming,Men's 400m Individual Medley,Silver
+1935903,USA,Swimming,Men's 400m Individual Medley,Bronze
+1935923,USA,Swimming,Women's 100m Butterfly,Gold
+1935998,USA,Swimming,Women's 100m Butterfly,Silver
+1945125,CHN,Swimming,Women's 100m Butterfly,Bronze
+1880479,FRA,Canoe Slalom,Men's Canoe Single,Gold
+1896030,GBR,Canoe Slalom,Men's Canoe Single,Silver
+1961080,SVK,Canoe Slalom,Men's Canoe Single,Bronze
+1912546,GBR,Cycling Mountain Bike,Men's Cross-country,Gold
+1895687,FRA,Cycling Mountain Bike,Men's Cross-country,Silver
+1943604,RSA,Cycling Mountain Bike,Men's Cross-country,Bronze
+1914921,GER,Equestrian,Eventing Individual,Gold
+1940438,AUS,Equestrian,Eventing Individual,Silver
+1970898,GBR,Equestrian,Eventing Individual,Bronze
+1963245,HKG,Fencing,Men's Foil Individual,Gold
+1924289,ITA,Fencing,Men's Foil Individual,Silver
+1950602,USA,Fencing,Men's Foil Individual,Bronze
+1916223,FRA,Fencing,Women's Sabre Individual,Gold
+1916222,FRA,Fencing,Women's Sabre Individual,Silver
+1897644,UKR,Fencing,Women's Sabre Individual,Bronze
+1972337,AZE,Judo,Men -73 kg,Gold
+1891311,FRA,Judo,Men -73 kg,Silver
+1563437,MDA,Judo,Men -73 kg,Bronze
+1896740,JPN,Judo,Men -73 kg,Bronze
+1955526,CAN,Judo,Women -57 kg,Gold
+1928067,KOR,Judo,Women -57 kg,Silver
+1896733,JPN,Judo,Women -57 kg,Bronze
+1891286,FRA,Judo,Women -57 kg,Bronze
+1913899,CHN,Shooting,10m Air Rifle Men,Gold
+1572919,SWE,Shooting,10m Air Rifle Men,Silver
+1888047,CRO,Shooting,10m Air Rifle Men,Bronze
+1893845,KOR,Shooting,10m Air Rifle Women,Gold
+1913945,CHN,Shooting,10m Air Rifle Women,Silver
+1976545,SUI,Shooting,10m Air Rifle Women,Bronze
+1902081,JPN,Skateboarding,Men's Street,Gold
+1944226,USA,Skateboarding,Men's Street,Silver
+1944232,USA,Skateboarding,Men's Street,Bronze
+1925635,ITA,Swimming,Men's 100m Backstroke,Gold
+1945132,CHN,Swimming,Men's 100m Backstroke,Silver
+1935957,USA,Swimming,Men's 100m Backstroke,Bronze
+1543549,ROU,Swimming,Men's 200m Freestyle,Gold
+1903617,GBR,Swimming,Men's 200m Freestyle,Silver
+1935918,USA,Swimming,Men's 200m Freestyle,Bronze
+1962589,RSA,Swimming,Women's 100m Breaststroke,Gold
+1945200,CHN,Swimming,Women's 100m Breaststroke,Silver
+1543304,IRL,Swimming,Women's 100m Breaststroke,Bronze
+1946218,AUS,Swimming,Women's 200m Freestyle,Gold
+1946150,AUS,Swimming,Women's 200m Freestyle,Silver
+1925125,HKG,Swimming,Women's 200m Freestyle,Bronze
+1967140,CAN,Swimming,Women's 400m Individual Medley,Gold
+1935909,USA,Swimming,Women's 400m Individual Medley,Silver
+1936001,USA,Swimming,Women's 400m Individual Medley,Bronze
+1896765,JPN,Judo,Men -81 kg,Gold
+1546651,GEO,Judo,Men -81 kg,Silver
+1928079,KOR,Judo,Men -81 kg,Bronze
+1570561,TJK,Judo,Men -81 kg,Bronze
+1980833,SLO,Judo,Women -63 kg,Gold
+1537287,MEX,Judo,Women -63 kg,Silver
+1891289,FRA,Judo,Women -63 kg,Bronze
+1550167,KOS,Judo,Women -63 kg,Bronze
+1904430,GBR,Shooting,Trap Men,Gold
+1913928,CHN,Shooting,Trap Men,Silver
+1958970,GUA,Shooting,Trap Men,Bronze
+1539969,IRL,Swimming,Men's 800m Freestyle,Gold
+1935902,USA,Swimming,Men's 800m Freestyle,Silver
+1925630,ITA,Swimming,Men's 800m Freestyle,Bronze
+1946198,AUS,Swimming,Women's 100m Backstroke,Gold
+1935984,USA,Swimming,Women's 100m Backstroke,Silver
+1935873,USA,Swimming,Women's 100m Backstroke,Bronze
+1919480,JPN,Artistic Gymnastics,Men's All-Around,Gold
+1918864,CHN,Artistic Gymnastics,Men's All-Around,Silver
+1918860,CHN,Artistic Gymnastics,Men's All-Around,Bronze
+1940205,AUS,Canoe Slalom,Women's Canoe Single,Gold
+1913770,GER,Canoe Slalom,Women's Canoe Single,Silver
+1955132,USA,Canoe Slalom,Women's Canoe Single,Bronze
+1916809,ARG,Cycling BMX Freestyle,Men's Park,Gold
+1912548,GBR,Cycling BMX Freestyle,Men's Park,Silver
+1895685,FRA,Cycling BMX Freestyle,Men's Park,Bronze
+1920569,CHN,Cycling BMX Freestyle,Women's Park,Gold
+1955071,USA,Cycling BMX Freestyle,Women's Park,Silver
+1940118,AUS,Cycling BMX Freestyle,Women's Park,Bronze
+1548817,GEO,Judo,Men -90 kg,Gold
+1896750,JPN,Judo,Men -90 kg,Silver
+1891318,FRA,Judo,Men -90 kg,Bronze
+1961318,GRE,Judo,Men -90 kg,Bronze
+1898499,CRO,Judo,Women -70 kg,Gold
+1563082,GER,Judo,Women -70 kg,Silver
+1566421,AUT,Judo,Women -70 kg,Bronze
+1903248,BEL,Judo,Women -70 kg,Bronze
+1958899,GUA,Shooting,Trap Women,Gold
+1915317,ITA,Shooting,Trap Women,Silver
+1967454,AUS,Shooting,Trap Women,Bronze
+1945148,CHN,Swimming,Men's 100m Freestyle,Gold
+1946200,AUS,Swimming,Men's 100m Freestyle,Silver
+1543549,ROU,Swimming,Men's 100m Freestyle,Bronze
+1909294,FRA,Swimming,Men's 200m Breaststroke,Gold
+1946185,AUS,Swimming,Men's 200m Breaststroke,Silver
+1972545,NED,Swimming,Men's 200m Breaststroke,Bronze
+1909294,FRA,Swimming,Men's 200m Butterfly,Gold
+1905860,HUN,Swimming,Men's 200m Butterfly,Silver
+1967058,CAN,Swimming,Men's 200m Butterfly,Bronze
+1572557,SWE,Swimming,Women's 100m Freestyle,Gold
+1935923,USA,Swimming,Women's 100m Freestyle,Silver
+1925125,HKG,Swimming,Women's 100m Freestyle,Bronze
+1935938,USA,Swimming,Women's 1500m Freestyle,Gold
+1909209,FRA,Swimming,Women's 1500m Freestyle,Silver
+1907171,GER,Swimming,Women's 1500m Freestyle,Bronze
+1904251,GBR,Triathlon,Men's Individual,Gold
+1926549,NZL,Triathlon,Men's Individual,Silver
+1543967,FRA,Triathlon,Men's Individual,Bronze
+1543963,FRA,Triathlon,Women's Individual,Gold
+1976489,SUI,Triathlon,Women's Individual,Silver
+1904244,GBR,Triathlon,Women's Individual,Bronze
+1959861,USA,Artistic Gymnastics,Women's All-Around,Gold
+1953634,BRA,Artistic Gymnastics,Women's All-Around,Silver
+1959866,USA,Artistic Gymnastics,Women's All-Around,Bronze
+1929767,ECU,Athletics,Men's 20km Race Walk,Gold
+1951928,BRA,Athletics,Men's 20km Race Walk,Silver
+1904165,ESP,Athletics,Men's 20km Race Walk,Bronze
+1919002,CHN,Athletics,Women's 20km Race Walk,Gold
+1905369,ESP,Athletics,Women's 20km Race Walk,Silver
+1939791,AUS,Athletics,Women's 20km Race Walk,Bronze
+1550975,ITA,Canoe Slalom,Men's Kayak Single,Gold
+1880464,FRA,Canoe Slalom,Men's Kayak Single,Silver
+1953935,ESP,Canoe Slalom,Men's Kayak Single,Bronze
+1972367,AZE,Judo,Men -100 kg,Gold
+1552370,GEO,Judo,Men -100 kg,Silver
+1892957,ISR,Judo,Men -100 kg,Bronze
+1565754,UZB,Judo,Men -100 kg,Bronze
+1925349,ITA,Judo,Women -78 kg,Gold
+1892794,ISR,Judo,Women -78 kg,Silver
+1891067,CHN,Judo,Women -78 kg,Bronze
+1943504,POR,Judo,Women -78 kg,Bronze
+1913922,CHN,Shooting,50m Rifle 3 Positions Men,Gold
+1555976,UKR,Shooting,50m Rifle 3 Positions Men,Silver
+1538084,IND,Shooting,50m Rifle 3 Positions Men,Bronze
+1904977,HUN,Swimming,Men's 200m Backstroke,Gold
+1954557,GRE,Swimming,Men's 200m Backstroke,Silver
+1977754,SUI,Swimming,Men's 200m Backstroke,Bronze
+1935895,USA,Swimming,Women's 200m Breaststroke,Gold
+1962589,RSA,Swimming,Women's 200m Breaststroke,Silver
+1972525,NED,Swimming,Women's 200m Breaststroke,Bronze
+1967140,CAN,Swimming,Women's 200m Butterfly,Gold
+1935984,USA,Swimming,Women's 200m Butterfly,Silver
+1945125,CHN,Swimming,Women's 200m Butterfly,Bronze
+1970827,UGA,Athletics,"Men's 10,000m",Gold
+1536998,ETH,Athletics,"Men's 10,000m",Silver
+1960959,USA,Athletics,"Men's 10,000m",Bronze
+1895661,FRA,Cycling BMX Racing,Men,Gold
+1895640,FRA,Cycling BMX Racing,Men,Silver
+1895700,FRA,Cycling BMX Racing,Men,Bronze
+1940127,AUS,Cycling BMX Racing,Women,Gold
+1969181,NED,Cycling BMX Racing,Women,Silver
+1976480,SUI,Cycling BMX Racing,Women,Bronze
+1891323,FRA,Judo,Men +100 kg,Gold
+1928072,KOR,Judo,Men +100 kg,Silver
+1567512,TJK,Judo,Men +100 kg,Bronze
+1566931,UZB,Judo,Men +100 kg,Bronze
+1953777,BRA,Judo,Women +78 kg,Gold
+1892796,ISR,Judo,Women +78 kg,Silver
+1928070,KOR,Judo,Women +78 kg,Bronze
+1891300,FRA,Judo,Women +78 kg,Bronze
+1977709,SUI,Shooting,50m Rifle 3 Positions Women,Gold
+1944373,USA,Shooting,50m Rifle 3 Positions Women,Silver
+1913972,CHN,Shooting,50m Rifle 3 Positions Women,Bronze
+1909294,FRA,Swimming,Men's 200m Individual Medley,Gold
+1903621,GBR,Swimming,Men's 200m Individual Medley,Silver
+1945186,CHN,Swimming,Men's 200m Individual Medley,Bronze
+1946161,AUS,Swimming,Men's 50m Freestyle,Gold
+1903616,GBR,Swimming,Men's 50m Freestyle,Silver
+1909292,FRA,Swimming,Men's 50m Freestyle,Bronze
+1946198,AUS,Swimming,Women's 200m Backstroke,Gold
+1935984,USA,Swimming,Women's 200m Backstroke,Silver
+1967104,CAN,Swimming,Women's 200m Backstroke,Bronze
+1931815,POL,Tennis,Women's Singles,Bronze
+1937347,AIN,Trampoline Gymnastics,Men,Gold
+1918790,CHN,Trampoline Gymnastics,Men,Silver
+1918789,CHN,Trampoline Gymnastics,Men,Bronze
+1904745,GBR,Trampoline Gymnastics,Women,Gold
+1938437,AIN,Trampoline Gymnastics,Women,Silver
+1973102,CAN,Trampoline Gymnastics,Women,Bronze
+1902147,KOR,Archery,Women's Individual,Gold
+1902148,KOR,Archery,Women's Individual,Silver
+1541265,FRA,Archery,Women's Individual,Bronze
+1975874,PHI,Artistic Gymnastics,Men's Floor Exercise,Gold
+1908195,ISR,Artistic Gymnastics,Men's Floor Exercise,Silver
+1904741,GBR,Artistic Gymnastics,Men's Floor Exercise,Bronze
+1539986,IRL,Artistic Gymnastics,Men's Pommel Horse,Gold
+1931577,KAZ,Artistic Gymnastics,Men's Pommel Horse,Silver
+1959865,USA,Artistic Gymnastics,Men's Pommel Horse,Bronze
+1959861,USA,Artistic Gymnastics,Women's Vault,Gold
+1953634,BRA,Artistic Gymnastics,Women's Vault,Silver
+1959819,USA,Artistic Gymnastics,Women's Vault,Bronze
+1878353,NOR,Athletics,Men's Decathlon,Gold
+1920180,GER,Athletics,Men's Decathlon,Silver
+1573388,GRN,Athletics,Men's Decathlon,Bronze
+1960688,USA,Athletics,Men's Shot Put,Gold
+1965246,USA,Athletics,Men's Shot Put,Silver
+1564189,JAM,Athletics,Men's Shot Put,Bronze
+1537325,LCA,Athletics,Women's 100m,Gold
+1960181,USA,Athletics,Women's 100m,Silver
+1961011,USA,Athletics,Women's 100m,Bronze
+1908333,DMA,Athletics,Women's Triple Jump,Gold
+1536885,JAM,Athletics,Women's Triple Jump,Silver
+1965250,USA,Athletics,Women's Triple Jump,Bronze
+1887970,TPE,Boxing,Women's 60kg,Bronze
+1952540,BRA,Boxing,Women's 60kg,Bronze
+1903136,BEL,Cycling Road,Men's Road Race,Gold
+1895699,FRA,Cycling Road,Men's Road Race,Silver
+1895694,FRA,Cycling Road,Men's Road Race,Bronze
+1906515,GER,Rowing,Men's Single Sculls,Gold
+1538160,AIN,Rowing,Men's Single Sculls,Silver
+1965599,NED,Rowing,Men's Single Sculls,Bronze
+1965558,NED,Rowing,Women's Single Sculls,Gold
+1927027,NZL,Rowing,Women's Single Sculls,Silver
+1941956,LTU,Rowing,Women's Single Sculls,Bronze
+1927680,ISR,Sailing,Men's Windsurfing,Gold
+1945982,AUS,Sailing,Men's Windsurfing,Silver
+1970505,NED,Sailing,Men's Windsurfing,Bronze
+1899653,ITA,Sailing,Women's Windsurfing,Gold
+1927733,ISR,Sailing,Women's Windsurfing,Silver
+1899748,GBR,Sailing,Women's Windsurfing,Bronze
+1893995,KOR,Shooting,25m Pistol Women,Gold
+1888429,FRA,Shooting,25m Pistol Women,Silver
+1899493,HUN,Shooting,25m Pistol Women,Bronze
+1944354,USA,Shooting,Skeet Men,Gold
+1944385,USA,Shooting,Skeet Men,Silver
+1569852,TPE,Shooting,Skeet Men,Bronze
+1905860,HUN,Swimming,Men's 100m Butterfly,Gold
+1967069,CAN,Swimming,Men's 100m Butterfly,Silver
+1967058,CAN,Swimming,Men's 100m Butterfly,Bronze
+1967140,CAN,Swimming,Women's 200m Individual Medley,Gold
+1935895,USA,Swimming,Women's 200m Individual Medley,Silver
+1946198,AUS,Swimming,Women's 200m Individual Medley,Bronze
+1935938,USA,Swimming,Women's 800m Freestyle,Gold
+1946150,AUS,Swimming,Women's 800m Freestyle,Silver
+1935943,USA,Swimming,Women's 800m Freestyle,Bronze
+1902307,CHN,Table Tennis,Women's Singles,Gold
+1902313,CHN,Table Tennis,Women's Singles,Silver
+1931100,JPN,Table Tennis,Women's Singles,Bronze
+1562400,ITA,Tennis,Men's Singles,Bronze
+1927709,CHN,Tennis,Women's Singles,Gold
+1554972,CRO,Tennis,Women's Singles,Silver
+1902135,KOR,Archery,Men's Individual,Gold
+1955595,USA,Archery,Men's Individual,Silver
+1902144,KOR,Archery,Men's Individual,Bronze
+1918856,CHN,Artistic Gymnastics,Men's Rings,Gold
+1918865,CHN,Artistic Gymnastics,Men's Rings,Silver
+1961314,GRE,Artistic Gymnastics,Men's Rings,Bronze
+1975874,PHI,Artistic Gymnastics,Men's Vault,Gold
+1915828,ARM,Artistic Gymnastics,Men's Vault,Silver
+1904740,GBR,Artistic Gymnastics,Men's Vault,Bronze
+1545688,ALG,Artistic Gymnastics,Women's Uneven Bars,Gold
+1918872,CHN,Artistic Gymnastics,Women's Uneven Bars,Silver
+1959866,USA,Artistic Gymnastics,Women's Uneven Bars,Bronze
+1960173,USA,Athletics,Men's 100m,Gold
+1980161,JAM,Athletics,Men's 100m,Silver
+1960958,USA,Athletics,Men's 100m,Bronze
+1974151,CAN,Athletics,Men's Hammer Throw,Gold
+1916814,HUN,Athletics,Men's Hammer Throw,Silver
+1571563,UKR,Athletics,Men's Hammer Throw,Bronze
+1571559,UKR,Athletics,Women's High Jump,Gold
+1939838,AUS,Athletics,Women's High Jump,Silver
+1571577,UKR,Athletics,Women's High Jump,Bronze
+1939763,AUS,Athletics,Women's High Jump,Bronze
+1926315,INA,Badminton,Women's Singles,Bronze
+1908817,DOM,Boxing,Men's 51kg,Bronze
+1892464,CPV,Boxing,Men's 51kg,Bronze
+1972293,CAN,Boxing,Men's 63.5kg,Bronze
+1550184,GEO,Boxing,Men's 63.5kg,Bronze
+1943368,DOM,Boxing,Men's 80kg,Bronze
+1555548,CUB,Boxing,Men's 80kg,Bronze
+1934790,ESP,Boxing,Men's 92kg,Bronze
+1909011,TJK,Boxing,Men's 92kg,Bronze
+1980125,PRK,Boxing,Women's 54kg,Bronze
+1891890,KOR,Boxing,Women's 54kg,Bronze
+1955081,USA,Cycling Road,Women's Road Race,Gold
+1969165,NED,Cycling Road,Women's Road Race,Silver
+1903120,BEL,Cycling Road,Women's Road Race,Bronze
+1914905,GER,Equestrian,Dressage Individual,Gold
+1914909,GER,Equestrian,Dressage Individual,Silver
+1970905,GBR,Equestrian,Dressage Individual,Bronze
+1951724,USA,Golf,Men's Individual Stroke Play,Gold
+1923629,GBR,Golf,Men's Individual Stroke Play,Silver
+1961406,JPN,Golf,Men's Individual Stroke Play,Bronze
+1937878,CHI,Shooting,Skeet Women,Gold
+1977402,GBR,Shooting,Skeet Women,Silver
+1944397,USA,Shooting,Skeet Women,Bronze
+1935902,USA,Swimming,Men's 1500m Freestyle,Gold
+1925630,ITA,Swimming,Men's 1500m Freestyle,Silver
+1539969,IRL,Swimming,Men's 1500m Freestyle,Bronze
+1572557,SWE,Swimming,Women's 50m Freestyle,Gold
+1946212,AUS,Swimming,Women's 50m Freestyle,Silver
+1945125,CHN,Swimming,Women's 50m Freestyle,Bronze
+1902295,CHN,Table Tennis,Men's Singles,Gold
+1563390,SWE,Table Tennis,Men's Singles,Silver
+1889177,FRA,Table Tennis,Men's Singles,Bronze
+1956398,SRB,Tennis,Men's Singles,Gold
+1563682,ESP,Tennis,Men's Singles,Silver
+1919480,JPN,Artistic Gymnastics,Men's Horizontal Bar,Gold
+1935685,COL,Artistic Gymnastics,Men's Horizontal Bar,Silver
+1918864,CHN,Artistic Gymnastics,Men's Horizontal Bar,Bronze
+1878037,TPE,Artistic Gymnastics,Men's Horizontal Bar,Bronze
+1918865,CHN,Artistic Gymnastics,Men's Parallel Bars,Gold
+1897555,UKR,Artistic Gymnastics,Men's Parallel Bars,Silver
+1919480,JPN,Artistic Gymnastics,Men's Parallel Bars,Bronze
+1551061,ITA,Artistic Gymnastics,Women's Balance Beam,Gold
+1918881,CHN,Artistic Gymnastics,Women's Balance Beam,Silver
+1560762,ITA,Artistic Gymnastics,Women's Balance Beam,Bronze
+1953634,BRA,Artistic Gymnastics,Women's Floor Exercise,Gold
+1959861,USA,Artistic Gymnastics,Women's Floor Exercise,Silver
+1550170,ROU,Artistic Gymnastics,Women's Floor Exercise,Bronze
+1569203,SWE,Athletics,Men's Pole Vault,Gold
+1960178,USA,Athletics,Men's Pole Vault,Silver
+1961218,GRE,Athletics,Men's Pole Vault,Bronze
+1910560,KEN,Athletics,Women's 5000m,Gold
+1910451,KEN,Athletics,Women's 5000m,Silver
+1972105,NED,Athletics,Women's 5000m,Bronze
+1924429,GBR,Athletics,Women's 800m,Gold
+1536498,ETH,Athletics,Women's 800m,Silver
+1928047,KEN,Athletics,Women's 800m,Bronze
+1960721,USA,Athletics,Women's Discus Throw,Gold
+1919067,CHN,Athletics,Women's Discus Throw,Silver
+1922205,CRO,Athletics,Women's Discus Throw,Bronze
+1888993,DEN,Badminton,Men's Singles,Gold
+1926294,THA,Badminton,Men's Singles,Silver
+1566617,MAS,Badminton,Men's Singles,Bronze
+1891498,KOR,Badminton,Women's Singles,Gold
+1913436,CHN,Badminton,Women's Singles,Silver
+1945386,NZL,Canoe Slalom,Men's Kayak Cross,Gold
+1896032,GBR,Canoe Slalom,Men's Kayak Cross,Silver
+1913780,GER,Canoe Slalom,Men's Kayak Cross,Bronze
+1940209,AUS,Canoe Slalom,Women's Kayak Cross,Gold
+1880483,FRA,Canoe Slalom,Women's Kayak Cross,Silver
+1896045,GBR,Canoe Slalom,Women's Kayak Cross,Bronze
+1913913,CHN,Shooting,25m Rapid Fire Pistol Men,Gold
+1893852,KOR,Shooting,25m Rapid Fire Pistol Men,Silver
+1913919,CHN,Shooting,25m Rapid Fire Pistol Men,Bronze
+1567361,FRA,Surfing,Men,Gold
+1946129,AUS,Surfing,Men,Silver
+1955778,BRA,Surfing,Men,Bronze
+1943206,USA,Surfing,Women,Gold
+1955783,BRA,Surfing,Women,Silver
+1567359,FRA,Surfing,Women,Bronze
+1960933,USA,Athletics,Men's 1500m,Gold
+1924440,GBR,Athletics,Men's 1500m,Silver
+1965327,USA,Athletics,Men's 1500m,Bronze
+1961246,GRE,Athletics,Men's Long Jump,Gold
+1938899,JAM,Athletics,Men's Long Jump,Silver
+1552378,ITA,Athletics,Men's Long Jump,Bronze
+1965868,USA,Athletics,Women's 200m,Gold
+1537325,LCA,Athletics,Women's 200m,Silver
+1960588,USA,Athletics,Women's 200m,Bronze
+1926102,BRN,Athletics,Women's 3000m Steeplechase,Gold
+1971686,UGA,Athletics,Women's 3000m Steeplechase,Silver
+1910453,KEN,Athletics,Women's 3000m Steeplechase,Bronze
+1974290,CAN,Athletics,Women's Hammer Throw,Gold
+1960899,USA,Athletics,Women's Hammer Throw,Silver
+1919077,CHN,Athletics,Women's Hammer Throw,Bronze
+1955645,USA,Boxing,Men's 71kg,Bronze
+1912009,GBR,Boxing,Men's 71kg,Bronze
+1931331,KAZ,Boxing,Women's 50kg,Bronze
+1979870,PHI,Boxing,Women's 50kg,Bronze
+1555098,IRL,Boxing,Women's 60kg,Gold
+1926828,CHN,Boxing,Women's 60kg,Silver
+1898283,THA,Boxing,Women's 66kg,Bronze
+1887975,TPE,Boxing,Women's 66kg,Bronze
+1901545,CHN,Diving,Women's 10m Platform,Gold
+1901544,CHN,Diving,Women's 10m Platform,Silver
+1980115,PRK,Diving,Women's 10m Platform,Bronze
+1914912,GER,Equestrian,Jumping Individual,Gold
+1976553,SUI,Equestrian,Jumping Individual,Silver
+1976879,NED,Equestrian,Jumping Individual,Bronze
+1946064,AUS,Skateboarding,Women's Park,Gold
+1902075,JPN,Skateboarding,Women's Park,Silver
+1544123,GBR,Skateboarding,Women's Park,Bronze
+1571506,CUB,Wrestling,Men's Greco-Roman 130kg,Gold
+1935199,CHI,Wrestling,Men's Greco-Roman 130kg,Silver
+1544882,IRI,Wrestling,Men's Greco-Roman 130kg,Bronze
+1919983,CHN,Wrestling,Men's Greco-Roman 130kg,Bronze
+1939713,JPN,Wrestling,Men's Greco-Roman 60kg,Gold
+1919973,CHN,Wrestling,Men's Greco-Roman 60kg,Silver
+1566631,KGZ,Wrestling,Men's Greco-Roman 60kg,Bronze
+1980153,PRK,Wrestling,Men's Greco-Roman 60kg,Bronze
+1955304,USA,Wrestling,Women's Freestyle 68kg,Gold
+1568241,KGZ,Wrestling,Women's Freestyle 68kg,Silver
+1570415,TUR,Wrestling,Women's Freestyle 68kg,Bronze
+1939709,JPN,Wrestling,Women's Freestyle 68kg,Bronze
+1555372,MAR,Athletics,Men's 3000m Steeplechase,Gold
+1965896,USA,Athletics,Men's 3000m Steeplechase,Silver
+1910445,KEN,Athletics,Men's 3000m Steeplechase,Bronze
+1960177,USA,Athletics,Men's 400m,Gold
+1924430,GBR,Athletics,Men's 400m,Silver
+1937531,ZAM,Athletics,Men's 400m,Bronze
+1912322,JAM,Athletics,Men's Discus Throw,Gold
+1922593,LTU,Athletics,Men's Discus Throw,Silver
+1939824,AUS,Athletics,Men's Discus Throw,Bronze
+1939839,AUS,Athletics,Women's Pole Vault,Gold
+1965268,USA,Athletics,Women's Pole Vault,Silver
+1974216,CAN,Athletics,Women's Pole Vault,Bronze
+1895903,GER,Boxing,Men's +92kg,Bronze
+1879120,FRA,Boxing,Men's +92kg,Bronze
+1555537,CUB,Boxing,Men's 63.5kg,Gold
+1879111,FRA,Boxing,Men's 63.5kg,Silver
+1564362,UKR,Boxing,Men's 80kg,Gold
+1932824,KAZ,Boxing,Men's 80kg,Silver
+1568204,TUR,Boxing,Women's 57kg,Bronze
+1979904,PHI,Boxing,Women's 57kg,Bronze
+1945990,AUS,Sailing,Men's Dinghy,Gold
+1905347,CYP,Sailing,Men's Dinghy,Silver
+1944316,PER,Sailing,Men's Dinghy,Bronze
+1970500,NED,Sailing,Women's Dinghy,Gold
+1895121,DEN,Sailing,Women's Dinghy,Silver
+1878602,NOR,Sailing,Women's Dinghy,Bronze
+1946074,AUS,Skateboarding,Men's Park,Gold
+1944247,USA,Skateboarding,Men's Park,Silver
+1955669,BRA,Skateboarding,Men's Park,Bronze
+1563327,POL,Sport Climbing,Women's Speed,Gold
+1913702,CHN,Sport Climbing,Women's Speed,Silver
+1563321,POL,Sport Climbing,Women's Speed,Bronze
+1904040,KOR,Taekwondo,Men -58kg,Gold
+1946883,AZE,Taekwondo,Men -58kg,Silver
+1893274,FRA,Taekwondo,Men -58kg,Bronze
+1947736,TUN,Taekwondo,Men -58kg,Bronze
+1902841,THA,Taekwondo,Women -49kg,Gold
+1910372,CHN,Taekwondo,Women -49kg,Silver
+1536064,IRI,Taekwondo,Women -49kg,Bronze
+1569986,CRO,Taekwondo,Women -49kg,Bronze
+1918372,CHN,Weightlifting,Men's 61kg,Gold
+1898059,THA,Weightlifting,Men's 61kg,Silver
+1917153,USA,Weightlifting,Men's 61kg,Bronze
+1918377,CHN,Weightlifting,Women's 49kg,Gold
+1550148,ROU,Weightlifting,Women's 49kg,Silver
+1898024,THA,Weightlifting,Women's 49kg,Bronze
+1939692,JPN,Wrestling,Men's Greco-Roman 77kg,Gold
+1958652,KAZ,Wrestling,Men's Greco-Roman 77kg,Silver
+1532873,ARM,Wrestling,Men's Greco-Roman 77kg,Bronze
+1566627,KGZ,Wrestling,Men's Greco-Roman 77kg,Bronze
+1544897,IRI,Wrestling,Men's Greco-Roman 97kg,Gold
+1532872,ARM,Wrestling,Men's Greco-Roman 97kg,Silver
+1571504,CUB,Wrestling,Men's Greco-Roman 97kg,Bronze
+1566601,KGZ,Wrestling,Men's Greco-Roman 97kg,Bronze
+1955373,USA,Wrestling,Women's Freestyle 50kg,Gold
+1571747,CUB,Wrestling,Women's Freestyle 50kg,Silver
+1939712,JPN,Wrestling,Women's Freestyle 50kg,Bronze
+1920000,CHN,Wrestling,Women's Freestyle 50kg,Bronze
+1960961,USA,Athletics,Men's 110m Hurdles,Gold
+1965223,USA,Athletics,Men's 110m Hurdles,Silver
+1901251,JAM,Athletics,Men's 110m Hurdles,Bronze
+1936983,BOT,Athletics,Men's 200m,Gold
+1960659,USA,Athletics,Men's 200m,Silver
+1960173,USA,Athletics,Men's 200m,Bronze
+1878563,PAK,Athletics,Men's Javelin Throw,Gold
+1550250,IND,Athletics,Men's Javelin Throw,Silver
+1573418,GRN,Athletics,Men's Javelin Throw,Bronze
+1965308,USA,Athletics,Women's 400m Hurdles,Gold
+1960581,USA,Athletics,Women's 400m Hurdles,Silver
+1972078,NED,Athletics,Women's 400m Hurdles,Bronze
+1960711,USA,Athletics,Women's Long Jump,Gold
+1920175,GER,Athletics,Women's Long Jump,Silver
+1965250,USA,Athletics,Women's Long Jump,Bronze
+1556045,UZB,Boxing,Men's 51kg,Gold
+1879110,FRA,Boxing,Men's 51kg,Silver
+1940136,AUS,Boxing,Men's 57kg,Bronze
+1555185,BUL,Boxing,Men's 57kg,Bronze
+1926832,CHN,Boxing,Women's 54kg,Gold
+1568186,TUR,Boxing,Women's 54kg,Silver
+1940134,AUS,Boxing,Women's 75kg,Bronze
+1894537,EOR,Boxing,Women's 75kg,Bronze
+1895717,FRA,Cycling Track,Men's Omnium,Gold
+1933816,POR,Cycling Track,Men's Omnium,Silver
+1915370,BEL,Cycling Track,Men's Omnium,Bronze
+1945040,NZL,Cycling Track,Women's Keirin,Gold
+1969180,NED,Cycling Track,Women's Keirin,Silver
+1912522,GBR,Cycling Track,Women's Keirin,Bronze
+1901550,CHN,Diving,Men's 3m Springboard,Gold
+1901549,CHN,Diving,Men's 3m Springboard,Silver
+1535349,MEX,Diving,Men's 3m Springboard,Bronze
+1972515,NED,Marathon Swimming,Women's 10km,Gold
+1945588,AUS,Marathon Swimming,Women's 10km,Silver
+1925804,ITA,Marathon Swimming,Women's 10km,Bronze
+1899728,GBR,Sailing,Women's Kite,Gold
+1559512,FRA,Sailing,Women's Kite,Silver
+1970517,NED,Sailing,Women's Kite,Bronze
+1940329,INA,Sport Climbing,Men's Speed,Gold
+1913699,CHN,Sport Climbing,Men's Speed,Silver
+1950309,USA,Sport Climbing,Men's Speed,Bronze
+1887714,UZB,Taekwondo,Men -68kg,Gold
+1537401,JOR,Taekwondo,Men -68kg,Silver
+1910367,CHN,Taekwondo,Men -68kg,Bronze
+1955815,BRA,Taekwondo,Men -68kg,Bronze
+1904038,KOR,Taekwondo,Women -57kg,Gold
+1536067,IRI,Taekwondo,Women -57kg,Silver
+1966505,CAN,Taekwondo,Women -57kg,Bronze
+2493835,BUL,Taekwondo,Women -57kg,Bronze
+1941786,INA,Weightlifting,Men's 73kg,Gold
+1898067,THA,Weightlifting,Men's 73kg,Silver
+1902787,BUL,Weightlifting,Men's 73kg,Bronze
+1918379,CHN,Weightlifting,Women's 59kg,Gold
+1965815,CAN,Weightlifting,Women's 59kg,Silver
+1569563,TPE,Weightlifting,Women's 59kg,Bronze
+1544928,IRI,Wrestling,Men's Greco-Roman 67kg,Gold
+1550119,UKR,Wrestling,Men's Greco-Roman 67kg,Silver
+1981760,AZE,Wrestling,Men's Greco-Roman 67kg,Bronze
+1571498,CUB,Wrestling,Men's Greco-Roman 67kg,Bronze
+1559471,BUL,Wrestling,Men's Greco-Roman 87kg,Gold
+1544880,IRI,Wrestling,Men's Greco-Roman 87kg,Silver
+1550116,UKR,Wrestling,Men's Greco-Roman 87kg,Bronze
+1879518,DEN,Wrestling,Men's Greco-Roman 87kg,Bronze
+1939711,JPN,Wrestling,Women's Freestyle 53kg,Gold
+1960228,ECU,Wrestling,Women's Freestyle 53kg,Silver
+1980149,PRK,Wrestling,Women's Freestyle 53kg,Bronze
+1920006,CHN,Wrestling,Women's Freestyle 53kg,Bronze
+1960684,USA,Athletics,Men's 400m Hurdles,Gold
+1894095,NOR,Athletics,Men's 400m Hurdles,Silver
+1951913,BRA,Athletics,Men's 400m Hurdles,Bronze
+1904099,ESP,Athletics,Men's Triple Jump,Gold
+1938792,POR,Athletics,Men's Triple Jump,Silver
+1552375,ITA,Athletics,Men's Triple Jump,Bronze
+1910560,KEN,Athletics,"Women's 10,000m",Gold
+1552305,ITA,Athletics,"Women's 10,000m",Silver
+1972105,NED,Athletics,"Women's 10,000m",Bronze
+1899666,DOM,Athletics,Women's 400m,Gold
+1915338,BRN,Athletics,Women's 400m,Silver
+1573098,POL,Athletics,Women's 400m,Bronze
+1920183,GER,Athletics,Women's Shot Put,Gold
+1926695,NZL,Athletics,Women's Shot Put,Silver
+1919065,CHN,Athletics,Women's Shot Put,Bronze
+1556797,UZB,Boxing,Men's 71kg,Gold
+1535187,MEX,Boxing,Men's 71kg,Silver
+1556860,UZB,Boxing,Men's 92kg,Gold
+1972343,AZE,Boxing,Men's 92kg,Silver
+1926833,CHN,Boxing,Women's 50kg,Gold
+1568182,TUR,Boxing,Women's 50kg,Silver
+1540353,ALG,Boxing,Women's 66kg,Gold
+1926827,CHN,Boxing,Women's 66kg,Silver
+1953038,JPN,Breaking,B-Girls,Gold
+1924559,LTU,Breaking,B-Girls,Silver
+1909907,CHN,Breaking,B-Girls,Bronze
+1878716,CZE,Canoe Sprint,Men's Canoe Single 1000m,Gold
+1952595,BRA,Canoe Sprint,Men's Canoe Single 1000m,Silver
+1550295,MDA,Canoe Sprint,Men's Canoe Single 1000m,Bronze
+1969182,NED,Cycling Track,Men's Sprint,Gold
+1940263,AUS,Cycling Track,Men's Sprint,Silver
+1912515,GBR,Cycling Track,Men's Sprint,Bronze
+1901538,CHN,Diving,Women's 3m Springboard,Gold
+1940414,AUS,Diving,Women's 3m Springboard,Silver
+1901539,CHN,Diving,Women's 3m Springboard,Bronze
+1909030,HUN,Marathon Swimming,Men's 10km,Gold
+1907234,GER,Marathon Swimming,Men's 10km,Silver
+1902450,HUN,Marathon Swimming,Men's 10km,Bronze
+1566437,AUT,Sailing,Men's Kite,Gold
+1981549,SLO,Sailing,Men's Kite,Silver
+1535852,SGP,Sailing,Men's Kite,Bronze
+1544218,GBR,Sport Climbing,Men's Boulder & Lead,Gold
+1892022,JPN,Sport Climbing,Men's Boulder & Lead,Silver
+1560677,AUT,Sport Climbing,Men's Boulder & Lead,Bronze
+1947737,TUN,Taekwondo,Men -80kg,Gold
+1536058,IRI,Taekwondo,Men -80kg,Silver
+1929685,ITA,Taekwondo,Men -80kg,Bronze
+1914832,DEN,Taekwondo,Men -80kg,Bronze
+1572318,HUN,Taekwondo,Women -67kg,Gold
+1956372,SRB,Taekwondo,Women -67kg,Silver
+1930773,USA,Taekwondo,Women -67kg,Bronze
+1903284,BEL,Taekwondo,Women -67kg,Bronze
+1903011,BUL,Weightlifting,Men's 89kg,Gold
+1543506,COL,Weightlifting,Men's 89kg,Silver
+1568724,ITA,Weightlifting,Men's 89kg,Bronze
+1917154,USA,Weightlifting,Women's 71kg,Gold
+1543509,COL,Weightlifting,Women's 71kg,Silver
+1940300,ECU,Weightlifting,Women's 71kg,Bronze
+1939714,JPN,Wrestling,Men's Freestyle 57kg,Gold
+1955415,USA,Wrestling,Men's Freestyle 57kg,Silver
+1931496,IND,Wrestling,Men's Freestyle 57kg,Bronze
+1562157,UZB,Wrestling,Men's Freestyle 57kg,Bronze
+1556873,BUL,Wrestling,Men's Freestyle 86kg,Gold
+1544803,IRI,Wrestling,Men's Freestyle 86kg,Silver
+1955300,USA,Wrestling,Men's Freestyle 86kg,Bronze
+1963800,GRE,Wrestling,Men's Freestyle 86kg,Bronze
+1939710,JPN,Wrestling,Women's Freestyle 57kg,Gold
+1572203,MDA,Wrestling,Women's Freestyle 57kg,Silver
+1955426,USA,Wrestling,Women's Freestyle 57kg,Bronze
+1920010,CHN,Wrestling,Women's Freestyle 57kg,Bronze
+1898250,NOR,Athletics,Men's 5000m,Gold
+1963077,KEN,Athletics,Men's 5000m,Silver
+1960959,USA,Athletics,Men's 5000m,Bronze
+1910412,KEN,Athletics,Men's 800m,Gold
+1974048,CAN,Athletics,Men's 800m,Silver
+1963520,ALG,Athletics,Men's 800m,Bronze
+1926713,NZL,Athletics,Men's High Jump,Gold
+1965306,USA,Athletics,Men's High Jump,Silver
+1566681,QAT,Athletics,Men's High Jump,Bronze
+1901284,ETH,Athletics,Men's Marathon,Gold
+1942753,BEL,Athletics,Men's Marathon,Silver
+1910555,KEN,Athletics,Men's Marathon,Bronze
+1960169,USA,Athletics,Women's 100m Hurdles,Gold
+1911932,FRA,Athletics,Women's 100m Hurdles,Silver
+1537183,PUR,Athletics,Women's 100m Hurdles,Bronze
+1910451,KEN,Athletics,Women's 1500m,Gold
+1939795,AUS,Athletics,Women's 1500m,Silver
+1956840,GBR,Athletics,Women's 1500m,Bronze
+1919914,JPN,Athletics,Women's Javelin Throw,Gold
+1981085,RSA,Athletics,Women's Javelin Throw,Silver
+1892137,CZE,Athletics,Women's Javelin Throw,Bronze
+1556869,UZB,Boxing,Men's +92kg,Gold
+1934775,ESP,Boxing,Men's +92kg,Silver
+1556049,UZB,Boxing,Men's 57kg,Gold
+1878687,KGZ,Boxing,Men's 57kg,Silver
+1887963,TPE,Boxing,Women's 57kg,Gold
+1568655,POL,Boxing,Women's 57kg,Silver
+1926826,CHN,Boxing,Women's 75kg,Gold
+1965679,PAN,Boxing,Women's 75kg,Silver
+1958888,CAN,Breaking,B-Boys,Gold
+1880191,FRA,Breaking,B-Boys,Silver
+1955590,USA,Breaking,B-Boys,Bronze
+1878715,CZE,Canoe Sprint,Men's Kayak Single 1000m,Gold
+1570863,HUN,Canoe Sprint,Men's Kayak Single 1000m,Silver
+1569972,HUN,Canoe Sprint,Men's Kayak Single 1000m,Bronze
+1964547,CAN,Canoe Sprint,Women's Canoe Single 200m,Gold
+1955126,USA,Canoe Sprint,Women's Canoe Single 200m,Silver
+1564506,CUB,Canoe Sprint,Women's Canoe Single 200m,Bronze
+1945383,NZL,Canoe Sprint,Women's Kayak Single 500m,Gold
+1568350,HUN,Canoe Sprint,Women's Kayak Single 500m,Silver
+1892423,DEN,Canoe Sprint,Women's Kayak Single 500m,Bronze
+1901556,CHN,Diving,Men's 10m Platform,Gold
+1891685,JPN,Diving,Men's 10m Platform,Silver
+1900857,GBR,Diving,Men's 10m Platform,Bronze
+1939553,NZL,Golf,Women's Individual Stroke Play,Gold
+1892506,GER,Golf,Women's Individual Stroke Play,Silver
+1913218,CHN,Golf,Women's Individual Stroke Play,Bronze
+1932649,EGY,Modern Pentathlon,Men's Individual,Gold
+1887939,JPN,Modern Pentathlon,Men's Individual,Silver
+1553031,ITA,Modern Pentathlon,Men's Individual,Bronze
+1981131,SLO,Sport Climbing,Women's Boulder & Lead,Gold
+1950307,USA,Sport Climbing,Women's Boulder & Lead,Silver
+1560673,AUT,Sport Climbing,Women's Boulder & Lead,Bronze
+1536045,IRI,Taekwondo,Men +80kg,Gold
+1896149,GBR,Taekwondo,Men +80kg,Silver
+1897088,CUB,Taekwondo,Men +80kg,Bronze
+1548401,CIV,Taekwondo,Men +80kg,Bronze
+1893272,FRA,Taekwondo,Women +67kg,Gold
+1887768,UZB,Taekwondo,Women +67kg,Silver
+1904039,KOR,Taekwondo,Women +67kg,Bronze
+1566738,TUR,Taekwondo,Women +67kg,Bronze
+1551443,GEO,Weightlifting,Men's +102kg,Gold
+1544424,ARM,Weightlifting,Men's +102kg,Silver
+1540334,BRN,Weightlifting,Men's +102kg,Bronze
+1918369,CHN,Weightlifting,Men's 102kg,Gold
+1551307,UZB,Weightlifting,Men's 102kg,Silver
+1569832,AIN,Weightlifting,Men's 102kg,Bronze
+1878625,NOR,Weightlifting,Women's 81kg,Gold
+1563010,EGY,Weightlifting,Women's 81kg,Silver
+1940308,ECU,Weightlifting,Women's 81kg,Bronze
+1554885,GEO,Wrestling,Men's Freestyle 125kg,Gold
+1543088,IRI,Wrestling,Men's Freestyle 125kg,Silver
+1570546,TUR,Wrestling,Men's Freestyle 125kg,Bronze
+1947172,AZE,Wrestling,Men's Freestyle 125kg,Bronze
+1562164,UZB,Wrestling,Men's Freestyle 74kg,Gold
+1939708,JPN,Wrestling,Men's Freestyle 74kg,Silver
+1955345,USA,Wrestling,Men's Freestyle 74kg,Bronze
+3429662,ALB,Wrestling,Men's Freestyle 74kg,Bronze
+1939702,JPN,Wrestling,Women's Freestyle 62kg,Gold
+1897022,UKR,Wrestling,Women's Freestyle 62kg,Silver
+1902786,KGZ,Wrestling,Women's Freestyle 62kg,Bronze
+1878635,NOR,Wrestling,Women's Freestyle 62kg,Bronze
+1972105,NED,Athletics,Women's Marathon,Gold
+1901487,ETH,Athletics,Women's Marathon,Silver
+1932851,KEN,Athletics,Women's Marathon,Bronze
+1969182,NED,Cycling Track,Men's Keirin,Gold
+1940263,AUS,Cycling Track,Men's Keirin,Silver
+1940262,AUS,Cycling Track,Men's Keirin,Bronze
+1955106,USA,Cycling Track,Women's Omnium,Gold
+1572953,POL,Cycling Track,Women's Omnium,Silver
+1945080,NZL,Cycling Track,Women's Omnium,Bronze
+1945040,NZL,Cycling Track,Women's Sprint,Gold
+1889704,GER,Cycling Track,Women's Sprint,Silver
+1912522,GBR,Cycling Track,Women's Sprint,Bronze
+1936619,HUN,Modern Pentathlon,Women's Individual,Gold
+1545116,FRA,Modern Pentathlon,Women's Individual,Silver
+1786902,KOR,Modern Pentathlon,Women's Individual,Bronze
+1918376,CHN,Weightlifting,Women's +81kg,Gold
+1894414,KOR,Weightlifting,Women's +81kg,Silver
+1544179,GBR,Weightlifting,Women's +81kg,Bronze
+1939700,JPN,Wrestling,Men's Freestyle 65kg,Gold
+1544830,IRI,Wrestling,Men's Freestyle 65kg,Silver
+1537188,PUR,Wrestling,Men's Freestyle 65kg,Bronze
+1559387,ALB,Wrestling,Men's Freestyle 65kg,Bronze
+1540305,BRN,Wrestling,Men's Freestyle 97kg,Gold
+1552495,GEO,Wrestling,Men's Freestyle 97kg,Silver
+1981785,AZE,Wrestling,Men's Freestyle 97kg,Bronze
+1543095,IRI,Wrestling,Men's Freestyle 97kg,Bronze
+1939701,JPN,Wrestling,Women's Freestyle 76kg,Gold
+1955344,USA,Wrestling,Women's Freestyle 76kg,Silver
+1571936,CUB,Wrestling,Women's Freestyle 76kg,Bronze
+1535513,COL,Wrestling,Women's Freestyle 76kg,Bronze
+1896230,GER,Rhythmic Gymnastics,Individual All-Around,Gold
+1548948,BUL,Rhythmic Gymnastics,Individual All-Around,Silver
+1923694,ITA,Rhythmic Gymnastics,Individual All-Around,Bronze
+1903112,BEL,Athletics,Women's Heptathlon,Gold
+1977926,GBR,Athletics,Women's Heptathlon,Silver
+1895596,BEL,Athletics,Women's Heptathlon,Bronze
+1901539,CHN,Diving,Women's Synchronised 3m Springboard,Gold
+1901538,CHN,Diving,Women's Synchronised 3m Springboard,Gold
+1954159,USA,Diving,Women's Synchronised 3m Springboard,Silver
+1954168,USA,Diving,Women's Synchronised 3m Springboard,Silver
+1900841,GBR,Diving,Women's Synchronised 3m Springboard,Bronze
+1973355,GBR,Diving,Women's Synchronised 3m Springboard,Bronze
+1879682,FRA,Rugby Sevens,Men,Gold
+1879687,FRA,Rugby Sevens,Men,Gold
+1879683,FRA,Rugby Sevens,Men,Gold
+1879671,FRA,Rugby Sevens,Men,Gold
+1879681,FRA,Rugby Sevens,Men,Gold
+1879684,FRA,Rugby Sevens,Men,Gold
+1879675,FRA,Rugby Sevens,Men,Gold
+1879692,FRA,Rugby Sevens,Men,Gold
+1879672,FRA,Rugby Sevens,Men,Gold
+1879661,FRA,Rugby Sevens,Men,Gold
+1879669,FRA,Rugby Sevens,Men,Gold
+1879685,FRA,Rugby Sevens,Men,Gold
+1879670,FRA,Rugby Sevens,Men,Gold
+1908897,FIJ,Rugby Sevens,Men,Silver
+1908838,FIJ,Rugby Sevens,Men,Silver
+1913346,FIJ,Rugby Sevens,Men,Silver
+1977633,FIJ,Rugby Sevens,Men,Silver
+1913523,FIJ,Rugby Sevens,Men,Silver
+1982069,FIJ,Rugby Sevens,Men,Silver
+1913286,FIJ,Rugby Sevens,Men,Silver
+1913334,FIJ,Rugby Sevens,Men,Silver
+1908911,FIJ,Rugby Sevens,Men,Silver
+1908835,FIJ,Rugby Sevens,Men,Silver
+1908841,FIJ,Rugby Sevens,Men,Silver
+2484588,FIJ,Rugby Sevens,Men,Silver
+1982687,FIJ,Rugby Sevens,Men,Silver
+1908901,FIJ,Rugby Sevens,Men,Silver
+1574106,RSA,Rugby Sevens,Men,Bronze
+1574107,RSA,Rugby Sevens,Men,Bronze
+1574108,RSA,Rugby Sevens,Men,Bronze
+1574109,RSA,Rugby Sevens,Men,Bronze
+1888936,RSA,Rugby Sevens,Men,Bronze
+1574111,RSA,Rugby Sevens,Men,Bronze
+1574134,RSA,Rugby Sevens,Men,Bronze
+1888932,RSA,Rugby Sevens,Men,Bronze
+1574114,RSA,Rugby Sevens,Men,Bronze
+1574121,RSA,Rugby Sevens,Men,Bronze
+1574118,RSA,Rugby Sevens,Men,Bronze
+1574119,RSA,Rugby Sevens,Men,Bronze
+1574112,RSA,Rugby Sevens,Men,Bronze
+1913945,CHN,Shooting,10m Air Rifle Mixed Team,Gold
+1913899,CHN,Shooting,10m Air Rifle Mixed Team,Gold
+1893896,KOR,Shooting,10m Air Rifle Mixed Team,Silver
+1893976,KOR,Shooting,10m Air Rifle Mixed Team,Silver
+1930466,KAZ,Shooting,10m Air Rifle Mixed Team,Bronze
+1930467,KAZ,Shooting,10m Air Rifle Mixed Team,Bronze
+1935916,USA,Swimming,Men's 4 x 100m Freestyle Relay,Gold
+1935933,USA,Swimming,Men's 4 x 100m Freestyle Relay,Gold
+1935871,USA,Swimming,Men's 4 x 100m Freestyle Relay,Gold
+1935896,USA,Swimming,Men's 4 x 100m Freestyle Relay,Gold
+1935869,USA,Swimming,Men's 4 x 100m Freestyle Relay,Gold
+1935911,USA,Swimming,Men's 4 x 100m Freestyle Relay,Gold
+1946186,AUS,Swimming,Men's 4 x 100m Freestyle Relay,Silver
+1946235,AUS,Swimming,Men's 4 x 100m Freestyle Relay,Silver
+1946179,AUS,Swimming,Men's 4 x 100m Freestyle Relay,Silver
+1946200,AUS,Swimming,Men's 4 x 100m Freestyle Relay,Silver
+1946196,AUS,Swimming,Men's 4 x 100m Freestyle Relay,Silver
+1925669,ITA,Swimming,Men's 4 x 100m Freestyle Relay,Bronze
+1925681,ITA,Swimming,Men's 4 x 100m Freestyle Relay,Bronze
+1925675,ITA,Swimming,Men's 4 x 100m Freestyle Relay,Bronze
+1925634,ITA,Swimming,Men's 4 x 100m Freestyle Relay,Bronze
+1925635,ITA,Swimming,Men's 4 x 100m Freestyle Relay,Bronze
+1925636,ITA,Swimming,Men's 4 x 100m Freestyle Relay,Bronze
+1946221,AUS,Swimming,Women's 4 x 100m Freestyle Relay,Gold
+1946159,AUS,Swimming,Women's 4 x 100m Freestyle Relay,Gold
+1946212,AUS,Swimming,Women's 4 x 100m Freestyle Relay,Gold
+1946177,AUS,Swimming,Women's 4 x 100m Freestyle Relay,Gold
+1946227,AUS,Swimming,Women's 4 x 100m Freestyle Relay,Gold
+1946218,AUS,Swimming,Women's 4 x 100m Freestyle Relay,Gold
+1935860,USA,Swimming,Women's 4 x 100m Freestyle Relay,Silver
+1935945,USA,Swimming,Women's 4 x 100m Freestyle Relay,Silver
+1935879,USA,Swimming,Women's 4 x 100m Freestyle Relay,Silver
+1935895,USA,Swimming,Women's 4 x 100m Freestyle Relay,Silver
+1935923,USA,Swimming,Women's 4 x 100m Freestyle Relay,Silver
+1935998,USA,Swimming,Women's 4 x 100m Freestyle Relay,Silver
+1945230,CHN,Swimming,Women's 4 x 100m Freestyle Relay,Bronze
+1945206,CHN,Swimming,Women's 4 x 100m Freestyle Relay,Bronze
+1945164,CHN,Swimming,Women's 4 x 100m Freestyle Relay,Bronze
+1945159,CHN,Swimming,Women's 4 x 100m Freestyle Relay,Bronze
+1945125,CHN,Swimming,Women's 4 x 100m Freestyle Relay,Bronze
+1902121,KOR,Archery,Women's Team,Gold
+1902147,KOR,Archery,Women's Team,Gold
+1902148,KOR,Archery,Women's Team,Gold
+1913382,CHN,Archery,Women's Team,Silver
+1913372,CHN,Archery,Women's Team,Silver
+1913380,CHN,Archery,Women's Team,Silver
+1535429,MEX,Archery,Women's Team,Bronze
+1535420,MEX,Archery,Women's Team,Bronze
+1536479,MEX,Archery,Women's Team,Bronze
+1902130,KOR,Archery,Men's Team,Gold
+1902135,KOR,Archery,Men's Team,Gold
+1902144,KOR,Archery,Men's Team,Gold
+1541270,FRA,Archery,Men's Team,Silver
+1541272,FRA,Archery,Men's Team,Silver
+1541275,FRA,Archery,Men's Team,Silver
+1565000,TUR,Archery,Men's Team,Bronze
+1565002,TUR,Archery,Men's Team,Bronze
+1565006,TUR,Archery,Men's Team,Bronze
+1919492,JPN,Artistic Gymnastics,Men's Team,Gold
+1919491,JPN,Artistic Gymnastics,Men's Team,Gold
+1919480,JPN,Artistic Gymnastics,Men's Team,Gold
+1919479,JPN,Artistic Gymnastics,Men's Team,Gold
+1919490,JPN,Artistic Gymnastics,Men's Team,Gold
+1918856,CHN,Artistic Gymnastics,Men's Team,Silver
+1918858,CHN,Artistic Gymnastics,Men's Team,Silver
+1918860,CHN,Artistic Gymnastics,Men's Team,Silver
+1918864,CHN,Artistic Gymnastics,Men's Team,Silver
+1918865,CHN,Artistic Gymnastics,Men's Team,Silver
+1959781,USA,Artistic Gymnastics,Men's Team,Bronze
+1959855,USA,Artistic Gymnastics,Men's Team,Bronze
+1959823,USA,Artistic Gymnastics,Men's Team,Bronze
+1959865,USA,Artistic Gymnastics,Men's Team,Bronze
+1959811,USA,Artistic Gymnastics,Men's Team,Bronze
+1901555,CHN,Diving,Men's Synchronised 10m Platform,Gold
+1901554,CHN,Diving,Men's Synchronised 10m Platform,Gold
+1900838,GBR,Diving,Men's Synchronised 10m Platform,Silver
+1900857,GBR,Diving,Men's Synchronised 10m Platform,Silver
+1959146,CAN,Diving,Men's Synchronised 10m Platform,Bronze
+1959132,CAN,Diving,Men's Synchronised 10m Platform,Bronze
+1970917,GBR,Equestrian,Eventing Team,Gold
+1970898,GBR,Equestrian,Eventing Team,Gold
+1970892,GBR,Equestrian,Eventing Team,Gold
+1970912,GBR,Equestrian,Eventing Team,Gold
+1899846,FRA,Equestrian,Eventing Team,Silver
+1899847,FRA,Equestrian,Eventing Team,Silver
+1899866,FRA,Equestrian,Eventing Team,Silver
+1899848,FRA,Equestrian,Eventing Team,Silver
+1946432,JPN,Equestrian,Eventing Team,Bronze
+1946434,JPN,Equestrian,Eventing Team,Bronze
+1946438,JPN,Equestrian,Eventing Team,Bronze
+1946428,JPN,Equestrian,Eventing Team,Bronze
+1959861,USA,Artistic Gymnastics,Women's Team,Gold
+1959819,USA,Artistic Gymnastics,Women's Team,Gold
+1959825,USA,Artistic Gymnastics,Women's Team,Gold
+1959866,USA,Artistic Gymnastics,Women's Team,Gold
+1959814,USA,Artistic Gymnastics,Women's Team,Gold
+1560761,ITA,Artistic Gymnastics,Women's Team,Silver
+1551061,ITA,Artistic Gymnastics,Women's Team,Silver
+1560762,ITA,Artistic Gymnastics,Women's Team,Silver
+1560760,ITA,Artistic Gymnastics,Women's Team,Silver
+1560759,ITA,Artistic Gymnastics,Women's Team,Silver
+1953634,BRA,Artistic Gymnastics,Women's Team,Bronze
+1953624,BRA,Artistic Gymnastics,Women's Team,Bronze
+1953630,BRA,Artistic Gymnastics,Women's Team,Bronze
+1953620,BRA,Artistic Gymnastics,Women's Team,Bronze
+1953626,BRA,Artistic Gymnastics,Women's Team,Bronze
+1924585,ITA,Fencing,Women's Épée Team,Gold
+1924588,ITA,Fencing,Women's Épée Team,Gold
+1924587,ITA,Fencing,Women's Épée Team,Gold
+1924586,ITA,Fencing,Women's Épée Team,Gold
+1916182,FRA,Fencing,Women's Épée Team,Silver
+1916183,FRA,Fencing,Women's Épée Team,Silver
+1916184,FRA,Fencing,Women's Épée Team,Silver
+1916185,FRA,Fencing,Women's Épée Team,Silver
+1894213,POL,Fencing,Women's Épée Team,Bronze
+1894214,POL,Fencing,Women's Épée Team,Bronze
+1894223,POL,Fencing,Women's Épée Team,Bronze
+1894217,POL,Fencing,Women's Épée Team,Bronze
+1926596,NZL,Rugby Sevens,Women,Gold
+1926667,NZL,Rugby Sevens,Women,Gold
+1926592,NZL,Rugby Sevens,Women,Gold
+1926629,NZL,Rugby Sevens,Women,Gold
+1926632,NZL,Rugby Sevens,Women,Gold
+1926635,NZL,Rugby Sevens,Women,Gold
+1926644,NZL,Rugby Sevens,Women,Gold
+1926676,NZL,Rugby Sevens,Women,Gold
+1926634,NZL,Rugby Sevens,Women,Gold
+1926647,NZL,Rugby Sevens,Women,Gold
+1926646,NZL,Rugby Sevens,Women,Gold
+1926593,NZL,Rugby Sevens,Women,Gold
+1960779,CAN,Rugby Sevens,Women,Silver
+1960762,CAN,Rugby Sevens,Women,Silver
+1960778,CAN,Rugby Sevens,Women,Silver
+1960797,CAN,Rugby Sevens,Women,Silver
+1960781,CAN,Rugby Sevens,Women,Silver
+1960837,CAN,Rugby Sevens,Women,Silver
+1960826,CAN,Rugby Sevens,Women,Silver
+1960812,CAN,Rugby Sevens,Women,Silver
+1960822,CAN,Rugby Sevens,Women,Silver
+1960765,CAN,Rugby Sevens,Women,Silver
+1960803,CAN,Rugby Sevens,Women,Silver
+1960834,CAN,Rugby Sevens,Women,Silver
+1960817,CAN,Rugby Sevens,Women,Silver
+1960832,CAN,Rugby Sevens,Women,Silver
+1950500,USA,Rugby Sevens,Women,Bronze
+1950498,USA,Rugby Sevens,Women,Bronze
+1950485,USA,Rugby Sevens,Women,Bronze
+1950504,USA,Rugby Sevens,Women,Bronze
+1950494,USA,Rugby Sevens,Women,Bronze
+1950487,USA,Rugby Sevens,Women,Bronze
+1950505,USA,Rugby Sevens,Women,Bronze
+1950502,USA,Rugby Sevens,Women,Bronze
+1950499,USA,Rugby Sevens,Women,Bronze
+1950501,USA,Rugby Sevens,Women,Bronze
+1950496,USA,Rugby Sevens,Women,Bronze
+1950495,USA,Rugby Sevens,Women,Bronze
+1956347,SRB,Shooting,10m Air Pistol Mixed Team,Gold
+1956356,SRB,Shooting,10m Air Pistol Mixed Team,Gold
+1564886,TUR,Shooting,10m Air Pistol Mixed Team,Silver
+1564893,TUR,Shooting,10m Air Pistol Mixed Team,Silver
+1538159,IND,Shooting,10m Air Pistol Mixed Team,Bronze
+1545464,IND,Shooting,10m Air Pistol Mixed Team,Bronze
+1903552,GBR,Swimming,Men's 4 x 200m Freestyle Relay,Gold
+1903602,GBR,Swimming,Men's 4 x 200m Freestyle Relay,Gold
+1903531,GBR,Swimming,Men's 4 x 200m Freestyle Relay,Gold
+1903546,GBR,Swimming,Men's 4 x 200m Freestyle Relay,Gold
+1903617,GBR,Swimming,Men's 4 x 200m Freestyle Relay,Gold
+1903621,GBR,Swimming,Men's 4 x 200m Freestyle Relay,Gold
+1935931,USA,Swimming,Men's 4 x 200m Freestyle Relay,Silver
+1935887,USA,Swimming,Men's 4 x 200m Freestyle Relay,Silver
+1935968,USA,Swimming,Men's 4 x 200m Freestyle Relay,Silver
+1935911,USA,Swimming,Men's 4 x 200m Freestyle Relay,Silver
+1935903,USA,Swimming,Men's 4 x 200m Freestyle Relay,Silver
+1935918,USA,Swimming,Men's 4 x 200m Freestyle Relay,Silver
+1935982,USA,Swimming,Men's 4 x 200m Freestyle Relay,Silver
+1946196,AUS,Swimming,Men's 4 x 200m Freestyle Relay,Bronze
+1946237,AUS,Swimming,Men's 4 x 200m Freestyle Relay,Bronze
+1946179,AUS,Swimming,Men's 4 x 200m Freestyle Relay,Bronze
+1946231,AUS,Swimming,Men's 4 x 200m Freestyle Relay,Bronze
+1946211,AUS,Swimming,Men's 4 x 200m Freestyle Relay,Bronze
+1946172,AUS,Swimming,Men's 4 x 200m Freestyle Relay,Bronze
+1902301,CHN,Table Tennis,Mixed Doubles,Gold
+1902313,CHN,Table Tennis,Mixed Doubles,Gold
+1980143,PRK,Table Tennis,Mixed Doubles,Silver
+1980142,PRK,Table Tennis,Mixed Doubles,Silver
+1936429,KOR,Table Tennis,Mixed Doubles,Bronze
+1936435,KOR,Table Tennis,Mixed Doubles,Bronze
+1901544,CHN,Diving,Women's Synchronised 10m Platform,Gold
+1901545,CHN,Diving,Women's Synchronised 10m Platform,Gold
+1980116,PRK,Diving,Women's Synchronised 10m Platform,Silver
+1980115,PRK,Diving,Women's Synchronised 10m Platform,Silver
+1900855,GBR,Diving,Women's Synchronised 10m Platform,Bronze
+1900856,GBR,Diving,Women's Synchronised 10m Platform,Bronze
+1927116,KOR,Fencing,Men's Sabre Team,Gold
+1927149,KOR,Fencing,Men's Sabre Team,Gold
+1927151,KOR,Fencing,Men's Sabre Team,Gold
+1927115,KOR,Fencing,Men's Sabre Team,Gold
+1946361,HUN,Fencing,Men's Sabre Team,Silver
+1946565,HUN,Fencing,Men's Sabre Team,Silver
+1946558,HUN,Fencing,Men's Sabre Team,Silver
+1946444,HUN,Fencing,Men's Sabre Team,Silver
+1916230,FRA,Fencing,Men's Sabre Team,Bronze
+1916231,FRA,Fencing,Men's Sabre Team,Bronze
+1916232,FRA,Fencing,Men's Sabre Team,Bronze
+1916234,FRA,Fencing,Men's Sabre Team,Bronze
+1965580,NED,Rowing,Men's Quadruple Sculls,Gold
+1965600,NED,Rowing,Men's Quadruple Sculls,Gold
+1965586,NED,Rowing,Men's Quadruple Sculls,Gold
+1965584,NED,Rowing,Men's Quadruple Sculls,Gold
+1547863,ITA,Rowing,Men's Quadruple Sculls,Silver
+1560781,ITA,Rowing,Men's Quadruple Sculls,Silver
+1547871,ITA,Rowing,Men's Quadruple Sculls,Silver
+1947115,ITA,Rowing,Men's Quadruple Sculls,Silver
+1928529,POL,Rowing,Men's Quadruple Sculls,Bronze
+1928520,POL,Rowing,Men's Quadruple Sculls,Bronze
+1928551,POL,Rowing,Men's Quadruple Sculls,Bronze
+1928530,POL,Rowing,Men's Quadruple Sculls,Bronze
+1901074,GBR,Rowing,Women's Quadruple Sculls,Gold
+1901091,GBR,Rowing,Women's Quadruple Sculls,Gold
+1901027,GBR,Rowing,Women's Quadruple Sculls,Gold
+1901039,GBR,Rowing,Women's Quadruple Sculls,Gold
+1965563,NED,Rowing,Women's Quadruple Sculls,Silver
+1965565,NED,Rowing,Women's Quadruple Sculls,Silver
+1965572,NED,Rowing,Women's Quadruple Sculls,Silver
+1965573,NED,Rowing,Women's Quadruple Sculls,Silver
+1906511,GER,Rowing,Women's Quadruple Sculls,Bronze
+1906506,GER,Rowing,Women's Quadruple Sculls,Bronze
+1906494,GER,Rowing,Women's Quadruple Sculls,Bronze
+1906483,GER,Rowing,Women's Quadruple Sculls,Bronze
+1950643,USA,Fencing,Women's Foil Team,Gold
+1950611,USA,Fencing,Women's Foil Team,Gold
+1950584,USA,Fencing,Women's Foil Team,Gold
+1950659,USA,Fencing,Women's Foil Team,Gold
+1924276,ITA,Fencing,Women's Foil Team,Silver
+1924277,ITA,Fencing,Women's Foil Team,Silver
+1924275,ITA,Fencing,Women's Foil Team,Silver
+1924279,ITA,Fencing,Women's Foil Team,Silver
+1896544,JPN,Fencing,Women's Foil Team,Bronze
+1896545,JPN,Fencing,Women's Foil Team,Bronze
+1896517,JPN,Fencing,Women's Foil Team,Bronze
+1896535,JPN,Fencing,Women's Foil Team,Bronze
+1551186,ROU,Rowing,Men's Double Sculls,Gold
+1551238,ROU,Rowing,Men's Double Sculls,Gold
+1965589,NED,Rowing,Men's Double Sculls,Silver
+1965588,NED,Rowing,Men's Double Sculls,Silver
+1544454,IRL,Rowing,Men's Double Sculls,Bronze
+1543317,IRL,Rowing,Men's Double Sculls,Bronze
+1944727,USA,Rowing,Men's Four,Gold
+1944631,USA,Rowing,Men's Four,Gold
+1944681,USA,Rowing,Men's Four,Gold
+1944652,USA,Rowing,Men's Four,Gold
+1927001,NZL,Rowing,Men's Four,Silver
+1927020,NZL,Rowing,Men's Four,Silver
+1927019,NZL,Rowing,Men's Four,Silver
+1926991,NZL,Rowing,Men's Four,Silver
+1901100,GBR,Rowing,Men's Four,Bronze
+1901026,GBR,Rowing,Men's Four,Bronze
+1901025,GBR,Rowing,Men's Four,Bronze
+1901050,GBR,Rowing,Men's Four,Bronze
+1927028,NZL,Rowing,Women's Double Sculls,Gold
+1927024,NZL,Rowing,Women's Double Sculls,Gold
+1550303,ROU,Rowing,Women's Double Sculls,Silver
+1550560,ROU,Rowing,Women's Double Sculls,Silver
+1901075,GBR,Rowing,Women's Double Sculls,Bronze
+1901099,GBR,Rowing,Women's Double Sculls,Bronze
+1965560,NED,Rowing,Women's Four,Gold
+1965567,NED,Rowing,Women's Four,Gold
+1965566,NED,Rowing,Women's Four,Gold
+1965557,NED,Rowing,Women's Four,Gold
+1901028,GBR,Rowing,Women's Four,Silver
+1901037,GBR,Rowing,Women's Four,Silver
+1901086,GBR,Rowing,Women's Four,Silver
+1901092,GBR,Rowing,Women's Four,Silver
+1926998,NZL,Rowing,Women's Four,Bronze
+1927007,NZL,Rowing,Women's Four,Bronze
+1927003,NZL,Rowing,Women's Four,Bronze
+1926999,NZL,Rowing,Women's Four,Bronze
+1946201,AUS,Swimming,Women's 4 x 200m Freestyle Relay,Gold
+1946188,AUS,Swimming,Women's 4 x 200m Freestyle Relay,Gold
+1946157,AUS,Swimming,Women's 4 x 200m Freestyle Relay,Gold
+1946227,AUS,Swimming,Women's 4 x 200m Freestyle Relay,Gold
+1946218,AUS,Swimming,Women's 4 x 200m Freestyle Relay,Gold
+1946150,AUS,Swimming,Women's 4 x 200m Freestyle Relay,Gold
+1935967,USA,Swimming,Women's 4 x 200m Freestyle Relay,Silver
+1935907,USA,Swimming,Women's 4 x 200m Freestyle Relay,Silver
+1935945,USA,Swimming,Women's 4 x 200m Freestyle Relay,Silver
+1935979,USA,Swimming,Women's 4 x 200m Freestyle Relay,Silver
+1935938,USA,Swimming,Women's 4 x 200m Freestyle Relay,Silver
+1935943,USA,Swimming,Women's 4 x 200m Freestyle Relay,Silver
+1936000,USA,Swimming,Women's 4 x 200m Freestyle Relay,Silver
+1945224,CHN,Swimming,Women's 4 x 200m Freestyle Relay,Bronze
+1945222,CHN,Swimming,Women's 4 x 200m Freestyle Relay,Bronze
+1945171,CHN,Swimming,Women's 4 x 200m Freestyle Relay,Bronze
+1945223,CHN,Swimming,Women's 4 x 200m Freestyle Relay,Bronze
+1945169,CHN,Swimming,Women's 4 x 200m Freestyle Relay,Bronze
+1945159,CHN,Swimming,Women's 4 x 200m Freestyle Relay,Bronze
+1902147,KOR,Archery,Mixed Team,Gold
+1902135,KOR,Archery,Mixed Team,Gold
+1553258,GER,Archery,Mixed Team,Silver
+1553249,GER,Archery,Mixed Team,Silver
+1955601,USA,Archery,Mixed Team,Bronze
+1955595,USA,Archery,Mixed Team,Bronze
+1913418,CHN,Badminton,Mixed Doubles,Gold
+1913432,CHN,Badminton,Mixed Doubles,Gold
+1891507,KOR,Badminton,Mixed Doubles,Silver
+1891502,KOR,Badminton,Mixed Doubles,Silver
+1541614,JPN,Badminton,Mixed Doubles,Bronze
+1541619,JPN,Badminton,Mixed Doubles,Bronze
+1901551,CHN,Diving,Men's Synchronised 3m Springboard,Gold
+1901549,CHN,Diving,Men's Synchronised 3m Springboard,Gold
+1536197,MEX,Diving,Men's Synchronised 3m Springboard,Silver
+1535349,MEX,Diving,Men's Synchronised 3m Springboard,Silver
+1900840,GBR,Diving,Men's Synchronised 3m Springboard,Bronze
+1900848,GBR,Diving,Men's Synchronised 3m Springboard,Bronze
+1970891,GBR,Equestrian,Jumping Team,Gold
+1970896,GBR,Equestrian,Jumping Team,Gold
+1979168,GBR,Equestrian,Jumping Team,Gold
+1970925,GBR,Equestrian,Jumping Team,Gold
+1951875,USA,Equestrian,Jumping Team,Silver
+1951819,USA,Equestrian,Jumping Team,Silver
+1951840,USA,Equestrian,Jumping Team,Silver
+1951802,USA,Equestrian,Jumping Team,Silver
+1899865,FRA,Equestrian,Jumping Team,Bronze
+1899843,FRA,Equestrian,Jumping Team,Bronze
+1899845,FRA,Equestrian,Jumping Team,Bronze
+1899856,FRA,Equestrian,Jumping Team,Bronze
+1946450,HUN,Fencing,Men's Épée Team,Gold
+1946370,HUN,Fencing,Men's Épée Team,Gold
+1946278,HUN,Fencing,Men's Épée Team,Gold
+1946379,HUN,Fencing,Men's Épée Team,Gold
+1896548,JPN,Fencing,Men's Épée Team,Silver
+1896554,JPN,Fencing,Men's Épée Team,Silver
+1896549,JPN,Fencing,Men's Épée Team,Silver
+1896538,JPN,Fencing,Men's Épée Team,Silver
+1914523,CZE,Fencing,Men's Épée Team,Bronze
+1914535,CZE,Fencing,Men's Épée Team,Bronze
+1914540,CZE,Fencing,Men's Épée Team,Bronze
+1914531,CZE,Fencing,Men's Épée Team,Bronze
+1543322,IRL,Rowing,Lightweight Men's Double Sculls,Gold
+1572444,IRL,Rowing,Lightweight Men's Double Sculls,Gold
+1547870,ITA,Rowing,Lightweight Men's Double Sculls,Silver
+1547873,ITA,Rowing,Lightweight Men's Double Sculls,Silver
+1977132,GRE,Rowing,Lightweight Men's Double Sculls,Bronze
+1977153,GRE,Rowing,Lightweight Men's Double Sculls,Bronze
+1901048,GBR,Rowing,Lightweight Women's Double Sculls,Gold
+1901071,GBR,Rowing,Lightweight Women's Double Sculls,Gold
+1550661,ROU,Rowing,Lightweight Women's Double Sculls,Silver
+1550384,ROU,Rowing,Lightweight Women's Double Sculls,Silver
+1977101,GRE,Rowing,Lightweight Women's Double Sculls,Bronze
+1977159,GRE,Rowing,Lightweight Women's Double Sculls,Bronze
+1916685,CRO,Rowing,Men's Pair,Gold
+1921490,CRO,Rowing,Men's Pair,Gold
+1901101,GBR,Rowing,Men's Pair,Silver
+1901066,GBR,Rowing,Men's Pair,Silver
+1977804,SUI,Rowing,Men's Pair,Bronze
+1976556,SUI,Rowing,Men's Pair,Bronze
+1965559,NED,Rowing,Women's Pair,Gold
+1965556,NED,Rowing,Women's Pair,Gold
+1550789,ROU,Rowing,Women's Pair,Silver
+1550289,ROU,Rowing,Women's Pair,Silver
+1945670,AUS,Rowing,Women's Pair,Bronze
+1945644,AUS,Rowing,Women's Pair,Bronze
+1959270,ESP,Sailing,Men's Skiff,Gold
+1959294,ESP,Sailing,Men's Skiff,Gold
+1918833,NZL,Sailing,Men's Skiff,Silver
+1918834,NZL,Sailing,Men's Skiff,Silver
+1950366,USA,Sailing,Men's Skiff,Bronze
+1950381,USA,Sailing,Men's Skiff,Bronze
+1970495,NED,Sailing,Women's Skiff,Gold
+1970514,NED,Sailing,Women's Skiff,Gold
+1564653,SWE,Sailing,Women's Skiff,Silver
+1564657,SWE,Sailing,Women's Skiff,Silver
+1559558,FRA,Sailing,Women's Skiff,Bronze
+1559559,FRA,Sailing,Women's Skiff,Bronze
+1901342,CZE,Tennis,Mixed Doubles,Gold
+1901333,CZE,Tennis,Mixed Doubles,Gold
+1927719,CHN,Tennis,Mixed Doubles,Silver
+1927704,CHN,Tennis,Mixed Doubles,Silver
+1972627,CAN,Tennis,Mixed Doubles,Bronze
+1972646,CAN,Tennis,Mixed Doubles,Bronze
+1972116,NED,Athletics,4 x 400m Relay Mixed,Gold
+1972234,NED,Athletics,4 x 400m Relay Mixed,Gold
+1972078,NED,Athletics,4 x 400m Relay Mixed,Gold
+1972115,NED,Athletics,4 x 400m Relay Mixed,Gold
+1972240,NED,Athletics,4 x 400m Relay Mixed,Gold
+1972077,NED,Athletics,4 x 400m Relay Mixed,Gold
+1960590,USA,Athletics,4 x 400m Relay Mixed,Silver
+1960111,USA,Athletics,4 x 400m Relay Mixed,Silver
+4979564,USA,Athletics,4 x 400m Relay Mixed,Silver
+1960650,USA,Athletics,4 x 400m Relay Mixed,Silver
+1960179,USA,Athletics,4 x 400m Relay Mixed,Silver
+4979557,USA,Athletics,4 x 400m Relay Mixed,Silver
+1924406,GBR,Athletics,4 x 400m Relay Mixed,Bronze
+1924426,GBR,Athletics,4 x 400m Relay Mixed,Bronze
+1956844,GBR,Athletics,4 x 400m Relay Mixed,Bronze
+1956853,GBR,Athletics,4 x 400m Relay Mixed,Bronze
+1924383,GBR,Athletics,4 x 400m Relay Mixed,Bronze
+1956846,GBR,Athletics,4 x 400m Relay Mixed,Bronze
+1924464,GBR,Athletics,4 x 400m Relay Mixed,Bronze
+1924506,GBR,Athletics,4 x 400m Relay Mixed,Bronze
+1924509,GBR,Athletics,4 x 400m Relay Mixed,Bronze
+1913438,CHN,Badminton,Women's Doubles,Gold
+1913439,CHN,Badminton,Women's Doubles,Gold
+1913441,CHN,Badminton,Women's Doubles,Silver
+1913442,CHN,Badminton,Women's Doubles,Silver
+1541630,JPN,Badminton,Women's Doubles,Bronze
+1541629,JPN,Badminton,Women's Doubles,Bronze
+1914905,GER,Equestrian,Dressage Team,Gold
+1914936,GER,Equestrian,Dressage Team,Gold
+1914909,GER,Equestrian,Dressage Team,Gold
+1914907,GER,Equestrian,Dressage Team,Gold
+1892359,DEN,Equestrian,Dressage Team,Silver
+1892363,DEN,Equestrian,Dressage Team,Silver
+1892358,DEN,Equestrian,Dressage Team,Silver
+1892364,DEN,Equestrian,Dressage Team,Silver
+1970905,GBR,Equestrian,Dressage Team,Bronze
+1970910,GBR,Equestrian,Dressage Team,Bronze
+1970921,GBR,Equestrian,Dressage Team,Bronze
+1970907,GBR,Equestrian,Dressage Team,Bronze
+1897644,UKR,Fencing,Women's Sabre Team,Gold
+1897638,UKR,Fencing,Women's Sabre Team,Gold
+1897637,UKR,Fencing,Women's Sabre Team,Gold
+1897633,UKR,Fencing,Women's Sabre Team,Gold
+1927158,KOR,Fencing,Women's Sabre Team,Silver
+1927123,KOR,Fencing,Women's Sabre Team,Silver
+1927113,KOR,Fencing,Women's Sabre Team,Silver
+1927122,KOR,Fencing,Women's Sabre Team,Silver
+1896542,JPN,Fencing,Women's Sabre Team,Bronze
+1896519,JPN,Fencing,Women's Sabre Team,Bronze
+1896541,JPN,Fencing,Women's Sabre Team,Bronze
+1896522,JPN,Fencing,Women's Sabre Team,Bronze
+1891280,FRA,Judo,Mixed Team,Gold
+1891283,FRA,Judo,Mixed Team,Gold
+1891286,FRA,Judo,Mixed Team,Gold
+1891289,FRA,Judo,Mixed Team,Gold
+1891292,FRA,Judo,Mixed Team,Gold
+1891300,FRA,Judo,Mixed Team,Gold
+1891297,FRA,Judo,Mixed Team,Gold
+1891311,FRA,Judo,Mixed Team,Gold
+1891307,FRA,Judo,Mixed Team,Gold
+1891304,FRA,Judo,Mixed Team,Gold
+1891314,FRA,Judo,Mixed Team,Gold
+1891318,FRA,Judo,Mixed Team,Gold
+1891320,FRA,Judo,Mixed Team,Gold
+1891323,FRA,Judo,Mixed Team,Gold
+1896760,JPN,Judo,Mixed Team,Silver
+1896733,JPN,Judo,Mixed Team,Silver
+1896735,JPN,Judo,Mixed Team,Silver
+1896744,JPN,Judo,Mixed Team,Silver
+1896767,JPN,Judo,Mixed Team,Silver
+1896762,JPN,Judo,Mixed Team,Silver
+1896743,JPN,Judo,Mixed Team,Silver
+1896763,JPN,Judo,Mixed Team,Silver
+1896740,JPN,Judo,Mixed Team,Silver
+1896752,JPN,Judo,Mixed Team,Silver
+1896750,JPN,Judo,Mixed Team,Silver
+1896765,JPN,Judo,Mixed Team,Silver
+1896748,JPN,Judo,Mixed Team,Silver
+1896764,JPN,Judo,Mixed Team,Silver
+1953817,BRA,Judo,Mixed Team,Bronze
+1953835,BRA,Judo,Mixed Team,Bronze
+1953812,BRA,Judo,Mixed Team,Bronze
+1953777,BRA,Judo,Mixed Team,Bronze
+1953781,BRA,Judo,Mixed Team,Bronze
+1953840,BRA,Judo,Mixed Team,Bronze
+1953832,BRA,Judo,Mixed Team,Bronze
+1953799,BRA,Judo,Mixed Team,Bronze
+1953816,BRA,Judo,Mixed Team,Bronze
+1953836,BRA,Judo,Mixed Team,Bronze
+1928067,KOR,Judo,Mixed Team,Bronze
+1940097,KOR,Judo,Mixed Team,Bronze
+1940098,KOR,Judo,Mixed Team,Bronze
+1928071,KOR,Judo,Mixed Team,Bronze
+1928070,KOR,Judo,Mixed Team,Bronze
+1928082,KOR,Judo,Mixed Team,Bronze
+1928064,KOR,Judo,Mixed Team,Bronze
+1928074,KOR,Judo,Mixed Team,Bronze
+1928066,KOR,Judo,Mixed Team,Bronze
+1928079,KOR,Judo,Mixed Team,Bronze
+1928072,KOR,Judo,Mixed Team,Bronze
+1901045,GBR,Rowing,Men's Eight,Gold
+1901068,GBR,Rowing,Men's Eight,Gold
+1901036,GBR,Rowing,Men's Eight,Gold
+1901051,GBR,Rowing,Men's Eight,Gold
+1901062,GBR,Rowing,Men's Eight,Gold
+1901056,GBR,Rowing,Men's Eight,Gold
+1901089,GBR,Rowing,Men's Eight,Gold
+1901064,GBR,Rowing,Men's Eight,Gold
+1901041,GBR,Rowing,Men's Eight,Gold
+1965596,NED,Rowing,Men's Eight,Silver
+1965587,NED,Rowing,Men's Eight,Silver
+1965601,NED,Rowing,Men's Eight,Silver
+1965592,NED,Rowing,Men's Eight,Silver
+1965583,NED,Rowing,Men's Eight,Silver
+1965548,NED,Rowing,Men's Eight,Silver
+1965597,NED,Rowing,Men's Eight,Silver
+1965581,NED,Rowing,Men's Eight,Silver
+1965562,NED,Rowing,Men's Eight,Silver
+1944696,USA,Rowing,Men's Eight,Bronze
+1944757,USA,Rowing,Men's Eight,Bronze
+1944764,USA,Rowing,Men's Eight,Bronze
+1944660,USA,Rowing,Men's Eight,Bronze
+1944642,USA,Rowing,Men's Eight,Bronze
+1944646,USA,Rowing,Men's Eight,Bronze
+1944625,USA,Rowing,Men's Eight,Bronze
+1944747,USA,Rowing,Men's Eight,Bronze
+1944731,USA,Rowing,Men's Eight,Bronze
+1550630,ROU,Rowing,Women's Eight,Gold
+1550289,ROU,Rowing,Women's Eight,Gold
+1550303,ROU,Rowing,Women's Eight,Gold
+1550437,ROU,Rowing,Women's Eight,Gold
+1550285,ROU,Rowing,Women's Eight,Gold
+1550294,ROU,Rowing,Women's Eight,Gold
+1550789,ROU,Rowing,Women's Eight,Gold
+1550560,ROU,Rowing,Women's Eight,Gold
+1550542,ROU,Rowing,Women's Eight,Gold
+1967522,CAN,Rowing,Women's Eight,Silver
+4031142,CAN,Rowing,Women's Eight,Silver
+1967515,CAN,Rowing,Women's Eight,Silver
+1967511,CAN,Rowing,Women's Eight,Silver
+1967530,CAN,Rowing,Women's Eight,Silver
+1967517,CAN,Rowing,Women's Eight,Silver
+1967528,CAN,Rowing,Women's Eight,Silver
+1967508,CAN,Rowing,Women's Eight,Silver
+1967514,CAN,Rowing,Women's Eight,Silver
+1901079,GBR,Rowing,Women's Eight,Bronze
+1901080,GBR,Rowing,Women's Eight,Bronze
+1901059,GBR,Rowing,Women's Eight,Bronze
+1901065,GBR,Rowing,Women's Eight,Bronze
+1901077,GBR,Rowing,Women's Eight,Bronze
+1901094,GBR,Rowing,Women's Eight,Bronze
+1901096,GBR,Rowing,Women's Eight,Bronze
+1901044,GBR,Rowing,Women's Eight,Bronze
+1901063,GBR,Rowing,Women's Eight,Bronze
+1935984,USA,Swimming,Mixed 4 x 100m Medley Relay,Gold
+1935992,USA,Swimming,Mixed 4 x 100m Medley Relay,Gold
+1935896,USA,Swimming,Mixed 4 x 100m Medley Relay,Gold
+1935860,USA,Swimming,Mixed 4 x 100m Medley Relay,Gold
+1935901,USA,Swimming,Mixed 4 x 100m Medley Relay,Gold
+1935923,USA,Swimming,Mixed 4 x 100m Medley Relay,Gold
+1935957,USA,Swimming,Mixed 4 x 100m Medley Relay,Gold
+1935998,USA,Swimming,Mixed 4 x 100m Medley Relay,Gold
+1945132,CHN,Swimming,Mixed 4 x 100m Medley Relay,Silver
+1945200,CHN,Swimming,Mixed 4 x 100m Medley Relay,Silver
+1945125,CHN,Swimming,Mixed 4 x 100m Medley Relay,Silver
+1945148,CHN,Swimming,Mixed 4 x 100m Medley Relay,Silver
+1945128,CHN,Swimming,Mixed 4 x 100m Medley Relay,Silver
+1945159,CHN,Swimming,Mixed 4 x 100m Medley Relay,Silver
+1946183,AUS,Swimming,Mixed 4 x 100m Medley Relay,Bronze
+1946185,AUS,Swimming,Mixed 4 x 100m Medley Relay,Bronze
+1946177,AUS,Swimming,Mixed 4 x 100m Medley Relay,Bronze
+1946200,AUS,Swimming,Mixed 4 x 100m Medley Relay,Bronze
+1946198,AUS,Swimming,Mixed 4 x 100m Medley Relay,Bronze
+1946218,AUS,Swimming,Mixed 4 x 100m Medley Relay,Bronze
+1946209,AUS,Swimming,Mixed 4 x 100m Medley Relay,Bronze
+1946195,AUS,Swimming,Mixed 4 x 100m Medley Relay,Bronze
+1967767,AUS,Tennis,Men's Doubles,Gold
+1967762,AUS,Tennis,Men's Doubles,Gold
+1930790,USA,Tennis,Men's Doubles,Silver
+1930804,USA,Tennis,Men's Doubles,Silver
+1930782,USA,Tennis,Men's Doubles,Bronze
+1930801,USA,Tennis,Men's Doubles,Bronze
+1570107,TPE,Badminton,Men's Doubles,Gold
+1570105,TPE,Badminton,Men's Doubles,Gold
+1913424,CHN,Badminton,Men's Doubles,Silver
+1913429,CHN,Badminton,Men's Doubles,Silver
+1566564,MAS,Badminton,Men's Doubles,Bronze
+1569961,MAS,Badminton,Men's Doubles,Bronze
+1896550,JPN,Fencing,Men's Foil Team,Gold
+1896532,JPN,Fencing,Men's Foil Team,Gold
+1896553,JPN,Fencing,Men's Foil Team,Gold
+1896551,JPN,Fencing,Men's Foil Team,Gold
+1924291,ITA,Fencing,Men's Foil Team,Silver
+1924289,ITA,Fencing,Men's Foil Team,Silver
+1924287,ITA,Fencing,Men's Foil Team,Silver
+1924290,ITA,Fencing,Men's Foil Team,Silver
+1916213,FRA,Fencing,Men's Foil Team,Bronze
+1916215,FRA,Fencing,Men's Foil Team,Bronze
+1916216,FRA,Fencing,Men's Foil Team,Bronze
+1916217,FRA,Fencing,Men's Foil Team,Bronze
+1945132,CHN,Swimming,Men's 4 x 100m Medley Relay,Gold
+1945128,CHN,Swimming,Men's 4 x 100m Medley Relay,Gold
+1945149,CHN,Swimming,Men's 4 x 100m Medley Relay,Gold
+1945148,CHN,Swimming,Men's 4 x 100m Medley Relay,Gold
+1945127,CHN,Swimming,Men's 4 x 100m Medley Relay,Gold
+1935871,USA,Swimming,Men's 4 x 100m Medley Relay,Silver
+1935992,USA,Swimming,Men's 4 x 100m Medley Relay,Silver
+1935915,USA,Swimming,Men's 4 x 100m Medley Relay,Silver
+1935869,USA,Swimming,Men's 4 x 100m Medley Relay,Silver
+1935896,USA,Swimming,Men's 4 x 100m Medley Relay,Silver
+1935901,USA,Swimming,Men's 4 x 100m Medley Relay,Silver
+1935957,USA,Swimming,Men's 4 x 100m Medley Relay,Silver
+1909299,FRA,Swimming,Men's 4 x 100m Medley Relay,Bronze
+1909294,FRA,Swimming,Men's 4 x 100m Medley Relay,Bronze
+1909307,FRA,Swimming,Men's 4 x 100m Medley Relay,Bronze
+1909278,FRA,Swimming,Men's 4 x 100m Medley Relay,Bronze
+1909284,FRA,Swimming,Men's 4 x 100m Medley Relay,Bronze
+1909292,FRA,Swimming,Men's 4 x 100m Medley Relay,Bronze
+1935873,USA,Swimming,Women's 4 x 100m Medley Relay,Gold
+1935999,USA,Swimming,Women's 4 x 100m Medley Relay,Gold
+1935979,USA,Swimming,Women's 4 x 100m Medley Relay,Gold
+1935895,USA,Swimming,Women's 4 x 100m Medley Relay,Gold
+1935923,USA,Swimming,Women's 4 x 100m Medley Relay,Gold
+1935932,USA,Swimming,Women's 4 x 100m Medley Relay,Gold
+1935984,USA,Swimming,Women's 4 x 100m Medley Relay,Gold
+1935998,USA,Swimming,Women's 4 x 100m Medley Relay,Gold
+1946183,AUS,Swimming,Women's 4 x 100m Medley Relay,Silver
+1946174,AUS,Swimming,Women's 4 x 100m Medley Relay,Silver
+1946146,AUS,Swimming,Women's 4 x 100m Medley Relay,Silver
+1946212,AUS,Swimming,Women's 4 x 100m Medley Relay,Silver
+1946177,AUS,Swimming,Women's 4 x 100m Medley Relay,Silver
+1946198,AUS,Swimming,Women's 4 x 100m Medley Relay,Silver
+1946218,AUS,Swimming,Women's 4 x 100m Medley Relay,Silver
+1946190,AUS,Swimming,Women's 4 x 100m Medley Relay,Silver
+1945157,CHN,Swimming,Women's 4 x 100m Medley Relay,Bronze
+1945200,CHN,Swimming,Women's 4 x 100m Medley Relay,Bronze
+1945164,CHN,Swimming,Women's 4 x 100m Medley Relay,Bronze
+1945206,CHN,Swimming,Women's 4 x 100m Medley Relay,Bronze
+1945202,CHN,Swimming,Women's 4 x 100m Medley Relay,Bronze
+1945159,CHN,Swimming,Women's 4 x 100m Medley Relay,Bronze
+1945125,CHN,Swimming,Women's 4 x 100m Medley Relay,Bronze
+1562409,ITA,Tennis,Women's Doubles,Gold
+1910330,ITA,Tennis,Women's Doubles,Gold
+1979734,AIN,Tennis,Women's Doubles,Silver
+1979732,AIN,Tennis,Women's Doubles,Silver
+1563687,ESP,Tennis,Women's Doubles,Bronze
+1563681,ESP,Tennis,Women's Doubles,Bronze
+1970800,NED,3x3 Basketball,Men,Gold
+1970792,NED,3x3 Basketball,Men,Gold
+1970796,NED,3x3 Basketball,Men,Gold
+1970797,NED,3x3 Basketball,Men,Gold
+1568595,FRA,3x3 Basketball,Men,Silver
+1568603,FRA,3x3 Basketball,Men,Silver
+1568606,FRA,3x3 Basketball,Men,Silver
+1568608,FRA,3x3 Basketball,Men,Silver
+1943480,LTU,3x3 Basketball,Men,Bronze
+1943486,LTU,3x3 Basketball,Men,Bronze
+1943471,LTU,3x3 Basketball,Men,Bronze
+1943515,LTU,3x3 Basketball,Men,Bronze
+1898807,GER,3x3 Basketball,Women,Gold
+1898816,GER,3x3 Basketball,Women,Gold
+1898835,GER,3x3 Basketball,Women,Gold
+1898870,GER,3x3 Basketball,Women,Gold
+1958461,ESP,3x3 Basketball,Women,Silver
+1958573,ESP,3x3 Basketball,Women,Silver
+1958504,ESP,3x3 Basketball,Women,Silver
+1958475,ESP,3x3 Basketball,Women,Silver
+1954736,USA,3x3 Basketball,Women,Bronze
+1954768,USA,3x3 Basketball,Women,Bronze
+1954785,USA,3x3 Basketball,Women,Bronze
+1954738,USA,3x3 Basketball,Women,Bronze
+1957082,GBR,Cycling Track,Women's Team Sprint,Gold
+1912522,GBR,Cycling Track,Women's Team Sprint,Gold
+1912514,GBR,Cycling Track,Women's Team Sprint,Gold
+1912564,GBR,Cycling Track,Women's Team Sprint,Gold
+1945040,NZL,Cycling Track,Women's Team Sprint,Silver
+1945068,NZL,Cycling Track,Women's Team Sprint,Silver
+1945035,NZL,Cycling Track,Women's Team Sprint,Silver
+1945038,NZL,Cycling Track,Women's Team Sprint,Silver
+1889702,GER,Cycling Track,Women's Team Sprint,Bronze
+1889704,GER,Cycling Track,Women's Team Sprint,Bronze
+1889703,GER,Cycling Track,Women's Team Sprint,Bronze
+1889705,GER,Cycling Track,Women's Team Sprint,Bronze
+1915325,ITA,Shooting,Skeet Mixed Team,Gold
+1915333,ITA,Shooting,Skeet Mixed Team,Gold
+1944397,USA,Shooting,Skeet Mixed Team,Silver
+1944354,USA,Shooting,Skeet Mixed Team,Silver
+1913978,CHN,Shooting,Skeet Mixed Team,Bronze
+1961747,CHN,Shooting,Skeet Mixed Team,Bronze
+1558780,GER,Triathlon,Mixed Relay,Gold
+1558784,GER,Triathlon,Mixed Relay,Gold
+1558775,GER,Triathlon,Mixed Relay,Gold
+1558773,GER,Triathlon,Mixed Relay,Gold
+1930750,USA,Triathlon,Mixed Relay,Silver
+1930752,USA,Triathlon,Mixed Relay,Silver
+1930747,USA,Triathlon,Mixed Relay,Silver
+1930739,USA,Triathlon,Mixed Relay,Silver
+1904251,GBR,Triathlon,Mixed Relay,Bronze
+1904248,GBR,Triathlon,Mixed Relay,Bronze
+1904232,GBR,Triathlon,Mixed Relay,Bronze
+1904244,GBR,Triathlon,Mixed Relay,Bronze
+1969218,NED,Cycling Track,Men's Team Sprint,Gold
+1969182,NED,Cycling Track,Men's Team Sprint,Gold
+1969203,NED,Cycling Track,Men's Team Sprint,Gold
+1969204,NED,Cycling Track,Men's Team Sprint,Gold
+1912515,GBR,Cycling Track,Men's Team Sprint,Silver
+1912568,GBR,Cycling Track,Men's Team Sprint,Silver
+1912536,GBR,Cycling Track,Men's Team Sprint,Silver
+1912567,GBR,Cycling Track,Men's Team Sprint,Silver
+1940262,AUS,Cycling Track,Men's Team Sprint,Bronze
+1940263,AUS,Cycling Track,Men's Team Sprint,Bronze
+1940260,AUS,Cycling Track,Men's Team Sprint,Bronze
+1940267,AUS,Cycling Track,Men's Team Sprint,Bronze
+1908847,CHN,Artistic Swimming,Team,Gold
+1908846,CHN,Artistic Swimming,Team,Gold
+1908853,CHN,Artistic Swimming,Team,Gold
+1908850,CHN,Artistic Swimming,Team,Gold
+1908852,CHN,Artistic Swimming,Team,Gold
+1908855,CHN,Artistic Swimming,Team,Gold
+1908854,CHN,Artistic Swimming,Team,Gold
+1908851,CHN,Artistic Swimming,Team,Gold
+1908848,CHN,Artistic Swimming,Team,Gold
+1943038,USA,Artistic Swimming,Team,Silver
+1943040,USA,Artistic Swimming,Team,Silver
+1943042,USA,Artistic Swimming,Team,Silver
+1943043,USA,Artistic Swimming,Team,Silver
+1943044,USA,Artistic Swimming,Team,Silver
+1943046,USA,Artistic Swimming,Team,Silver
+1943048,USA,Artistic Swimming,Team,Silver
+1943049,USA,Artistic Swimming,Team,Silver
+1943045,USA,Artistic Swimming,Team,Silver
+1954818,ESP,Artistic Swimming,Team,Bronze
+1954815,ESP,Artistic Swimming,Team,Bronze
+1954814,ESP,Artistic Swimming,Team,Bronze
+1954819,ESP,Artistic Swimming,Team,Bronze
+1954816,ESP,Artistic Swimming,Team,Bronze
+1954813,ESP,Artistic Swimming,Team,Bronze
+1954811,ESP,Artistic Swimming,Team,Bronze
+1954809,ESP,Artistic Swimming,Team,Bronze
+1954817,ESP,Artistic Swimming,Team,Bronze
+1904165,ESP,Athletics,Marathon Race Walk Relay Mixed,Gold
+1905369,ESP,Athletics,Marathon Race Walk Relay Mixed,Gold
+1929767,ECU,Athletics,Marathon Race Walk Relay Mixed,Silver
+1930407,ECU,Athletics,Marathon Race Walk Relay Mixed,Silver
+1939848,AUS,Athletics,Marathon Race Walk Relay Mixed,Bronze
+1939791,AUS,Athletics,Marathon Race Walk Relay Mixed,Bronze
+1940264,AUS,Cycling Track,Men's Team Pursuit,Gold
+1940258,AUS,Cycling Track,Men's Team Pursuit,Gold
+1940265,AUS,Cycling Track,Men's Team Pursuit,Gold
+1940253,AUS,Cycling Track,Men's Team Pursuit,Gold
+1940256,AUS,Cycling Track,Men's Team Pursuit,Gold
+1912571,GBR,Cycling Track,Men's Team Pursuit,Silver
+1912575,GBR,Cycling Track,Men's Team Pursuit,Silver
+1912510,GBR,Cycling Track,Men's Team Pursuit,Silver
+1912560,GBR,Cycling Track,Men's Team Pursuit,Silver
+1957081,GBR,Cycling Track,Men's Team Pursuit,Silver
+1912557,GBR,Cycling Track,Men's Team Pursuit,Silver
+1923518,ITA,Cycling Track,Men's Team Pursuit,Bronze
+1923520,ITA,Cycling Track,Men's Team Pursuit,Bronze
+1923517,ITA,Cycling Track,Men's Team Pursuit,Bronze
+1923529,ITA,Cycling Track,Men's Team Pursuit,Bronze
+1923521,ITA,Cycling Track,Men's Team Pursuit,Bronze
+1955077,USA,Cycling Track,Women's Team Pursuit,Gold
+1955080,USA,Cycling Track,Women's Team Pursuit,Gold
+1955081,USA,Cycling Track,Women's Team Pursuit,Gold
+1955106,USA,Cycling Track,Women's Team Pursuit,Gold
+1955108,USA,Cycling Track,Women's Team Pursuit,Gold
+1955079,USA,Cycling Track,Women's Team Pursuit,Gold
+1945056,NZL,Cycling Track,Women's Team Pursuit,Silver
+1945080,NZL,Cycling Track,Women's Team Pursuit,Silver
+1945081,NZL,Cycling Track,Women's Team Pursuit,Silver
+1945061,NZL,Cycling Track,Women's Team Pursuit,Silver
+1945066,NZL,Cycling Track,Women's Team Pursuit,Silver
+1912519,GBR,Cycling Track,Women's Team Pursuit,Bronze
+1912507,GBR,Cycling Track,Women's Team Pursuit,Bronze
+1912532,GBR,Cycling Track,Women's Team Pursuit,Bronze
+1912538,GBR,Cycling Track,Women's Team Pursuit,Bronze
+1957083,GBR,Cycling Track,Women's Team Pursuit,Bronze
+1912508,GBR,Cycling Track,Women's Team Pursuit,Bronze
+1927393,CHN,Canoe Sprint,Men's Canoe Double 500m,Gold
+1927392,CHN,Canoe Sprint,Men's Canoe Double 500m,Gold
+1548871,ITA,Canoe Sprint,Men's Canoe Double 500m,Silver
+1548868,ITA,Canoe Sprint,Men's Canoe Double 500m,Silver
+1954023,ESP,Canoe Sprint,Men's Canoe Double 500m,Bronze
+1953996,ESP,Canoe Sprint,Men's Canoe Double 500m,Bronze
+1913740,GER,Canoe Sprint,Men's Kayak Four 500m,Gold
+1913736,GER,Canoe Sprint,Men's Kayak Four 500m,Gold
+1913746,GER,Canoe Sprint,Men's Kayak Four 500m,Gold
+1913737,GER,Canoe Sprint,Men's Kayak Four 500m,Gold
+1940222,AUS,Canoe Sprint,Men's Kayak Four 500m,Silver
+1940221,AUS,Canoe Sprint,Men's Kayak Four 500m,Silver
+1940217,AUS,Canoe Sprint,Men's Kayak Four 500m,Silver
+1940220,AUS,Canoe Sprint,Men's Kayak Four 500m,Silver
+1953992,ESP,Canoe Sprint,Men's Kayak Four 500m,Bronze
+1953983,ESP,Canoe Sprint,Men's Kayak Four 500m,Bronze
+1954051,ESP,Canoe Sprint,Men's Kayak Four 500m,Bronze
+1954008,ESP,Canoe Sprint,Men's Kayak Four 500m,Bronze
+1945383,NZL,Canoe Sprint,Women's Kayak Four 500m,Gold
+1945378,NZL,Canoe Sprint,Women's Kayak Four 500m,Gold
+1945392,NZL,Canoe Sprint,Women's Kayak Four 500m,Gold
+1945375,NZL,Canoe Sprint,Women's Kayak Four 500m,Gold
+1913800,GER,Canoe Sprint,Women's Kayak Four 500m,Silver
+1913749,GER,Canoe Sprint,Women's Kayak Four 500m,Silver
+1913793,GER,Canoe Sprint,Women's Kayak Four 500m,Silver
+1913743,GER,Canoe Sprint,Women's Kayak Four 500m,Silver
+1570556,HUN,Canoe Sprint,Women's Kayak Four 500m,Bronze
+1568745,HUN,Canoe Sprint,Women's Kayak Four 500m,Bronze
+1568350,HUN,Canoe Sprint,Women's Kayak Four 500m,Bronze
+1568750,HUN,Canoe Sprint,Women's Kayak Four 500m,Bronze
+1974002,MAR,Football,Men,Bronze
+1970338,MAR,Football,Men,Bronze
+1966721,MAR,Football,Men,Bronze
+1965671,MAR,Football,Men,Bronze
+1974721,MAR,Football,Men,Bronze
+1965956,MAR,Football,Men,Bronze
+1967241,MAR,Football,Men,Bronze
+1966630,MAR,Football,Men,Bronze
+1970731,MAR,Football,Men,Bronze
+1965995,MAR,Football,Men,Bronze
+1965809,MAR,Football,Men,Bronze
+1965515,MAR,Football,Men,Bronze
+1966539,MAR,Football,Men,Bronze
+1966919,MAR,Football,Men,Bronze
+1967172,MAR,Football,Men,Bronze
+1966639,MAR,Football,Men,Bronze
+1966642,MAR,Football,Men,Bronze
+1966624,MAR,Football,Men,Bronze
+1967053,MAR,Football,Men,Bronze
+1971941,NED,Hockey,Men,Gold
+1971905,NED,Hockey,Men,Gold
+1971929,NED,Hockey,Men,Gold
+1971922,NED,Hockey,Men,Gold
+1971917,NED,Hockey,Men,Gold
+1971904,NED,Hockey,Men,Gold
+1971921,NED,Hockey,Men,Gold
+1971911,NED,Hockey,Men,Gold
+1971976,NED,Hockey,Men,Gold
+1971980,NED,Hockey,Men,Gold
+1971934,NED,Hockey,Men,Gold
+1971909,NED,Hockey,Men,Gold
+1971956,NED,Hockey,Men,Gold
+1971932,NED,Hockey,Men,Gold
+1971910,NED,Hockey,Men,Gold
+1971963,NED,Hockey,Men,Gold
+1971968,NED,Hockey,Men,Gold
+1971952,NED,Hockey,Men,Gold
+1561321,GER,Hockey,Men,Silver
+1561319,GER,Hockey,Men,Silver
+1561323,GER,Hockey,Men,Silver
+1561318,GER,Hockey,Men,Silver
+1561325,GER,Hockey,Men,Silver
+1561362,GER,Hockey,Men,Silver
+1561360,GER,Hockey,Men,Silver
+1561365,GER,Hockey,Men,Silver
+1561316,GER,Hockey,Men,Silver
+1561413,GER,Hockey,Men,Silver
+1561322,GER,Hockey,Men,Silver
+1561381,GER,Hockey,Men,Silver
+1561320,GER,Hockey,Men,Silver
+1561324,GER,Hockey,Men,Silver
+1561377,GER,Hockey,Men,Silver
+1561374,GER,Hockey,Men,Silver
+1561386,GER,Hockey,Men,Silver
+1561402,GER,Hockey,Men,Silver
+1543019,IND,Hockey,Men,Bronze
+1543026,IND,Hockey,Men,Bronze
+1543059,IND,Hockey,Men,Bronze
+1543020,IND,Hockey,Men,Bronze
+1543033,IND,Hockey,Men,Bronze
+1543061,IND,Hockey,Men,Bronze
+1543022,IND,Hockey,Men,Bronze
+1543017,IND,Hockey,Men,Bronze
+1543028,IND,Hockey,Men,Bronze
+1543015,IND,Hockey,Men,Bronze
+1543064,IND,Hockey,Men,Bronze
+1543024,IND,Hockey,Men,Bronze
+1543029,IND,Hockey,Men,Bronze
+1543031,IND,Hockey,Men,Bronze
+1543021,IND,Hockey,Men,Bronze
+1543030,IND,Hockey,Men,Bronze
+1566451,AUT,Sailing,Mixed Dinghy,Gold
+1566447,AUT,Sailing,Mixed Dinghy,Gold
+1941435,JPN,Sailing,Mixed Dinghy,Silver
+1941438,JPN,Sailing,Mixed Dinghy,Silver
+1564652,SWE,Sailing,Mixed Dinghy,Bronze
+1564651,SWE,Sailing,Mixed Dinghy,Bronze
+1899650,ITA,Sailing,Mixed Multihull,Gold
+1899647,ITA,Sailing,Mixed Multihull,Gold
+1538041,ARG,Sailing,Mixed Multihull,Silver
+1538028,ARG,Sailing,Mixed Multihull,Silver
+1918835,NZL,Sailing,Mixed Multihull,Bronze
+1918832,NZL,Sailing,Mixed Multihull,Bronze
+1974038,CAN,Athletics,Men's 4 x 100m Relay,Gold
+1974049,CAN,Athletics,Men's 4 x 100m Relay,Gold
+1974065,CAN,Athletics,Men's 4 x 100m Relay,Gold
+1974072,CAN,Athletics,Men's 4 x 100m Relay,Gold
+1974096,CAN,Athletics,Men's 4 x 100m Relay,Gold
+1974289,CAN,Athletics,Men's 4 x 100m Relay,Gold
+1981059,RSA,Athletics,Men's 4 x 100m Relay,Silver
+4343340,RSA,Athletics,Men's 4 x 100m Relay,Silver
+1981060,RSA,Athletics,Men's 4 x 100m Relay,Silver
+1981055,RSA,Athletics,Men's 4 x 100m Relay,Silver
+4339445,RSA,Athletics,Men's 4 x 100m Relay,Silver
+1924439,GBR,Athletics,Men's 4 x 100m Relay,Bronze
+3557190,GBR,Athletics,Men's 4 x 100m Relay,Bronze
+1924431,GBR,Athletics,Men's 4 x 100m Relay,Bronze
+1924442,GBR,Athletics,Men's 4 x 100m Relay,Bronze
+1924457,GBR,Athletics,Men's 4 x 100m Relay,Bronze
+1960709,USA,Athletics,Women's 4 x 100m Relay,Gold
+1960115,USA,Athletics,Women's 4 x 100m Relay,Gold
+1961011,USA,Athletics,Women's 4 x 100m Relay,Gold
+1960181,USA,Athletics,Women's 4 x 100m Relay,Gold
+1965942,USA,Athletics,Women's 4 x 100m Relay,Gold
+1965868,USA,Athletics,Women's 4 x 100m Relay,Gold
+1924384,GBR,Athletics,Women's 4 x 100m Relay,Silver
+1956843,GBR,Athletics,Women's 4 x 100m Relay,Silver
+1924432,GBR,Athletics,Women's 4 x 100m Relay,Silver
+1924446,GBR,Athletics,Women's 4 x 100m Relay,Silver
+1924460,GBR,Athletics,Women's 4 x 100m Relay,Silver
+1924507,GBR,Athletics,Women's 4 x 100m Relay,Silver
+1920096,GER,Athletics,Women's 4 x 100m Relay,Bronze
+1920119,GER,Athletics,Women's 4 x 100m Relay,Bronze
+1920142,GER,Athletics,Women's 4 x 100m Relay,Bronze
+1920164,GER,Athletics,Women's 4 x 100m Relay,Bronze
+1920169,GER,Athletics,Women's 4 x 100m Relay,Bronze
+1964058,BRA,Beach Volleyball,Women,Gold
+1964088,BRA,Beach Volleyball,Women,Gold
+1967340,CAN,Beach Volleyball,Women,Silver
+1967346,CAN,Beach Volleyball,Women,Silver
+1976570,SUI,Beach Volleyball,Women,Bronze
+1976465,SUI,Beach Volleyball,Women,Bronze
+1913746,GER,Canoe Sprint,Men's Kayak Double 500m,Gold
+1913736,GER,Canoe Sprint,Men's Kayak Double 500m,Gold
+1570441,HUN,Canoe Sprint,Men's Kayak Double 500m,Silver
+1570845,HUN,Canoe Sprint,Men's Kayak Double 500m,Silver
+1940218,AUS,Canoe Sprint,Men's Kayak Double 500m,Bronze
+1940223,AUS,Canoe Sprint,Men's Kayak Double 500m,Bronze
+1927382,CHN,Canoe Sprint,Women's Canoe Double 500m,Gold
+1927383,CHN,Canoe Sprint,Women's Canoe Double 500m,Gold
+1897153,UKR,Canoe Sprint,Women's Canoe Double 500m,Silver
+1897155,UKR,Canoe Sprint,Women's Canoe Double 500m,Silver
+1964583,CAN,Canoe Sprint,Women's Canoe Double 500m,Bronze
+1964547,CAN,Canoe Sprint,Women's Canoe Double 500m,Bronze
+1945383,NZL,Canoe Sprint,Women's Kayak Double 500m,Gold
+1945378,NZL,Canoe Sprint,Women's Kayak Double 500m,Gold
+1568350,HUN,Canoe Sprint,Women's Kayak Double 500m,Silver
+1568750,HUN,Canoe Sprint,Women's Kayak Double 500m,Silver
+1913800,GER,Canoe Sprint,Women's Kayak Double 500m,Bronze
+1913749,GER,Canoe Sprint,Women's Kayak Double 500m,Bronze
+1570556,HUN,Canoe Sprint,Women's Kayak Double 500m,Bronze
+1568745,HUN,Canoe Sprint,Women's Kayak Double 500m,Bronze
+1923042,ITA,Cycling Track,Women's Madison,Gold
+1923048,ITA,Cycling Track,Women's Madison,Gold
+1912519,GBR,Cycling Track,Women's Madison,Silver
+1912507,GBR,Cycling Track,Women's Madison,Silver
+1969170,NED,Cycling Track,Women's Madison,Bronze
+1969173,NED,Cycling Track,Women's Madison,Bronze
+1942296,ESP,Football,Men,Gold
+1942269,ESP,Football,Men,Gold
+1942241,ESP,Football,Men,Gold
+1942076,ESP,Football,Men,Gold
+1942056,ESP,Football,Men,Gold
+1942037,ESP,Football,Men,Gold
+1942222,ESP,Football,Men,Gold
+1942301,ESP,Football,Men,Gold
+1942280,ESP,Football,Men,Gold
+1942033,ESP,Football,Men,Gold
+1942221,ESP,Football,Men,Gold
+1942259,ESP,Football,Men,Gold
+1942077,ESP,Football,Men,Gold
+1942257,ESP,Football,Men,Gold
+1942099,ESP,Football,Men,Gold
+1942039,ESP,Football,Men,Gold
+1942089,ESP,Football,Men,Gold
+1942256,ESP,Football,Men,Gold
+1942248,ESP,Football,Men,Gold
+1942289,ESP,Football,Men,Gold
+1942046,ESP,Football,Men,Gold
+1942104,ESP,Football,Men,Gold
+1900695,FRA,Football,Men,Silver
+1900683,FRA,Football,Men,Silver
+1900718,FRA,Football,Men,Silver
+4669223,FRA,Football,Men,Silver
+1900709,FRA,Football,Men,Silver
+1900672,FRA,Football,Men,Silver
+1900699,FRA,Football,Men,Silver
+1900626,FRA,Football,Men,Silver
+1900668,FRA,Football,Men,Silver
+1900674,FRA,Football,Men,Silver
+1900653,FRA,Football,Men,Silver
+1900694,FRA,Football,Men,Silver
+1900644,FRA,Football,Men,Silver
+3549727,FRA,Football,Men,Silver
+1900682,FRA,Football,Men,Silver
+1900702,FRA,Football,Men,Silver
+1900684,FRA,Football,Men,Silver
+1900641,FRA,Football,Men,Silver
+1900690,FRA,Football,Men,Silver
+1900651,FRA,Football,Men,Silver
+1900680,FRA,Football,Men,Silver
+1880591,GER,Football,Women,Bronze
+1880576,GER,Football,Women,Bronze
+1880566,GER,Football,Women,Bronze
+1880606,GER,Football,Women,Bronze
+1880595,GER,Football,Women,Bronze
+1880574,GER,Football,Women,Bronze
+1880572,GER,Football,Women,Bronze
+1880581,GER,Football,Women,Bronze
+1880584,GER,Football,Women,Bronze
+1880573,GER,Football,Women,Bronze
+1880564,GER,Football,Women,Bronze
+1880602,GER,Football,Women,Bronze
+1880565,GER,Football,Women,Bronze
+1880609,GER,Football,Women,Bronze
+1880575,GER,Football,Women,Bronze
+1880592,GER,Football,Women,Bronze
+1880583,GER,Football,Women,Bronze
+1880610,GER,Football,Women,Bronze
+1880571,GER,Football,Women,Bronze
+1880578,GER,Football,Women,Bronze
+1971974,NED,Hockey,Women,Gold
+1971927,NED,Hockey,Women,Gold
+1971955,NED,Hockey,Women,Gold
+1971960,NED,Hockey,Women,Gold
+1971978,NED,Hockey,Women,Gold
+1971940,NED,Hockey,Women,Gold
+1971948,NED,Hockey,Women,Gold
+1971903,NED,Hockey,Women,Gold
+1971975,NED,Hockey,Women,Gold
+1971945,NED,Hockey,Women,Gold
+1971950,NED,Hockey,Women,Gold
+1971919,NED,Hockey,Women,Gold
+1971942,NED,Hockey,Women,Gold
+1971965,NED,Hockey,Women,Gold
+1971973,NED,Hockey,Women,Gold
+1971958,NED,Hockey,Women,Gold
+1971923,NED,Hockey,Women,Gold
+1926915,CHN,Hockey,Women,Silver
+1926896,CHN,Hockey,Women,Silver
+1926914,CHN,Hockey,Women,Silver
+1926920,CHN,Hockey,Women,Silver
+1926893,CHN,Hockey,Women,Silver
+1926908,CHN,Hockey,Women,Silver
+1926901,CHN,Hockey,Women,Silver
+1926909,CHN,Hockey,Women,Silver
+1926894,CHN,Hockey,Women,Silver
+1926923,CHN,Hockey,Women,Silver
+1926898,CHN,Hockey,Women,Silver
+1926895,CHN,Hockey,Women,Silver
+1926926,CHN,Hockey,Women,Silver
+1926912,CHN,Hockey,Women,Silver
+1926922,CHN,Hockey,Women,Silver
+1926910,CHN,Hockey,Women,Silver
+1926916,CHN,Hockey,Women,Silver
+1538304,ARG,Hockey,Women,Bronze
+1538274,ARG,Hockey,Women,Bronze
+1538294,ARG,Hockey,Women,Bronze
+1538253,ARG,Hockey,Women,Bronze
+1538244,ARG,Hockey,Women,Bronze
+1538276,ARG,Hockey,Women,Bronze
+1538266,ARG,Hockey,Women,Bronze
+1538295,ARG,Hockey,Women,Bronze
+1538299,ARG,Hockey,Women,Bronze
+1538261,ARG,Hockey,Women,Bronze
+1538305,ARG,Hockey,Women,Bronze
+1538262,ARG,Hockey,Women,Bronze
+1538263,ARG,Hockey,Women,Bronze
+1538260,ARG,Hockey,Women,Bronze
+1538277,ARG,Hockey,Women,Bronze
+1900397,ARG,Hockey,Women,Bronze
+1902295,CHN,Table Tennis,Men's Team,Gold
+1902300,CHN,Table Tennis,Men's Team,Gold
+1902301,CHN,Table Tennis,Men's Team,Gold
+1563381,SWE,Table Tennis,Men's Team,Silver
+1563386,SWE,Table Tennis,Men's Team,Silver
+1563390,SWE,Table Tennis,Men's Team,Silver
+1889178,FRA,Table Tennis,Men's Team,Bronze
+1889176,FRA,Table Tennis,Men's Team,Bronze
+1889177,FRA,Table Tennis,Men's Team,Bronze
+1917987,USA,Volleyball,Men,Bronze
+1917988,USA,Volleyball,Men,Bronze
+1917991,USA,Volleyball,Men,Bronze
+1917993,USA,Volleyball,Men,Bronze
+1918000,USA,Volleyball,Men,Bronze
+1918002,USA,Volleyball,Men,Bronze
+1918003,USA,Volleyball,Men,Bronze
+1917982,USA,Volleyball,Men,Bronze
+1918007,USA,Volleyball,Men,Bronze
+1918009,USA,Volleyball,Men,Bronze
+1918011,USA,Volleyball,Men,Bronze
+1918012,USA,Volleyball,Men,Bronze
+1917994,USA,Volleyball,Men,Bronze
+1908852,CHN,Artistic Swimming,Duet,Gold
+1908853,CHN,Artistic Swimming,Duet,Gold
+1544151,GBR,Artistic Swimming,Duet,Silver
+1980935,GBR,Artistic Swimming,Duet,Silver
+1972513,NED,Artistic Swimming,Duet,Bronze
+1972512,NED,Artistic Swimming,Duet,Bronze
+1960604,USA,Athletics,Men's 4 x 400m Relay,Gold
+1960684,USA,Athletics,Men's 4 x 400m Relay,Gold
+1960590,USA,Athletics,Men's 4 x 400m Relay,Gold
+1960177,USA,Athletics,Men's 4 x 400m Relay,Gold
+1965202,USA,Athletics,Men's 4 x 400m Relay,Gold
+1965289,USA,Athletics,Men's 4 x 400m Relay,Gold
+1960111,USA,Athletics,Men's 4 x 400m Relay,Gold
+4979564,USA,Athletics,Men's 4 x 400m Relay,Gold
+4975921,BOT,Athletics,Men's 4 x 400m Relay,Silver
+1950939,BOT,Athletics,Men's 4 x 400m Relay,Silver
+1950897,BOT,Athletics,Men's 4 x 400m Relay,Silver
+1951506,BOT,Athletics,Men's 4 x 400m Relay,Silver
+1950918,BOT,Athletics,Men's 4 x 400m Relay,Silver
+1936983,BOT,Athletics,Men's 4 x 400m Relay,Silver
+1924406,GBR,Athletics,Men's 4 x 400m Relay,Bronze
+1924409,GBR,Athletics,Men's 4 x 400m Relay,Bronze
+4663897,GBR,Athletics,Men's 4 x 400m Relay,Bronze
+1924426,GBR,Athletics,Men's 4 x 400m Relay,Bronze
+1924430,GBR,Athletics,Men's 4 x 400m Relay,Bronze
+1956853,GBR,Athletics,Men's 4 x 400m Relay,Bronze
+1924402,GBR,Athletics,Men's 4 x 400m Relay,Bronze
+1960650,USA,Athletics,Women's 4 x 400m Relay,Gold
+4979555,USA,Athletics,Women's 4 x 400m Relay,Gold
+1960984,USA,Athletics,Women's 4 x 400m Relay,Gold
+1961016,USA,Athletics,Women's 4 x 400m Relay,Gold
+1960909,USA,Athletics,Women's 4 x 400m Relay,Gold
+1960179,USA,Athletics,Women's 4 x 400m Relay,Gold
+1965308,USA,Athletics,Women's 4 x 400m Relay,Gold
+1965868,USA,Athletics,Women's 4 x 400m Relay,Gold
+1972078,NED,Athletics,Women's 4 x 400m Relay,Silver
+1972288,NED,Athletics,Women's 4 x 400m Relay,Silver
+1972115,NED,Athletics,Women's 4 x 400m Relay,Silver
+1972240,NED,Athletics,Women's 4 x 400m Relay,Silver
+1972248,NED,Athletics,Women's 4 x 400m Relay,Silver
+4980004,NED,Athletics,Women's 4 x 400m Relay,Silver
+1972251,NED,Athletics,Women's 4 x 400m Relay,Silver
+1924383,GBR,Athletics,Women's 4 x 400m Relay,Bronze
+1924437,GBR,Athletics,Women's 4 x 400m Relay,Bronze
+1956846,GBR,Athletics,Women's 4 x 400m Relay,Bronze
+1924464,GBR,Athletics,Women's 4 x 400m Relay,Bronze
+1924463,GBR,Athletics,Women's 4 x 400m Relay,Bronze
+1924470,GBR,Athletics,Women's 4 x 400m Relay,Bronze
+1924506,GBR,Athletics,Women's 4 x 400m Relay,Bronze
+1924509,GBR,Athletics,Women's 4 x 400m Relay,Bronze
+1954698,USA,Basketball,Men,Gold
+1954701,USA,Basketball,Men,Gold
+1954714,USA,Basketball,Men,Gold
+1954700,USA,Basketball,Men,Gold
+1954724,USA,Basketball,Men,Gold
+1954705,USA,Basketball,Men,Gold
+1954684,USA,Basketball,Men,Gold
+1954683,USA,Basketball,Men,Gold
+1954709,USA,Basketball,Men,Gold
+1954688,USA,Basketball,Men,Gold
+1954699,USA,Basketball,Men,Gold
+1954687,USA,Basketball,Men,Gold
+1573636,FRA,Basketball,Men,Silver
+1573628,FRA,Basketball,Men,Silver
+1573627,FRA,Basketball,Men,Silver
+1573638,FRA,Basketball,Men,Silver
+1573640,FRA,Basketball,Men,Silver
+1573632,FRA,Basketball,Men,Silver
+1573630,FRA,Basketball,Men,Silver
+1573634,FRA,Basketball,Men,Silver
+1573633,FRA,Basketball,Men,Silver
+1573639,FRA,Basketball,Men,Silver
+1573660,FRA,Basketball,Men,Silver
+1573642,FRA,Basketball,Men,Silver
+1948421,SRB,Basketball,Men,Bronze
+1948420,SRB,Basketball,Men,Bronze
+1948413,SRB,Basketball,Men,Bronze
+1948404,SRB,Basketball,Men,Bronze
+1948416,SRB,Basketball,Men,Bronze
+1948407,SRB,Basketball,Men,Bronze
+1948411,SRB,Basketball,Men,Bronze
+1948417,SRB,Basketball,Men,Bronze
+1948408,SRB,Basketball,Men,Bronze
+1948405,SRB,Basketball,Men,Bronze
+1948402,SRB,Basketball,Men,Bronze
+1948418,SRB,Basketball,Men,Bronze
+1934586,SWE,Beach Volleyball,Men,Gold
+1934579,SWE,Beach Volleyball,Men,Gold
+1562864,GER,Beach Volleyball,Men,Silver
+1562868,GER,Beach Volleyball,Men,Silver
+1878383,NOR,Beach Volleyball,Men,Bronze
+1878386,NOR,Beach Volleyball,Men,Bronze
+1933816,POR,Cycling Track,Men's Madison,Gold
+1933821,POR,Cycling Track,Men's Madison,Gold
+1923518,ITA,Cycling Track,Men's Madison,Silver
+1923519,ITA,Cycling Track,Men's Madison,Silver
+1879180,DEN,Cycling Track,Men's Madison,Bronze
+1879160,DEN,Cycling Track,Men's Madison,Bronze
+1943575,USA,Football,Women,Gold
+1943553,USA,Football,Women,Gold
+1943542,USA,Football,Women,Gold
+1943555,USA,Football,Women,Gold
+1943580,USA,Football,Women,Gold
+1943566,USA,Football,Women,Gold
+1943588,USA,Football,Women,Gold
+1943596,USA,Football,Women,Gold
+1943591,USA,Football,Women,Gold
+1943558,USA,Football,Women,Gold
+1943586,USA,Football,Women,Gold
+1943550,USA,Football,Women,Gold
+1943576,USA,Football,Women,Gold
+1943587,USA,Football,Women,Gold
+1943585,USA,Football,Women,Gold
+1943567,USA,Football,Women,Gold
+1943547,USA,Football,Women,Gold
+1943574,USA,Football,Women,Gold
+4665325,USA,Football,Women,Gold
+1943569,USA,Football,Women,Gold
+1967608,BRA,Football,Women,Silver
+1967575,BRA,Football,Women,Silver
+1967629,BRA,Football,Women,Silver
+1967625,BRA,Football,Women,Silver
+1967616,BRA,Football,Women,Silver
+1967626,BRA,Football,Women,Silver
+1967602,BRA,Football,Women,Silver
+1967635,BRA,Football,Women,Silver
+1967574,BRA,Football,Women,Silver
+1967617,BRA,Football,Women,Silver
+1967599,BRA,Football,Women,Silver
+1967630,BRA,Football,Women,Silver
+1967636,BRA,Football,Women,Silver
+1967612,BRA,Football,Women,Silver
+1967628,BRA,Football,Women,Silver
+1967594,BRA,Football,Women,Silver
+1967565,BRA,Football,Women,Silver
+1967593,BRA,Football,Women,Silver
+1967623,BRA,Football,Women,Silver
+1967567,BRA,Football,Women,Silver
+1967606,BRA,Football,Women,Silver
+1967607,BRA,Football,Women,Silver
+1878514,NOR,Handball,Women,Gold
+1878518,NOR,Handball,Women,Gold
+1878496,NOR,Handball,Women,Gold
+1878486,NOR,Handball,Women,Gold
+1878515,NOR,Handball,Women,Gold
+1878492,NOR,Handball,Women,Gold
+1878516,NOR,Handball,Women,Gold
+1878511,NOR,Handball,Women,Gold
+1878493,NOR,Handball,Women,Gold
+1878509,NOR,Handball,Women,Gold
+1878501,NOR,Handball,Women,Gold
+1878487,NOR,Handball,Women,Gold
+1878500,NOR,Handball,Women,Gold
+1878495,NOR,Handball,Women,Gold
+1878490,NOR,Handball,Women,Gold
+1879834,FRA,Handball,Women,Silver
+1879845,FRA,Handball,Women,Silver
+1879853,FRA,Handball,Women,Silver
+1879854,FRA,Handball,Women,Silver
+1879842,FRA,Handball,Women,Silver
+1879856,FRA,Handball,Women,Silver
+1879826,FRA,Handball,Women,Silver
+1879830,FRA,Handball,Women,Silver
+1879839,FRA,Handball,Women,Silver
+1893824,FRA,Handball,Women,Silver
+1879831,FRA,Handball,Women,Silver
+1879846,FRA,Handball,Women,Silver
+1879847,FRA,Handball,Women,Silver
+1879836,FRA,Handball,Women,Silver
+1946320,FRA,Handball,Women,Silver
+1879835,FRA,Handball,Women,Silver
+1879851,FRA,Handball,Women,Silver
+1895245,DEN,Handball,Women,Bronze
+1895210,DEN,Handball,Women,Bronze
+1895215,DEN,Handball,Women,Bronze
+1895159,DEN,Handball,Women,Bronze
+1895232,DEN,Handball,Women,Bronze
+1895250,DEN,Handball,Women,Bronze
+1895246,DEN,Handball,Women,Bronze
+1895168,DEN,Handball,Women,Bronze
+1895224,DEN,Handball,Women,Bronze
+1895214,DEN,Handball,Women,Bronze
+1895187,DEN,Handball,Women,Bronze
+1895213,DEN,Handball,Women,Bronze
+1895152,DEN,Handball,Women,Bronze
+1895226,DEN,Handball,Women,Bronze
+1895166,DEN,Handball,Women,Bronze
+1902307,CHN,Table Tennis,Women's Team,Gold
+1902313,CHN,Table Tennis,Women's Team,Gold
+1902314,CHN,Table Tennis,Women's Team,Gold
+1931100,JPN,Table Tennis,Women's Team,Silver
+1931098,JPN,Table Tennis,Women's Team,Silver
+1931101,JPN,Table Tennis,Women's Team,Silver
+1936435,KOR,Table Tennis,Women's Team,Bronze
+1936419,KOR,Table Tennis,Women's Team,Bronze
+1936425,KOR,Table Tennis,Women's Team,Bronze
+1574049,FRA,Volleyball,Men,Gold
+1574045,FRA,Volleyball,Men,Gold
+1574055,FRA,Volleyball,Men,Gold
+1574057,FRA,Volleyball,Men,Gold
+1574048,FRA,Volleyball,Men,Gold
+1574061,FRA,Volleyball,Men,Gold
+1574041,FRA,Volleyball,Men,Gold
+1574067,FRA,Volleyball,Men,Gold
+1574046,FRA,Volleyball,Men,Gold
+1574058,FRA,Volleyball,Men,Gold
+1574060,FRA,Volleyball,Men,Gold
+1574065,FRA,Volleyball,Men,Gold
+1574043,FRA,Volleyball,Men,Gold
+1902882,POL,Volleyball,Men,Silver
+1902890,POL,Volleyball,Men,Silver
+1902892,POL,Volleyball,Men,Silver
+1902902,POL,Volleyball,Men,Silver
+1902893,POL,Volleyball,Men,Silver
+1902886,POL,Volleyball,Men,Silver
+1902901,POL,Volleyball,Men,Silver
+1902910,POL,Volleyball,Men,Silver
+1902881,POL,Volleyball,Men,Silver
+1902869,POL,Volleyball,Men,Silver
+1902875,POL,Volleyball,Men,Silver
+1902880,POL,Volleyball,Men,Silver
+1902870,POL,Volleyball,Men,Silver
+1964076,BRA,Volleyball,Women,Bronze
+1964152,BRA,Volleyball,Women,Bronze
+1964140,BRA,Volleyball,Women,Bronze
+1964180,BRA,Volleyball,Women,Bronze
+1964167,BRA,Volleyball,Women,Bronze
+1964169,BRA,Volleyball,Women,Bronze
+1964094,BRA,Volleyball,Women,Bronze
+1964065,BRA,Volleyball,Women,Bronze
+1964063,BRA,Volleyball,Women,Bronze
+1964106,BRA,Volleyball,Women,Bronze
+1964183,BRA,Volleyball,Women,Bronze
+1964136,BRA,Volleyball,Women,Bronze
+1964151,BRA,Volleyball,Women,Bronze
+1954878,ESP,Water Polo,Women,Gold
+1954897,ESP,Water Polo,Women,Gold
+1954877,ESP,Water Polo,Women,Gold
+1954893,ESP,Water Polo,Women,Gold
+1954895,ESP,Water Polo,Women,Gold
+1954875,ESP,Water Polo,Women,Gold
+1954900,ESP,Water Polo,Women,Gold
+1954894,ESP,Water Polo,Women,Gold
+1954880,ESP,Water Polo,Women,Gold
+1954874,ESP,Water Polo,Women,Gold
+1954881,ESP,Water Polo,Women,Gold
+1954886,ESP,Water Polo,Women,Gold
+1954903,ESP,Water Polo,Women,Gold
+1947514,AUS,Water Polo,Women,Silver
+1947523,AUS,Water Polo,Women,Silver
+1947513,AUS,Water Polo,Women,Silver
+1947506,AUS,Water Polo,Women,Silver
+1947540,AUS,Water Polo,Women,Silver
+1947497,AUS,Water Polo,Women,Silver
+1947508,AUS,Water Polo,Women,Silver
+1947541,AUS,Water Polo,Women,Silver
+1947546,AUS,Water Polo,Women,Silver
+1947498,AUS,Water Polo,Women,Silver
+1947528,AUS,Water Polo,Women,Silver
+1947512,AUS,Water Polo,Women,Silver
+1947515,AUS,Water Polo,Women,Silver
+1968845,NED,Water Polo,Women,Bronze
+1968848,NED,Water Polo,Women,Bronze
+1968857,NED,Water Polo,Women,Bronze
+1968858,NED,Water Polo,Women,Bronze
+1968860,NED,Water Polo,Women,Bronze
+1968855,NED,Water Polo,Women,Bronze
+1968851,NED,Water Polo,Women,Bronze
+1968847,NED,Water Polo,Women,Bronze
+1968856,NED,Water Polo,Women,Bronze
+1968850,NED,Water Polo,Women,Bronze
+1968854,NED,Water Polo,Women,Bronze
+1968853,NED,Water Polo,Women,Bronze
+1968846,NED,Water Polo,Women,Bronze
+1954742,USA,Basketball,Women,Gold
+1954748,USA,Basketball,Women,Gold
+1954739,USA,Basketball,Women,Gold
+1954730,USA,Basketball,Women,Gold
+1954734,USA,Basketball,Women,Gold
+1954757,USA,Basketball,Women,Gold
+1954752,USA,Basketball,Women,Gold
+1954729,USA,Basketball,Women,Gold
+1954753,USA,Basketball,Women,Gold
+1954758,USA,Basketball,Women,Gold
+1954754,USA,Basketball,Women,Gold
+1954735,USA,Basketball,Women,Gold
+1573445,FRA,Basketball,Women,Silver
+1573442,FRA,Basketball,Women,Silver
+1573452,FRA,Basketball,Women,Silver
+1573439,FRA,Basketball,Women,Silver
+1573454,FRA,Basketball,Women,Silver
+1573455,FRA,Basketball,Women,Silver
+1573451,FRA,Basketball,Women,Silver
+1573457,FRA,Basketball,Women,Silver
+1573440,FRA,Basketball,Women,Silver
+1573448,FRA,Basketball,Women,Silver
+1573449,FRA,Basketball,Women,Silver
+1573441,FRA,Basketball,Women,Silver
+1939955,AUS,Basketball,Women,Bronze
+1939956,AUS,Basketball,Women,Bronze
+1939970,AUS,Basketball,Women,Bronze
+1939971,AUS,Basketball,Women,Bronze
+1939943,AUS,Basketball,Women,Bronze
+1939952,AUS,Basketball,Women,Bronze
+1939964,AUS,Basketball,Women,Bronze
+1939948,AUS,Basketball,Women,Bronze
+1939946,AUS,Basketball,Women,Bronze
+1939954,AUS,Basketball,Women,Bronze
+1939959,AUS,Basketball,Women,Bronze
+1939967,AUS,Basketball,Women,Bronze
+1895223,DEN,Handball,Men,Gold
+1895248,DEN,Handball,Men,Gold
+1895241,DEN,Handball,Men,Gold
+1895238,DEN,Handball,Men,Gold
+1895239,DEN,Handball,Men,Gold
+1895202,DEN,Handball,Men,Gold
+1895227,DEN,Handball,Men,Gold
+1895228,DEN,Handball,Men,Gold
+1895237,DEN,Handball,Men,Gold
+1895172,DEN,Handball,Men,Gold
+1895235,DEN,Handball,Men,Gold
+1895161,DEN,Handball,Men,Gold
+1895178,DEN,Handball,Men,Gold
+1895234,DEN,Handball,Men,Gold
+1895236,DEN,Handball,Men,Gold
+1895180,DEN,Handball,Men,Gold
+1899256,GER,Handball,Men,Silver
+1899239,GER,Handball,Men,Silver
+1899226,GER,Handball,Men,Silver
+1899206,GER,Handball,Men,Silver
+1899237,GER,Handball,Men,Silver
+1899214,GER,Handball,Men,Silver
+1899227,GER,Handball,Men,Silver
+1899231,GER,Handball,Men,Silver
+1899185,GER,Handball,Men,Silver
+1899247,GER,Handball,Men,Silver
+1899193,GER,Handball,Men,Silver
+1899181,GER,Handball,Men,Silver
+1899252,GER,Handball,Men,Silver
+1899246,GER,Handball,Men,Silver
+3546884,GER,Handball,Men,Silver
+1899187,GER,Handball,Men,Silver
+1948272,ESP,Handball,Men,Bronze
+1948260,ESP,Handball,Men,Bronze
+1948239,ESP,Handball,Men,Bronze
+1948238,ESP,Handball,Men,Bronze
+1948246,ESP,Handball,Men,Bronze
+1948251,ESP,Handball,Men,Bronze
+1948281,ESP,Handball,Men,Bronze
+1948233,ESP,Handball,Men,Bronze
+1948252,ESP,Handball,Men,Bronze
+1948288,ESP,Handball,Men,Bronze
+1948280,ESP,Handball,Men,Bronze
+1948240,ESP,Handball,Men,Bronze
+1948268,ESP,Handball,Men,Bronze
+1948244,ESP,Handball,Men,Bronze
+1948278,ESP,Handball,Men,Bronze
+1921740,ITA,Volleyball,Women,Gold
+1921757,ITA,Volleyball,Women,Gold
+1921738,ITA,Volleyball,Women,Gold
+1921747,ITA,Volleyball,Women,Gold
+1921751,ITA,Volleyball,Women,Gold
+1921746,ITA,Volleyball,Women,Gold
+1921742,ITA,Volleyball,Women,Gold
+1921752,ITA,Volleyball,Women,Gold
+1921743,ITA,Volleyball,Women,Gold
+1969716,ITA,Volleyball,Women,Gold
+1921761,ITA,Volleyball,Women,Gold
+1921753,ITA,Volleyball,Women,Gold
+1921749,ITA,Volleyball,Women,Gold
+1917762,USA,Volleyball,Women,Silver
+1917759,USA,Volleyball,Women,Silver
+1917760,USA,Volleyball,Women,Silver
+1917765,USA,Volleyball,Women,Silver
+1917766,USA,Volleyball,Women,Silver
+1917769,USA,Volleyball,Women,Silver
+1917758,USA,Volleyball,Women,Silver
+1917738,USA,Volleyball,Women,Silver
+1917752,USA,Volleyball,Women,Silver
+1917741,USA,Volleyball,Women,Silver
+1917757,USA,Volleyball,Women,Silver
+1917756,USA,Volleyball,Women,Silver
+1917746,USA,Volleyball,Women,Silver
+1956434,SRB,Water Polo,Men,Gold
+1956444,SRB,Water Polo,Men,Gold
+1956459,SRB,Water Polo,Men,Gold
+1956456,SRB,Water Polo,Men,Gold
+1956426,SRB,Water Polo,Men,Gold
+1956427,SRB,Water Polo,Men,Gold
+1956432,SRB,Water Polo,Men,Gold
+1956440,SRB,Water Polo,Men,Gold
+1956466,SRB,Water Polo,Men,Gold
+1956465,SRB,Water Polo,Men,Gold
+1956457,SRB,Water Polo,Men,Gold
+1956438,SRB,Water Polo,Men,Gold
+1956448,SRB,Water Polo,Men,Gold
+1915766,CRO,Water Polo,Men,Silver
+1915768,CRO,Water Polo,Men,Silver
+1915778,CRO,Water Polo,Men,Silver
+1915781,CRO,Water Polo,Men,Silver
+1915784,CRO,Water Polo,Men,Silver
+1915769,CRO,Water Polo,Men,Silver
+1915792,CRO,Water Polo,Men,Silver
+1915791,CRO,Water Polo,Men,Silver
+1915802,CRO,Water Polo,Men,Silver
+1915790,CRO,Water Polo,Men,Silver
+1915801,CRO,Water Polo,Men,Silver
+1915782,CRO,Water Polo,Men,Silver
+1915793,CRO,Water Polo,Men,Silver
+1908370,USA,Water Polo,Men,Bronze
+1908360,USA,Water Polo,Men,Bronze
+1908369,USA,Water Polo,Men,Bronze
+1908365,USA,Water Polo,Men,Bronze
+1908353,USA,Water Polo,Men,Bronze
+1908352,USA,Water Polo,Men,Bronze
+1908357,USA,Water Polo,Men,Bronze
+1908371,USA,Water Polo,Men,Bronze
+1908350,USA,Water Polo,Men,Bronze
+1908354,USA,Water Polo,Men,Bronze
+1908355,USA,Water Polo,Men,Bronze
+1908361,USA,Water Polo,Men,Bronze
+1908359,USA,Water Polo,Men,Bronze
+1927515,CHN,Rhythmic Gymnastics,Group All-Around,Gold
+1927516,CHN,Rhythmic Gymnastics,Group All-Around,Gold
+1927517,CHN,Rhythmic Gymnastics,Group All-Around,Gold
+1927518,CHN,Rhythmic Gymnastics,Group All-Around,Gold
+1927519,CHN,Rhythmic Gymnastics,Group All-Around,Gold
+1908226,ISR,Rhythmic Gymnastics,Group All-Around,Silver
+1908240,ISR,Rhythmic Gymnastics,Group All-Around,Silver
+1908233,ISR,Rhythmic Gymnastics,Group All-Around,Silver
+1908235,ISR,Rhythmic Gymnastics,Group All-Around,Silver
+1908230,ISR,Rhythmic Gymnastics,Group All-Around,Silver
+1923700,ITA,Rhythmic Gymnastics,Group All-Around,Bronze
+1923701,ITA,Rhythmic Gymnastics,Group All-Around,Bronze
+1923699,ITA,Rhythmic Gymnastics,Group All-Around,Bronze
+1923703,ITA,Rhythmic Gymnastics,Group All-Around,Bronze
+1923704,ITA,Rhythmic Gymnastics,Group All-Around,Bronze
