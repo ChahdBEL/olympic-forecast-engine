@@ -18,3 +18,18 @@ Requires Python 3.12.
 | Olympics history 1896-2022 | https://www.kaggle.com/datasets/josephcheng123456/olympic-historical-dataset-from-olympediaorg | to be checked |
 
 Download the files into `data/raw/` (not committed).
+
+## Prepare the data
+Put the Kaggle files in `data/raw/paris2024/` and `data/raw/history/`, then:
+
+    python -m src.data             # builds data/processed/
+    python -m pytest               # data checks
+    python -m src.artifacts        # logs raw and processed data to W&B
+
+## Cleaning rules
+- One medal per (year, NOC, sport, event, medal type).
+- `medals.csv` is the reference for 2024 (1,044 medals); `medals_total.csv` misses one Indonesian medal.
+- History starts in 1984; 1996, 2000 and 2008 differ from the official tally by 1 or 2 medals.
+- ROC is merged with RUS and FRG with GER. AIN has no history.
+- Equestrian disciplines are merged; Trampolining is renamed Trampoline Gymnastics.
+- A height or weight of 0 is treated as missing.
