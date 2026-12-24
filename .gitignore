@@ -3,7 +3,5 @@ __pycache__/
 *.pyc
 .env
 wandb/
-data/raw/*
-!data/raw/.gitkeep
 *.zip
 .ipynb_checkpoints/

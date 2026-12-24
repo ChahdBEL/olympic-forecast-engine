@@ -14,22 +14,23 @@ Requires Python 3.12.
 ## Data
 | Dataset | Source | Licence |
 |---|---|---|
-| Paris 2024 | https://www.kaggle.com/datasets/piterfm/paris-2024-olympic-summer-games | to be checked |
-| Olympics history 1896-2022 | https://www.kaggle.com/datasets/josephcheng123456/olympic-historical-dataset-from-olympediaorg | to be checked |
+| Paris 2024 (piterfm) | https://www.kaggle.com/datasets/piterfm/paris-2024-olympic-summer-games | CC BY-NC-SA 4.0 |
+| Olympics history 1896-2022 (josephcheng123456, from Olympedia.org) | https://www.kaggle.com/datasets/josephcheng123456/olympic-historical-dataset-from-olympediaorg | CC0 |
 
-Download the files into `data/raw/` (not committed).
+Raw files are stored in `data/raw/paris2024/` and `data/raw/history/`. Processed files are in `data/processed/` and are cleaned and aggregated from these sources. The raw Paris 2024 files, and the parts derived from them, are shared under CC BY-NC-SA 4.0 for non-commercial use.
 
 ## Prepare the data
-Put the Kaggle files in `data/raw/paris2024/` and `data/raw/history/`, then:
-
     python -m src.data             # builds data/processed/
     python -m pytest               # data checks
     python -m src.artifacts        # logs raw and processed data to W&B
 
+## Experiment tracking
+W&B project: https://wandb.ai/chahdbel-projects/olympic-forecast
+
 ## Cleaning rules
 - One medal per (year, NOC, sport, event, medal type).
 - `medals.csv` is the reference for 2024 (1,044 medals); `medals_total.csv` misses one Indonesian medal.
-- History starts in 1984; 1996, 2000 and 2008 differ from the official tally by 1 or 2 medals.
+- History starts in 1984; in 1984-2000 and 2008 the rebuilt totals differ from the official tally by 1 to 3 medals. 2004, 2012, 2016 and 2020 match.
 - ROC is merged with RUS and FRG with GER. AIN has no history.
 - Equestrian disciplines are merged; Trampolining is renamed Trampoline Gymnastics.
 - A height or weight of 0 is treated as missing.
