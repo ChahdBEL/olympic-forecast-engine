@@ -35,6 +35,7 @@ with gr.Blocks(title="Olympic Forecast Engine") as demo:
         refresh,
         inputs=filters,
         outputs=overview_outputs + world_outputs,
+        trigger_mode="always_last",
     )
 
 if __name__ == "__main__":
