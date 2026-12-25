@@ -1,3 +1,4 @@
+import gradio as gr
 import pandas as pd
 
 from src import photos
@@ -57,3 +58,12 @@ def test_every_scheduled_venue_has_coordinates():
     assert set(load("schedule")["venue_name"].dropna()) <= set(coords["venue"])
     assert coords["venue"].is_unique
     assert coords["lat"].between(-18, 51).all() and coords["lon"].between(-150, 8).all()
+
+
+def test_athlete_picker_accepts_a_selection_replaced_by_a_newer_search():
+    with gr.Blocks():
+        _, outputs = athletes.build()
+    picker = outputs[0]
+    picker.choices = [("Newer result", 1545688)]
+    assert picker.preprocess(1909107) == 1909107
+    assert "Search and select" in athletes.card("not a code")

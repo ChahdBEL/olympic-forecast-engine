@@ -48,10 +48,11 @@ def avatar(name):
 
 
 def card(code):
-    if code is None:
-        return "<p>Search and select an athlete to see the profile.</p>"
     athletes = load("athletes")
-    athlete = athletes[athletes["code"] == code].iloc[0]
+    found = athletes[athletes["code"] == code]
+    if found.empty:
+        return "<p>Search and select an athlete to see the profile.</p>"
+    athlete = found.iloc[0]
     name = display_name(athlete["name"])
     photo = None
     if pd.notna(athlete["birth_date"]) and athlete["disciplines"]:
@@ -115,7 +116,7 @@ def age_box(athletes, sports):
 def build():
     with gr.Row():
         query = gr.Textbox(label="Search by name", placeholder="e.g. Sedjati")
-        athlete = gr.Dropdown([], value=None, label="Athlete", filterable=False)
+        athlete = gr.Dropdown([], value=None, label="Athlete", allow_custom_value=True)
     profile = gr.HTML(card(None))
     with gr.Row():
         violin = gr.Plot(show_label=False)
