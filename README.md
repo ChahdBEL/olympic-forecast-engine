@@ -16,8 +16,9 @@ Requires Python 3.12.
 |---|---|---|
 | Paris 2024 (piterfm) | https://www.kaggle.com/datasets/piterfm/paris-2024-olympic-summer-games | CC BY-NC-SA 4.0 |
 | Olympics history 1896-2022 (josephcheng123456, from Olympedia.org) | https://www.kaggle.com/datasets/josephcheng123456/olympic-historical-dataset-from-olympediaorg | CC0 |
+| Paris 2024 competition venues (data.gouv.fr), venue coordinates only | https://www.data.gouv.fr/datasets/paris-2024-sites-de-competition | Licence Ouverte 2.0 |
 
-Raw files are stored in `data/raw/paris2024/` and `data/raw/history/`. Processed files are in `data/processed/` and are cleaned and aggregated from these sources. The raw Paris 2024 files, and the parts derived from them, are shared under CC BY-NC-SA 4.0 for non-commercial use.
+Raw files are stored in `data/raw/paris2024/` and `data/raw/history/`. `data/venue_coords.csv` holds the coordinates of the 35 competition venues, matched by site code (nearby sites of one venue are averaged). Processed files are in `data/processed/` and are cleaned and aggregated from these sources. The raw Paris 2024 files, and the parts derived from them, are shared under CC BY-NC-SA 4.0 for non-commercial use.
 
 ## Prepare the data
     python -m src.data             # builds data/processed/

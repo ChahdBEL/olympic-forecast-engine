@@ -11,6 +11,7 @@ class Selection(NamedTuple):
     medals: pd.DataFrame
     athletes: pd.DataFrame
     events: pd.DataFrame
+    sessions: pd.DataFrame
 
 
 def country_choices():
@@ -29,6 +30,24 @@ def by_country_and_sport(table, nocs, sports):
     if sports:
         table = table[table["sport"].isin(sports)]
     return table
+
+
+def filter_sessions(nocs, sports, medal_types):
+    sessions = load("schedule")
+    if nocs:
+        athletes = load("athletes")
+        entered = athletes[athletes["noc"].isin(nocs)]["disciplines"].explode().dropna()
+        sessions = sessions[sessions["discipline"].isin(entered)]
+    if sports:
+        sessions = sessions[sessions["discipline"].isin(sports)]
+    if set(medal_types) != set(MEDAL_TYPES):
+        codes = set()
+        if set(medal_types) & {"Gold", "Silver"}:
+            codes.add(1)
+        if "Bronze" in medal_types:
+            codes.update({1, 3})
+        sessions = sessions[sessions["event_medal"].isin(codes)]
+    return sessions
 
 
 def filter_data(nocs=None, sports=None, medal_types=None):
@@ -56,4 +75,4 @@ def filter_data(nocs=None, sports=None, medal_types=None):
         won = pd.MultiIndex.from_frame(medals[["sport", "event"]])
         events = events[pd.MultiIndex.from_frame(events[["sport", "event"]]).isin(won)]
 
-    return Selection(medals, athletes, events)
+    return Selection(medals, athletes, events, filter_sessions(nocs, sports, medal_types))

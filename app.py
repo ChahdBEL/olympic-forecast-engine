@@ -3,14 +3,25 @@ import os
 import gradio as gr
 
 from src.filters import MEDAL_TYPES, country_choices, filter_data, sport_choices
-from src.tabs import overview, world
-
-pending = ["Athletes", "Schedule & Venues", "Forecast"]
+from src.tabs import athletes, overview, schedule, world
 
 
-def refresh(nocs, sports, medal_types):
+def refresh(nocs, sports, medal_types, query, day):
     selection = filter_data(nocs, sports, medal_types)
-    return overview.update(selection, sports) + world.update(selection, nocs)
+    return (
+        overview.update(selection, sports)
+        + world.update(selection, nocs)
+        + athletes.update(selection, sports, query)
+        + schedule.update(selection, day)
+    )
+
+
+def search_athletes(nocs, sports, medal_types, query):
+    return athletes.athlete_list(filter_data(nocs, sports, medal_types).athletes, query)
+
+
+def change_day(nocs, sports, medal_types, day):
+    return schedule.timeline(filter_data(nocs, sports, medal_types).sessions, day)
 
 
 with gr.Blocks(title="Olympic Forecast Engine") as demo:
@@ -25,18 +36,23 @@ with gr.Blocks(title="Olympic Forecast Engine") as demo:
         overview_outputs = overview.build()
     with gr.Tab("Global & Continental"):
         world_outputs = world.build()
-    for name in pending:
-        with gr.Tab(name):
-            gr.Markdown("Coming soon.")
+    with gr.Tab("Athletes"):
+        query, athlete_outputs = athletes.build()
+    with gr.Tab("Schedule & Venues"):
+        day, schedule_outputs = schedule.build()
+    with gr.Tab("Forecast"):
+        gr.Markdown("Coming soon.")
 
     filters = [country, sport, medal]
     gr.on(
         [demo.load] + [item.change for item in filters],
         refresh,
-        inputs=filters,
-        outputs=overview_outputs + world_outputs,
+        inputs=filters + [query, day],
+        outputs=overview_outputs + world_outputs + athlete_outputs + schedule_outputs,
         trigger_mode="always_last",
     )
+    query.change(search_athletes, filters + [query], athlete_outputs[0], trigger_mode="always_last")
+    day.change(change_day, filters + [day], schedule_outputs[0])
 
 if __name__ == "__main__":
     demo.launch(server_name="0.0.0.0", server_port=int(os.environ.get("PORT", "7860")))
