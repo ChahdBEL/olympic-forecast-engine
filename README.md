@@ -43,6 +43,14 @@ Each (country, sport) has a chance of at least one medal and an expected count; 
 
 Why last Games' athletes: in a backtest on 2012, 2016 and 2020 it gave a lower country MAE (1.34) than averaging the last 2 (1.36), last 3 (1.40) or all editions since 1996 (1.43). France hosted in 2024, so its forecast may still be too high. Explanations are SHAP values from LightGBM.
 
+## Monitoring
+Each prediction in the app is logged to W&B: inputs, result, latency, model version and the 👍/👎 rating, plus drift scores (PSI of the last 100 queries against the training data, from 20 queries on). Logging runs in the background: if W&B is unavailable the app keeps working. Set `WANDB_API_KEY` as a secret on the host. Deployed traffic is tagged `live`, local traffic `test`.
+
+    python -m src.traffic --count 100              # labelled test queries like normal use
+    python -m src.traffic --count 100 --shifted    # very large teams, to show that drift is detected
+
+PSI above 0.25 is a common rule of thumb for a large shift. Small samples make PSI noisy.
+
 ## Cleaning rules
 - One medal per (year, NOC, sport, event, medal type).
 - `medals.csv` is the reference for 2024 (1,044 medals); `medals_total.csv` misses one Indonesian medal.

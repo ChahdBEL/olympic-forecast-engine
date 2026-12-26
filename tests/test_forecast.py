@@ -38,4 +38,4 @@ def test_tab_updates_for_filters():
         figure, table = forecast.update(nocs, sports)
         assert figure is not None
         assert len(table) <= 100
-    assert "No forecast" in forecast.run_prediction("ALG", "Chess", *([1] * 7), False)
+    assert "No forecast" in forecast.run_prediction("ALG", "Chess", *([1] * 7), False)[0]

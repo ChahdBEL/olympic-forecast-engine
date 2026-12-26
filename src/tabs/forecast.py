@@ -1,3 +1,4 @@
+import time
 from html import escape
 
 import gradio as gr
@@ -6,6 +7,7 @@ import plotly.express as px
 
 from src.data import ROOT, load
 from src.filters import country_choices
+from src.monitoring import log_feedback, log_prediction
 from src.predict import DROPPED_SPORTS, NEW_SPORTS, bundle, inputs_for, predict
 from src.tabs.overview import empty_figure, style
 
@@ -107,11 +109,23 @@ def result_html(noc, sport, result):
 
 def run_prediction(noc, sport, *numbers):
     values = dict(zip(NAMES, numbers))
+    start = time.perf_counter()
     try:
-        result = predict(noc, sport, values)
+        result, message = predict(noc, sport, values), None
     except ValueError as error:
-        return f"<p><b>{escape(str(error))}</b></p>"
-    return result_html(str(noc).upper(), str(sport), result)
+        result, message = None, f"<p><b>{escape(str(error))}</b></p>"
+    record = log_prediction(noc, sport, values, result, (time.perf_counter() - start) * 1000)
+    if result is None:
+        return message, None, gr.update(visible=False), ""
+    return result_html(str(noc).upper(), str(sport), result), record, gr.update(visible=True), ""
+
+
+def rate(record, vote):
+    if record is None:
+        return None, gr.update(visible=False), ""
+    sent = log_feedback(record, vote)
+    note = "Thanks, your feedback was recorded." if sent else "Thanks. Feedback logging is not available right now."
+    return None, gr.update(visible=False), note
 
 
 def build():
@@ -134,6 +148,14 @@ def build():
         fields.append(gr.Checkbox(value=start["host"], label="Country hosts the Games"))
     button = gr.Button("Predict", variant="primary")
     output = gr.HTML()
+    last = gr.State(None)
+    with gr.Row(visible=False) as votes:
+        up = gr.Button("👍 Useful")
+        down = gr.Button("👎 Not useful")
+    note = gr.Markdown()
+    gr.Markdown("Predictions and ratings are logged to Weights & Biases to monitor the model.")
     gr.on([noc.change, sport.change], prefill, [noc, sport], fields, trigger_mode="always_last")
-    button.click(run_prediction, [noc, sport] + fields, output)
+    button.click(run_prediction, [noc, sport] + fields, [output, last, votes, note])
+    up.click(lambda record: rate(record, "up"), last, [last, votes, note])
+    down.click(lambda record: rate(record, "down"), last, [last, votes, note])
     return [plot, table]
