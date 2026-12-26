@@ -5,6 +5,17 @@ import gradio as gr
 from src.filters import MEDAL_TYPES, country_choices, filter_data, sport_choices
 from src.tabs import athletes, overview, schedule, world
 
+HEAD = """
+<script>
+document.addEventListener("click", (event) => {
+  const wrap = event.target.closest(".secondary-wrap");
+  if (wrap && event.target.tagName !== "INPUT" && !event.target.closest(".remove-all")) {
+    wrap.querySelector("input")?.focus();
+  }
+});
+</script>
+"""
+
 
 def refresh(nocs, sports, medal_types, query, day):
     selection = filter_data(nocs, sports, medal_types)
@@ -55,4 +66,4 @@ with gr.Blocks(title="Olympic Forecast Engine") as demo:
     day.change(change_day, filters + [day], schedule_outputs[0])
 
 if __name__ == "__main__":
-    demo.launch(server_name="0.0.0.0", server_port=int(os.environ.get("PORT", "7860")))
+    demo.launch(server_name="0.0.0.0", server_port=int(os.environ.get("PORT", "7860")), head=HEAD)
