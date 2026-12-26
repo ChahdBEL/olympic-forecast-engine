@@ -1,0 +1,35 @@
+{
+  "lightgbm": {
+    "pr_auc": 0.7727004574278638,
+    "brier": 0.100801193978479,
+    "log_loss": 0.3214745370637357,
+    "country_mae": 1.2270275725220339,
+    "country_rmse": 2.4358169528262867,
+    "spearman": 0.8481834527998169,
+    "unscaled_country_mae": 1.2753344054264155,
+    "unscaled_country_rmse": 2.8018312579749387,
+    "unscaled_spearman": 0.8467329263855489
+  },
+  "previous_games": {
+    "pr_auc": 0.5776423873261872,
+    "brier": 0.12436543539348262,
+    "log_loss": 0.4079097469821888,
+    "country_mae": 1.390403636693125,
+    "country_rmse": 3.115160291191289,
+    "spearman": 0.8395066034658694,
+    "unscaled_country_mae": 1.383495145631068,
+    "unscaled_country_rmse": 3.2894358710141414,
+    "unscaled_spearman": 0.8397650379774263
+  },
+  "three_games_average": {
+    "pr_auc": 0.644506825523526,
+    "brier": 0.11538234160224214,
+    "log_loss": 0.37858158280191556,
+    "country_mae": 1.3898568612385382,
+    "country_rmse": 2.924806327782861,
+    "spearman": 0.8515360260394053,
+    "unscaled_country_mae": 1.4045307443365695,
+    "unscaled_country_rmse": 3.2446121633586475,
+    "unscaled_spearman": 0.8547322515415804
+  }
+}
