@@ -135,6 +135,33 @@ def paris_panel(athletes, medals, events):
     return assemble_panel(entrants, medals.assign(year=2024), counts)
 
 
+def score(value):
+    if pd.isna(value):
+        return ""
+    text = str(value)
+    return text[:-2] if text.endswith(".0") else text
+
+
+def clean_results(results):
+    table = pd.DataFrame({
+        "date": results["date"].str[:10], "sport": results["discipline_name"].replace(SPORT_MAP),
+        "round": results["event_stage"], "stage": results["stage"], "match": results["stage_code"],
+        "time": results["date"], "name": results["participant_name"], "noc": results["participant_country_code"],
+        "result": results["result"].map(score), "outcome": results["result_WLT"], "rank": results["rank"],
+    })
+    keys = ["sport", "match", "time"]
+    paired = table["outcome"].notna() & (table.groupby(keys)["name"].transform("size") == 2)
+    matches = table[paired].sort_values(keys + ["outcome"], ascending=[True, True, True, False])
+    first = matches.drop_duplicates(keys, keep="first")
+    second = matches.drop_duplicates(keys, keep="last")[keys + ["name", "noc", "result"]]
+    second = second.rename(columns={"name": "opponent", "noc": "opponent_noc", "result": "opponent_result"})
+    table = pd.concat([first.merge(second, on=keys), table[~paired]], ignore_index=True)
+    table = table.sort_values(["sport", "time", "round", "rank", "name"])
+    columns = ["date", "sport", "round", "stage", "name", "noc", "result", "opponent", "opponent_noc",
+               "opponent_result", "rank"]
+    return table[columns]
+
+
 def build():
     athletes = clean_athletes(pd.read_csv(PARIS / "athletes.csv"))
     medals = clean_medals(pd.read_csv(PARIS / "medals.csv"))
@@ -156,6 +183,8 @@ def build():
     events.to_csv(PROCESSED / "events.csv", index=False)
     pd.read_csv(PARIS / "venues.csv").to_csv(PROCESSED / "venues.csv", index=False)
     panel.to_csv(PROCESSED / "panel.csv", index=False)
+    matches = pd.concat([pd.read_csv(path, low_memory=False) for path in sorted((PARIS / "results").glob("*.csv"))])
+    clean_results(matches).to_csv(PROCESSED / "results.csv", index=False)
     return panel
 
 

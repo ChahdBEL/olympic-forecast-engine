@@ -38,10 +38,17 @@ One row is a (year, NOC, sport) with at least one athlete entered, 1996-2024. Fe
 
 ## Forecast LA 2028
     python -m src.simulate             # 10,000 simulated Games, saved in data/processed/
+    python -m src.backtest             # past Games predictions for the Time Machine
 
 Each (country, sport) has a chance of at least one medal and an expected count; totals are scaled to the medals available in each sport. A shared random effect per country widens the ranges; its size was chosen so the 80% range covers about 80% of medal-winning countries in 2016 and 2020. Assumptions: 2024 athletes, 2024 events plus the LA 2028 additions for athletics, swimming, boxing, archery, golf, artistic gymnastics, table tennis and sport climbing ([IOC](https://www.olympics.com/ioc/news/la28-event-programme-marks-strong-commitment-towards-innovation-and-gender-equality)). Sports with no 2024 entry are not forecast.
 
 Why last Games' athletes: in a backtest on 2012, 2016 and 2020 it gave a lower country MAE (1.34) than averaging the last 2 (1.36), last 3 (1.40) or all editions since 1996 (1.43). France hosted in 2024, so its forecast may still be too high. Explanations are SHAP values from LightGBM.
+
+## Extra views
+- **Results**: Paris 2024 rounds and head-to-head matches, following the sidebar filters.
+- **Spotlight & Duel**: Algeria's history and LA 2028 chances, and a side by side comparison of two countries.
+- **Time Machine**: what the model predicted for 2016, 2020 (validation) and 2024 (test), with over and under-performers. Rebuild with `python -m src.backtest` after changing the model.
+- **CSV download**: the filtered medals and the LA 2028 forecast.
 
 ## Monitoring
 Each prediction in the app is logged to W&B: inputs, result, latency, model version and the 👍/👎 rating, plus drift scores (PSI of the last 100 queries against the training data, from 20 queries on). Logging runs in the background: if W&B is unavailable the app keeps working. Set `WANDB_API_KEY` as a secret on the host. Deployed traffic is tagged `live`, local traffic `test`.

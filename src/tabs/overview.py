@@ -26,7 +26,7 @@ def kpi_cards(values):
         "<div style='flex:1;min-width:130px;padding:16px;border-radius:10px;"
         "border:1px solid var(--border-color-primary)'>"
         f"<div style='opacity:.7'>{label}</div>"
-        f"<div style='font-size:2rem;font-weight:700'>{value:,}</div></div>"
+        f"<div style='font-size:2rem;font-weight:700'>{value if isinstance(value, str) else f'{value:,}'}</div></div>"
         for label, value in values.items()
     )
     return f"<div style='display:flex;flex-wrap:wrap;gap:12px'>{cards}</div>"
