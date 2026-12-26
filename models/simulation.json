@@ -1,0 +1,8 @@
+{
+  "sigma": 0.1,
+  "simulations": 10000,
+  "coverage": {
+    "coverage": 0.8764481028094366,
+    "coverage_medal_countries": 0.777511961722488
+  }
+}

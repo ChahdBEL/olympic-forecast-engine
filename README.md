@@ -36,6 +36,13 @@ W&B project: https://wandb.ai/chahdbel-projects/olympic-forecast
 
 One row is a (year, NOC, sport) with at least one athlete entered, 1996-2024. Features use only information known before the Games. Validation uses expanding time windows (2016, 2020); 2024 is the final test.
 
+## Forecast LA 2028
+    python -m src.simulate             # 10,000 simulated Games, saved in data/processed/
+
+Each (country, sport) has a chance of at least one medal and an expected count; totals are scaled to the medals available in each sport. A shared random effect per country widens the ranges; its size was chosen so the 80% range covers about 80% of medal-winning countries in 2016 and 2020. Assumptions: 2024 athletes, 2024 events plus the LA 2028 additions for athletics, swimming, boxing, archery, golf, artistic gymnastics, table tennis and sport climbing ([IOC](https://www.olympics.com/ioc/news/la28-event-programme-marks-strong-commitment-towards-innovation-and-gender-equality)). Sports with no 2024 entry are not forecast.
+
+Why last Games' athletes: in a backtest on 2012, 2016 and 2020 it gave a lower country MAE (1.34) than averaging the last 2 (1.36), last 3 (1.40) or all editions since 1996 (1.43). France hosted in 2024, so its forecast may still be too high. Explanations are SHAP values from LightGBM.
+
 ## Cleaning rules
 - One medal per (year, NOC, sport, event, medal type).
 - `medals.csv` is the reference for 2024 (1,044 medals); `medals_total.csv` misses one Indonesian medal.

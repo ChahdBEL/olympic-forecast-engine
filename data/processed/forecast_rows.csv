@@ -1,0 +1,2022 @@
+noc,sport,athletes,events,medals_2024,probability,expected
+AFG,Athletics,2,49,0.0,0.0174,0.0184
+AFG,Cycling Road,2,4,0.0,0.0223,0.0227
+AFG,Judo,1,15,0.0,0.008,0.0081
+AFG,Swimming,1,41,0.0,0.0082,0.0083
+ALB,Athletics,2,49,0.0,0.0203,0.0213
+ALB,Shooting,1,15,0.0,0.016,0.0163
+ALB,Swimming,2,41,0.0,0.0125,0.0211
+ALB,Wrestling,3,18,2.0,0.4232,0.6239
+ALG,Artistic Gymnastics,1,15,1.0,0.3191,0.3193
+ALG,Athletics,8,49,1.0,0.5855,0.6235
+ALG,Badminton,2,5,0.0,0.0218,0.0219
+ALG,Boxing,5,14,1.0,0.6695,0.941
+ALG,Canoe Slalom,1,6,0.0,0.0306,0.0306
+ALG,Cycling Road,2,4,0.0,0.0273,0.0274
+ALG,Fencing,5,12,0.0,0.1671,0.2042
+ALG,Judo,3,15,0.0,0.1675,0.1784
+ALG,Rowing,2,14,0.0,0.0402,0.0409
+ALG,Sailing,1,10,0.0,0.0174,0.0174
+ALG,Shooting,3,15,0.0,0.1536,0.1635
+ALG,Swimming,2,41,0.0,0.0184,0.0195
+ALG,Table Tennis,2,6,0.0,0.0268,0.0271
+ALG,Weightlifting,1,10,0.0,0.0618,0.0618
+ALG,Wrestling,8,18,0.0,0.5568,0.7083
+AND,Athletics,1,49,0.0,0.0103,0.0104
+AND,Canoe Slalom,1,6,0.0,0.0235,0.0235
+ANG,Athletics,1,49,0.0,0.0112,0.0112
+ANG,Canoe Sprint,2,10,0.0,0.0478,0.0488
+ANG,Handball,15,2,0.0,0.1178,0.1179
+ANG,Judo,1,15,0.0,0.0101,0.0101
+ANG,Rowing,1,14,0.0,0.0099,0.0099
+ANG,Sailing,3,10,0.0,0.0677,0.068
+ANG,Swimming,2,41,0.0,0.0134,0.0152
+ANT,Athletics,2,49,0.0,0.0175,0.0185
+ANT,Sailing,1,10,0.0,0.0089,0.0089
+ANT,Swimming,2,41,0.0,0.0104,0.0159
+ARG,Archery,1,6,0.0,0.0191,0.0191
+ARG,Athletics,6,49,0.0,0.1174,0.1417
+ARG,Canoe Sprint,2,10,0.0,0.0445,0.0457
+ARG,Cycling BMX Freestyle,1,2,1.0,0.3999,0.4014
+ARG,Cycling BMX Racing,2,2,0.0,0.0491,0.0503
+ARG,Cycling Road,1,4,0.0,0.0144,0.0144
+ARG,Equestrian,1,6,0.0,0.0111,0.0111
+ARG,Fencing,1,12,0.0,0.0226,0.0226
+ARG,Football,18,2,0.0,0.1144,0.1145
+ARG,Golf,2,3,0.0,0.0609,0.061
+ARG,Handball,15,2,0.0,0.1458,0.1458
+ARG,Hockey,34,2,1.0,0.6152,0.6412
+ARG,Judo,1,15,0.0,0.0668,0.067
+ARG,Modern Pentathlon,1,2,0.0,0.0295,0.0295
+ARG,Rowing,4,14,0.0,0.0908,0.0934
+ARG,Rugby Sevens,14,2,0.0,0.3031,0.3034
+ARG,Sailing,7,10,1.0,0.4964,0.576
+ARG,Shooting,3,15,0.0,0.1408,0.1481
+ARG,Skateboarding,2,4,0.0,0.0623,0.0665
+ARG,Swimming,3,41,0.0,0.0714,0.1125
+ARG,Table Tennis,1,6,0.0,0.0146,0.0146
+ARG,Taekwondo,1,8,0.0,0.0934,0.0934
+ARG,Tennis,8,5,0.0,0.4912,0.5722
+ARG,Triathlon,1,3,0.0,0.0213,0.0213
+ARG,Volleyball,13,2,0.0,0.232,0.2322
+ARM,Artistic Gymnastics,2,15,1.0,0.4976,0.5903
+ARM,Athletics,1,49,0.0,0.0165,0.0166
+ARM,Boxing,1,14,0.0,0.1491,0.1491
+ARM,Shooting,1,15,0.0,0.0253,0.0256
+ARM,Swimming,2,41,0.0,0.0193,0.0344
+ARM,Weightlifting,3,10,1.0,0.8356,0.9208
+ARM,Wrestling,5,18,2.0,0.818,1.1773
+ARU,Cycling BMX Racing,1,2,0.0,0.0118,0.0118
+ARU,Sailing,2,10,0.0,0.0268,0.0269
+ARU,Shooting,1,15,0.0,0.0118,0.0119
+ARU,Swimming,2,41,0.0,0.0103,0.0158
+ASA,Athletics,1,49,0.0,0.0103,0.0104
+ASA,Swimming,1,41,0.0,0.0081,0.0083
+AUS,3x3 Basketball,5,2,0.0,0.4063,0.4244
+AUS,Archery,2,6,0.0,0.1439,0.1514
+AUS,Artistic Gymnastics,6,15,0.0,0.3589,0.4206
+AUS,Artistic Swimming,9,2,0.0,0.2941,0.3818
+AUS,Athletics,78,49,7.0,0.999,4.9101
+AUS,Badminton,3,5,0.0,0.0538,0.0557
+AUS,Basketball,24,2,1.0,0.5781,0.6655
+AUS,Beach Volleyball,6,2,0.0,0.3453,0.3702
+AUS,Boxing,12,14,2.0,0.9915,2.7522
+AUS,Canoe Slalom,4,6,3.0,0.9253,2.1269
+AUS,Canoe Sprint,11,10,2.0,0.8423,1.8
+AUS,Cycling BMX Freestyle,2,2,1.0,0.6376,0.6969
+AUS,Cycling BMX Racing,3,2,1.0,0.2705,0.3012
+AUS,Cycling Mountain Bike,1,2,0.0,0.0406,0.0406
+AUS,Cycling Road,7,4,1.0,0.5388,0.8777
+AUS,Cycling Track,15,12,5.0,0.7967,3.3749
+AUS,Diving,9,8,1.0,0.7997,1.2745
+AUS,Equestrian,12,6,1.0,0.6495,0.9362
+AUS,Football,19,2,0.0,0.171,0.1711
+AUS,Golf,4,3,0.0,0.2594,0.2612
+AUS,Hockey,35,2,0.0,0.418,0.4439
+AUS,Judo,3,15,0.0,0.1822,0.1835
+AUS,Marathon Swimming,4,2,1.0,0.5205,0.6017
+AUS,Modern Pentathlon,1,2,0.0,0.0638,0.0638
+AUS,Rhythmic Gymnastics,6,2,0.0,0.2619,0.2865
+AUS,Rowing,37,14,1.0,0.9101,2.4378
+AUS,Rugby Sevens,25,2,0.0,0.419,0.4374
+AUS,Sailing,12,10,2.0,0.851,2.1068
+AUS,Shooting,10,15,1.0,0.6253,1.3083
+AUS,Skateboarding,9,4,2.0,0.9596,1.821
+AUS,Sport Climbing,2,6,0.0,0.3134,0.3956
+AUS,Surfing,4,2,1.0,0.644,0.712
+AUS,Swimming,41,41,18.0,0.999,19.146
+AUS,Table Tennis,6,6,0.0,0.202,0.259
+AUS,Taekwondo,3,8,0.0,0.4246,0.4898
+AUS,Tennis,9,5,1.0,0.6736,1.0155
+AUS,Trampoline Gymnastics,1,2,0.0,0.0845,0.0849
+AUS,Triathlon,4,3,0.0,0.1792,0.1851
+AUS,Water Polo,26,2,1.0,0.5211,0.5776
+AUS,Weightlifting,3,10,0.0,0.3567,0.4043
+AUS,Wrestling,2,18,0.0,0.197,0.1976
+AUT,Archery,1,6,0.0,0.0186,0.0186
+AUT,Artistic Gymnastics,1,15,0.0,0.0727,0.0728
+AUT,Artistic Swimming,2,2,0.0,0.02,0.02
+AUT,Athletics,7,49,0.0,0.1905,0.2268
+AUT,Badminton,1,5,0.0,0.0121,0.0121
+AUT,Beach Volleyball,2,2,0.0,0.0444,0.0444
+AUT,Canoe Slalom,3,6,0.0,0.1697,0.1864
+AUT,Cycling Mountain Bike,3,2,0.0,0.1518,0.1525
+AUT,Cycling Road,4,4,0.0,0.1471,0.1559
+AUT,Cycling Track,3,12,0.0,0.1176,0.1238
+AUT,Diving,1,8,0.0,0.0191,0.0191
+AUT,Equestrian,10,6,0.0,0.1813,0.2103
+AUT,Golf,3,3,0.0,0.1006,0.1011
+AUT,Judo,6,15,1.0,0.7689,1.2598
+AUT,Marathon Swimming,2,2,0.0,0.1084,0.1093
+AUT,Rowing,3,14,0.0,0.2133,0.2252
+AUT,Sailing,9,10,2.0,0.7601,1.2747
+AUT,Shooting,5,15,0.0,0.2896,0.3473
+AUT,Sport Climbing,2,6,2.0,0.8492,1.2119
+AUT,Swimming,7,41,0.0,0.1494,0.255
+AUT,Table Tennis,2,6,0.0,0.0269,0.0272
+AUT,Taekwondo,1,8,0.0,0.1015,0.1015
+AUT,Tennis,2,5,0.0,0.0517,0.0537
+AUT,Trampoline Gymnastics,1,2,0.0,0.0654,0.0654
+AUT,Triathlon,4,3,0.0,0.1424,0.146
+AZE,3x3 Basketball,4,2,0.0,0.2794,0.2822
+AZE,Archery,1,6,0.0,0.0205,0.0205
+AZE,Athletics,1,49,0.0,0.0178,0.0178
+AZE,Badminton,2,5,0.0,0.025,0.0251
+AZE,Boxing,5,14,1.0,0.7686,0.9041
+AZE,Fencing,1,12,0.0,0.0221,0.0221
+AZE,Judo,9,15,2.0,0.948,1.6783
+AZE,Rhythmic Gymnastics,6,2,0.0,0.1958,0.1987
+AZE,Rowing,1,14,0.0,0.0177,0.0177
+AZE,Shooting,1,15,0.0,0.0268,0.0268
+AZE,Swimming,2,41,0.0,0.0184,0.0193
+AZE,Taekwondo,1,8,1.0,0.4047,0.4048
+AZE,Trampoline Gymnastics,1,2,0.0,0.0737,0.0737
+AZE,Triathlon,1,3,0.0,0.0223,0.0223
+AZE,Wrestling,12,18,3.0,0.999,3.5354
+BAH,Athletics,17,49,0.0,0.5843,1.0545
+BAH,Swimming,2,41,0.0,0.0146,0.0178
+BAN,Archery,1,6,0.0,0.0144,0.0144
+BAN,Athletics,1,49,0.0,0.0103,0.0104
+BAN,Shooting,1,15,0.0,0.0118,0.012
+BAN,Swimming,2,41,0.0,0.0104,0.0159
+BAR,Athletics,2,49,0.0,0.0175,0.0192
+BAR,Swimming,1,41,0.0,0.0081,0.0084
+BAR,Triathlon,1,3,0.0,0.0147,0.0147
+BDI,Athletics,4,49,0.0,0.1022,0.1068
+BDI,Judo,1,15,0.0,0.008,0.008
+BDI,Swimming,2,41,0.0,0.0104,0.0159
+BEL,Artistic Gymnastics,5,15,0.0,0.5257,0.582
+BEL,Athletics,43,49,3.0,0.9892,3.3553
+BEL,Badminton,2,5,0.0,0.0295,0.0295
+BEL,Basketball,12,2,0.0,0.0817,0.0818
+BEL,Boxing,3,14,0.0,0.2339,0.2481
+BEL,Canoe Sprint,3,10,0.0,0.1144,0.1159
+BEL,Cycling BMX Racing,4,2,0.0,0.234,0.3121
+BEL,Cycling Mountain Bike,3,2,0.0,0.1732,0.1748
+BEL,Cycling Road,8,4,4.0,0.8355,1.71
+BEL,Cycling Track,10,12,1.0,0.6264,1.3178
+BEL,Equestrian,12,6,0.0,0.4702,0.5067
+BEL,Fencing,1,12,0.0,0.0306,0.0306
+BEL,Golf,3,3,0.0,0.1292,0.1296
+BEL,Hockey,38,2,0.0,0.4722,0.4967
+BEL,Judo,4,15,1.0,0.475,0.5025
+BEL,Rowing,3,14,0.0,0.0837,0.0861
+BEL,Sailing,8,10,0.0,0.3983,0.4757
+BEL,Sport Climbing,1,6,0.0,0.096,0.0962
+BEL,Swimming,4,41,0.0,0.1197,0.1777
+BEL,Table Tennis,2,6,0.0,0.0355,0.0356
+BEL,Taekwondo,1,8,1.0,0.2685,0.2686
+BEL,Tennis,3,5,0.0,0.0983,0.1157
+BEL,Triathlon,4,3,0.0,0.1488,0.1515
+BEL,Weightlifting,1,10,0.0,0.0706,0.0706
+BEN,Athletics,2,49,0.0,0.0175,0.0185
+BEN,Judo,1,15,0.0,0.008,0.0081
+BEN,Swimming,2,41,0.0,0.0104,0.0159
+BER,Athletics,1,49,0.0,0.0104,0.0105
+BER,Rowing,1,14,0.0,0.0081,0.0081
+BER,Sailing,1,10,0.0,0.0089,0.0089
+BER,Swimming,2,41,0.0,0.0102,0.0156
+BER,Triathlon,3,3,0.0,0.1227,0.1236
+BHU,Archery,1,6,0.0,0.0143,0.0143
+BHU,Athletics,1,49,0.0,0.0103,0.0104
+BHU,Swimming,1,41,0.0,0.0081,0.0083
+BIH,Athletics,1,49,0.0,0.0103,0.0104
+BIH,Judo,2,15,0.0,0.0458,0.0516
+BIH,Swimming,2,41,0.0,0.0104,0.0159
+BIZ,Athletics,1,49,0.0,0.0103,0.0104
+BOL,Athletics,2,49,0.0,0.0175,0.0192
+BOL,Swimming,2,41,0.0,0.0104,0.0179
+BOT,Athletics,12,49,2.0,0.8301,1.5207
+BOT,Swimming,2,41,0.0,0.0173,0.0337
+BRA,Archery,2,6,0.0,0.0582,0.0599
+BRA,Artistic Gymnastics,7,15,4.0,0.999,2.5566
+BRA,Athletics,44,49,2.0,0.9577,2.3335
+BRA,Badminton,2,5,0.0,0.0295,0.0295
+BRA,Basketball,12,2,0.0,0.0836,0.0838
+BRA,Beach Volleyball,8,2,1.0,0.6811,0.9177
+BRA,Boxing,10,14,1.0,0.9833,2.8699
+BRA,Canoe Slalom,2,6,0.0,0.1072,0.1121
+BRA,Canoe Sprint,6,10,1.0,0.6382,0.9533
+BRA,Cycling BMX Freestyle,1,2,0.0,0.1729,0.173
+BRA,Cycling BMX Racing,1,2,0.0,0.02,0.02
+BRA,Cycling Mountain Bike,2,2,0.0,0.0752,0.0756
+BRA,Cycling Road,2,4,0.0,0.0388,0.0388
+BRA,Diving,1,8,0.0,0.0228,0.0228
+BRA,Equestrian,9,6,0.0,0.1791,0.2129
+BRA,Fencing,3,12,0.0,0.079,0.0806
+BRA,Football,22,2,1.0,0.5678,0.5685
+BRA,Handball,17,2,0.0,0.1323,0.1324
+BRA,Judo,13,15,4.0,0.997,3.5698
+BRA,Marathon Swimming,3,2,0.0,0.3509,0.4485
+BRA,Modern Pentathlon,1,2,0.0,0.0348,0.0348
+BRA,Rhythmic Gymnastics,6,2,0.0,0.1822,0.1971
+BRA,Rowing,2,14,0.0,0.0506,0.051
+BRA,Rugby Sevens,14,2,0.0,0.1593,0.1596
+BRA,Sailing,12,10,0.0,0.6615,1.0321
+BRA,Shooting,3,15,0.0,0.204,0.2071
+BRA,Skateboarding,12,4,2.0,0.9734,1.6579
+BRA,Surfing,6,2,2.0,0.7458,1.0248
+BRA,Swimming,18,41,0.0,0.5976,1.572
+BRA,Table Tennis,6,6,0.0,0.1494,0.2036
+BRA,Taekwondo,4,8,1.0,0.6713,1.4776
+BRA,Tennis,5,5,0.0,0.2765,0.3303
+BRA,Trampoline Gymnastics,2,2,0.0,0.2845,0.3185
+BRA,Triathlon,4,3,0.0,0.1323,0.1361
+BRA,Volleyball,26,2,1.0,0.6111,0.7614
+BRA,Weightlifting,2,10,0.0,0.1792,0.1915
+BRA,Wrestling,1,18,0.0,0.086,0.086
+BRN,Athletics,8,49,2.0,0.7809,0.9934
+BRN,Judo,1,15,0.0,0.0211,0.0212
+BRN,Swimming,2,41,0.0,0.0193,0.0344
+BRN,Weightlifting,2,10,1.0,0.531,0.5428
+BRN,Wrestling,1,18,1.0,0.2339,0.2366
+BRU,Athletics,1,49,0.0,0.0103,0.0104
+BRU,Swimming,2,41,0.0,0.0104,0.0179
+BUL,Artistic Gymnastics,2,15,0.0,0.1772,0.1783
+BUL,Athletics,5,49,0.0,0.1264,0.1288
+BUL,Badminton,3,5,0.0,0.041,0.0426
+BUL,Boxing,5,14,1.0,0.7286,0.989
+BUL,Canoe Sprint,1,10,0.0,0.0242,0.0242
+BUL,Fencing,1,12,0.0,0.0255,0.0255
+BUL,Judo,2,15,0.0,0.111,0.1122
+BUL,Modern Pentathlon,1,2,0.0,0.0344,0.0344
+BUL,Rhythmic Gymnastics,7,2,1.0,0.6255,0.6676
+BUL,Rowing,2,14,0.0,0.0498,0.051
+BUL,Shooting,2,15,0.0,0.1766,0.1819
+BUL,Swimming,4,41,0.0,0.0705,0.0908
+BUL,Taekwondo,1,8,1.0,0.2914,0.2917
+BUL,Tennis,1,5,0.0,0.0274,0.0274
+BUL,Weightlifting,3,10,2.0,0.8285,1.1167
+BUL,Wrestling,6,18,2.0,0.9226,1.4947
+BUR,Athletics,2,49,0.0,0.0229,0.024
+BUR,Cycling Road,1,4,0.0,0.0095,0.0095
+BUR,Judo,1,15,0.0,0.008,0.008
+BUR,Swimming,2,41,0.0,0.0102,0.0156
+BUR,Taekwondo,2,8,0.0,0.1181,0.1212
+CAF,Athletics,1,49,0.0,0.0104,0.0104
+CAF,Judo,1,15,0.0,0.008,0.0081
+CAF,Swimming,2,41,0.0,0.0104,0.0179
+CAM,Athletics,1,49,0.0,0.0103,0.0104
+CAM,Swimming,2,41,0.0,0.0104,0.0179
+CAN,3x3 Basketball,4,2,0.0,0.3181,0.3305
+CAN,Archery,2,6,0.0,0.0726,0.0759
+CAN,Artistic Gymnastics,10,15,0.0,0.6245,0.9852
+CAN,Artistic Swimming,9,2,0.0,0.2395,0.3502
+CAN,Athletics,50,49,5.0,0.999,4.8076
+CAN,Badminton,4,5,0.0,0.0654,0.0691
+CAN,Basketball,24,2,0.0,0.2593,0.2863
+CAN,Beach Volleyball,6,2,1.0,0.3847,0.4147
+CAN,Boxing,2,14,1.0,0.4372,0.4408
+CAN,Canoe Slalom,2,6,0.0,0.1203,0.128
+CAN,Canoe Sprint,13,10,2.0,0.8872,1.8024
+CAN,Cycling BMX Freestyle,1,2,0.0,0.182,0.1823
+CAN,Cycling BMX Racing,1,2,0.0,0.0223,0.0223
+CAN,Cycling Mountain Bike,2,2,0.0,0.1345,0.1355
+CAN,Cycling Road,4,4,0.0,0.1074,0.1131
+CAN,Cycling Track,18,12,0.0,0.6996,1.6645
+CAN,Diving,5,8,1.0,0.608,0.778
+CAN,Equestrian,12,6,0.0,0.4284,0.5177
+CAN,Fencing,15,12,1.0,0.7606,1.9734
+CAN,Football,19,2,0.0,0.3926,0.3929
+CAN,Golf,4,3,0.0,0.2038,0.2055
+CAN,Judo,7,15,1.0,0.7504,1.315
+CAN,Marathon Swimming,1,2,0.0,0.0461,0.0461
+CAN,Rowing,11,14,1.0,0.6792,1.0843
+CAN,Rugby Sevens,14,2,1.0,0.3931,0.3949
+CAN,Sailing,6,10,0.0,0.1934,0.2102
+CAN,Shooting,3,15,0.0,0.1711,0.1731
+CAN,Skateboarding,4,4,0.0,0.2225,0.278
+CAN,Surfing,1,2,0.0,0.0675,0.0675
+CAN,Swimming,28,41,8.0,0.999,6.5524
+CAN,Table Tennis,4,6,0.0,0.0765,0.0901
+CAN,Taekwondo,2,8,1.0,0.5424,0.8074
+CAN,Tennis,5,5,1.0,0.3589,0.45
+CAN,Trampoline Gymnastics,1,2,1.0,0.3313,0.3323
+CAN,Triathlon,3,3,0.0,0.0773,0.0788
+CAN,Volleyball,13,2,0.0,0.1129,0.1131
+CAN,Water Polo,13,2,0.0,0.1598,0.1601
+CAN,Weightlifting,2,10,1.0,0.5595,0.6361
+CAN,Wrestling,6,18,0.0,0.5738,0.7214
+CAY,Athletics,1,49,0.0,0.0104,0.0104
+CAY,Sailing,1,10,0.0,0.0089,0.009
+CAY,Swimming,2,41,0.0,0.0104,0.0179
+CGO,Athletics,1,49,0.0,0.0104,0.0104
+CGO,Swimming,2,41,0.0,0.0104,0.0179
+CGO,Table Tennis,1,6,0.0,0.0113,0.0113
+CHA,Archery,1,6,0.0,0.0143,0.0143
+CHA,Athletics,1,49,0.0,0.0103,0.0104
+CHA,Judo,1,15,0.0,0.008,0.0081
+CHI,Archery,1,6,0.0,0.0172,0.0172
+CHI,Athletics,9,49,0.0,0.1988,0.2036
+CHI,Beach Volleyball,2,2,0.0,0.0408,0.0408
+CHI,Canoe Sprint,3,10,0.0,0.0888,0.0896
+CHI,Cycling BMX Freestyle,1,2,0.0,0.1389,0.139
+CHI,Cycling BMX Racing,1,2,0.0,0.0151,0.0151
+CHI,Cycling Mountain Bike,1,2,0.0,0.0246,0.0246
+CHI,Cycling Road,1,4,0.0,0.013,0.013
+CHI,Equestrian,1,6,0.0,0.0105,0.0105
+CHI,Fencing,1,12,0.0,0.02,0.02
+CHI,Golf,2,3,0.0,0.055,0.0551
+CHI,Judo,2,15,0.0,0.0758,0.0768
+CHI,Modern Pentathlon,1,2,0.0,0.0264,0.0264
+CHI,Rowing,4,14,0.0,0.0964,0.0991
+CHI,Sailing,2,10,0.0,0.0306,0.0306
+CHI,Shooting,2,15,1.0,0.2512,0.2824
+CHI,Swimming,2,41,0.0,0.017,0.0182
+CHI,Table Tennis,3,6,0.0,0.0404,0.0419
+CHI,Taekwondo,2,8,0.0,0.1575,0.1669
+CHI,Tennis,3,5,0.0,0.0701,0.0772
+CHI,Triathlon,2,3,0.0,0.0265,0.0266
+CHI,Wrestling,2,18,1.0,0.2747,0.2764
+CHN,3x3 Basketball,8,2,0.0,0.5324,0.5977
+CHN,Archery,6,6,1.0,0.7614,1.092
+CHN,Artistic Gymnastics,10,15,9.0,0.999,6.6312
+CHN,Artistic Swimming,9,2,2.0,0.7841,1.2213
+CHN,Athletics,54,49,4.0,0.999,5.083
+CHN,Badminton,16,5,5.0,0.9952,3.604
+CHN,Basketball,12,2,0.0,0.1488,0.149
+CHN,Beach Volleyball,2,2,0.0,0.1012,0.1013
+CHN,Boxing,8,14,5.0,0.999,3.6545
+CHN,Canoe Slalom,3,6,0.0,0.2729,0.2809
+CHN,Canoe Sprint,15,10,2.0,0.9258,2.4614
+CHN,Cycling BMX Freestyle,2,2,1.0,0.648,0.746
+CHN,Cycling Mountain Bike,2,2,0.0,0.1226,0.1228
+CHN,Cycling Road,2,4,0.0,0.0665,0.0665
+CHN,Cycling Track,9,12,0.0,0.6169,1.1819
+CHN,Diving,10,8,11.0,0.999,8.9276
+CHN,Equestrian,2,6,0.0,0.0426,0.0427
+CHN,Fencing,15,12,0.0,0.7345,1.7402
+CHN,Golf,4,3,1.0,0.6757,0.6894
+CHN,Hockey,17,2,1.0,0.3945,0.3958
+CHN,Judo,6,15,1.0,0.6336,0.9561
+CHN,Marathon Swimming,1,2,0.0,0.0601,0.0601
+CHN,Modern Pentathlon,3,2,0.0,0.2222,0.2227
+CHN,Rhythmic Gymnastics,6,2,1.0,0.488,0.5923
+CHN,Rowing,14,14,0.0,0.719,1.2087
+CHN,Rugby Sevens,14,2,0.0,0.2252,0.2254
+CHN,Sailing,13,10,0.0,0.6892,1.2353
+CHN,Shooting,21,15,10.0,0.9588,7.9907
+CHN,Skateboarding,4,4,0.0,0.3285,0.3639
+CHN,Sport Climbing,7,6,2.0,0.999,2.7829
+CHN,Surfing,1,2,0.0,0.0948,0.0948
+CHN,Swimming,31,41,12.0,0.999,9.929
+CHN,Table Tennis,6,6,6.0,0.999,6.9601
+CHN,Taekwondo,6,8,2.0,0.881,1.6335
+CHN,Tennis,7,5,2.0,0.6855,1.0775
+CHN,Trampoline Gymnastics,4,2,2.0,0.999,1.3573
+CHN,Triathlon,1,3,0.0,0.0382,0.0382
+CHN,Volleyball,13,2,0.0,0.2794,0.2802
+CHN,Water Polo,13,2,0.0,0.2155,0.2157
+CHN,Weightlifting,6,10,5.0,0.999,5.6293
+CHN,Wrestling,12,18,5.0,0.999,3.4944
+CIV,Athletics,7,49,0.0,0.1775,0.1848
+CIV,Fencing,2,12,0.0,0.0488,0.0493
+CIV,Judo,1,15,0.0,0.0141,0.0142
+CIV,Taekwondo,3,8,1.0,0.7058,0.7403
+CMR,Athletics,2,49,0.0,0.0174,0.0184
+CMR,Judo,1,15,0.0,0.008,0.0081
+CMR,Swimming,2,41,0.0,0.0103,0.0158
+CMR,Table Tennis,1,6,0.0,0.0113,0.0113
+COD,Athletics,1,49,0.0,0.0105,0.0105
+COD,Boxing,2,14,0.0,0.0986,0.0991
+COD,Judo,1,15,0.0,0.008,0.0081
+COD,Swimming,2,41,0.0,0.0103,0.0158
+COK,Athletics,1,49,0.0,0.0103,0.0104
+COK,Swimming,1,41,0.0,0.0081,0.0083
+COL,Archery,4,6,0.0,0.2016,0.2329
+COL,Artistic Gymnastics,2,15,1.0,0.4459,0.4523
+COL,Athletics,18,49,0.0,0.6248,0.7958
+COL,Boxing,5,14,0.0,0.5368,0.6295
+COL,Canoe Sprint,1,10,0.0,0.0231,0.0231
+COL,Cycling BMX Freestyle,1,2,0.0,0.1584,0.1585
+COL,Cycling BMX Racing,5,2,0.0,0.4074,0.4852
+COL,Cycling Mountain Bike,1,2,0.0,0.0271,0.0271
+COL,Cycling Road,3,4,0.0,0.0541,0.0579
+COL,Cycling Track,5,12,0.0,0.1965,0.2444
+COL,Diving,3,8,0.0,0.0656,0.0735
+COL,Equestrian,1,6,0.0,0.0115,0.0115
+COL,Fencing,1,12,0.0,0.0262,0.0262
+COL,Football,19,2,0.0,0.1214,0.1214
+COL,Golf,3,3,0.0,0.1083,0.1089
+COL,Judo,1,15,0.0,0.0682,0.0683
+COL,Sailing,1,10,0.0,0.0207,0.0207
+COL,Skateboarding,1,4,0.0,0.0289,0.029
+COL,Swimming,2,41,0.0,0.0263,0.0406
+COL,Tennis,1,5,0.0,0.0218,0.0218
+COL,Trampoline Gymnastics,1,2,0.0,0.0699,0.0699
+COL,Triathlon,1,3,0.0,0.0225,0.0225
+COL,Weightlifting,4,10,2.0,0.9599,1.4261
+COL,Wrestling,4,18,1.0,0.5503,0.6073
+COM,Athletics,1,49,0.0,0.0104,0.0104
+COM,Canoe Slalom,1,6,0.0,0.0236,0.0236
+COM,Swimming,2,41,0.0,0.0104,0.0179
+CPV,Athletics,1,49,0.0,0.0135,0.0135
+CPV,Boxing,2,14,1.0,0.2579,0.2601
+CPV,Fencing,1,12,0.0,0.0144,0.0144
+CPV,Judo,1,15,0.0,0.0103,0.0104
+CPV,Swimming,2,41,0.0,0.0124,0.0206
+CRC,Athletics,1,49,0.0,0.0105,0.0105
+CRC,Cycling Road,1,4,0.0,0.0095,0.0095
+CRC,Judo,1,15,0.0,0.008,0.0081
+CRC,Surfing,1,2,0.0,0.0281,0.0281
+CRC,Swimming,2,41,0.0,0.0103,0.0158
+CRO,Artistic Gymnastics,2,15,0.0,0.3273,0.3282
+CRO,Athletics,9,49,1.0,0.6234,0.9222
+CRO,Boxing,1,14,0.0,0.166,0.1661
+CRO,Canoe Slalom,1,6,0.0,0.0357,0.0358
+CRO,Canoe Sprint,1,10,0.0,0.0272,0.0273
+CRO,Cycling BMX Freestyle,1,2,0.0,0.1601,0.1602
+CRO,Handball,14,2,0.0,0.1332,0.1333
+CRO,Judo,3,15,1.0,0.5192,0.5336
+CRO,Rowing,5,14,1.0,0.5113,0.5439
+CRO,Sailing,6,10,0.0,0.4287,0.4633
+CRO,Shooting,3,15,1.0,0.3317,0.3551
+CRO,Swimming,3,41,0.0,0.08,0.1082
+CRO,Table Tennis,4,6,0.0,0.0672,0.075
+CRO,Taekwondo,3,8,1.0,0.7364,1.0389
+CRO,Tennis,4,5,1.0,0.4911,0.6659
+CRO,Water Polo,13,2,1.0,0.4122,0.4138
+CUB,Archery,1,6,0.0,0.0235,0.0235
+CUB,Athletics,18,49,0.0,0.5636,0.6997
+CUB,Beach Volleyball,2,2,0.0,0.0592,0.0593
+CUB,Boxing,5,14,2.0,0.999,1.5293
+CUB,Canoe Sprint,3,10,1.0,0.5031,0.5189
+CUB,Cycling Road,1,4,0.0,0.0171,0.0171
+CUB,Diving,2,8,0.0,0.0421,0.0428
+CUB,Judo,4,15,0.0,0.411,0.4317
+CUB,Modern Pentathlon,1,2,0.0,0.0337,0.0337
+CUB,Rowing,2,14,0.0,0.0602,0.0617
+CUB,Shooting,4,15,0.0,0.3552,0.3732
+CUB,Swimming,2,41,0.0,0.0261,0.0278
+CUB,Table Tennis,3,6,0.0,0.0568,0.0587
+CUB,Taekwondo,2,8,1.0,0.6111,0.8294
+CUB,Weightlifting,1,10,0.0,0.0727,0.0727
+CUB,Wrestling,10,18,5.0,0.999,4.4117
+CYP,Artistic Gymnastics,1,15,0.0,0.0571,0.0573
+CYP,Athletics,3,49,0.0,0.0575,0.0594
+CYP,Cycling Road,1,4,0.0,0.0133,0.0133
+CYP,Fencing,1,12,0.0,0.0197,0.0197
+CYP,Judo,1,15,0.0,0.0146,0.0147
+CYP,Rhythmic Gymnastics,1,2,0.0,0.017,0.017
+CYP,Sailing,4,10,1.0,0.2443,0.2473
+CYP,Shooting,1,15,0.0,0.0221,0.0225
+CYP,Swimming,2,41,0.0,0.0169,0.0324
+CZE,Archery,2,6,0.0,0.0347,0.0352
+CZE,Artistic Gymnastics,1,15,0.0,0.0617,0.0617
+CZE,Athletics,30,49,1.0,0.8543,1.3932
+CZE,Badminton,4,5,0.0,0.0505,0.0513
+CZE,Beach Volleyball,4,2,0.0,0.098,0.0987
+CZE,Canoe Slalom,5,6,0.0,0.7392,0.9647
+CZE,Canoe Sprint,6,10,2.0,0.8079,1.0628
+CZE,Cycling BMX Freestyle,1,2,0.0,0.1444,0.1444
+CZE,Cycling Mountain Bike,2,2,0.0,0.1153,0.1154
+CZE,Cycling Road,2,4,0.0,0.0315,0.0315
+CZE,Cycling Track,2,12,0.0,0.0862,0.0863
+CZE,Equestrian,2,6,0.0,0.02,0.02
+CZE,Fencing,5,12,1.0,0.4892,0.6391
+CZE,Golf,2,3,0.0,0.0593,0.0593
+CZE,Judo,3,15,0.0,0.3186,0.3207
+CZE,Marathon Swimming,1,2,0.0,0.0255,0.0255
+CZE,Modern Pentathlon,4,2,0.0,0.3135,0.3179
+CZE,Rowing,6,14,0.0,0.3225,0.3647
+CZE,Sailing,3,10,0.0,0.0694,0.0695
+CZE,Shooting,9,15,0.0,0.6469,0.9072
+CZE,Sport Climbing,1,6,0.0,0.0738,0.074
+CZE,Swimming,4,41,0.0,0.0787,0.1317
+CZE,Table Tennis,1,6,0.0,0.0142,0.0142
+CZE,Taekwondo,2,8,0.0,0.2067,0.2405
+CZE,Tennis,7,5,1.0,0.7928,0.9435
+CZE,Triathlon,1,3,0.0,0.0215,0.0215
+CZE,Weightlifting,1,10,0.0,0.0617,0.0617
+DEN,Archery,1,6,0.0,0.0255,0.0255
+DEN,Athletics,4,49,0.0,0.1323,0.1447
+DEN,Badminton,9,5,1.0,0.8624,1.1951
+DEN,Boxing,1,14,0.0,0.0912,0.0913
+DEN,Canoe Sprint,7,10,1.0,0.7479,1.169
+DEN,Cycling BMX Racing,2,2,0.0,0.0558,0.0568
+DEN,Cycling Mountain Bike,3,2,0.0,0.1691,0.1697
+DEN,Cycling Road,7,4,0.0,0.4048,0.5417
+DEN,Cycling Track,9,12,1.0,0.7114,1.1314
+DEN,Equestrian,6,6,1.0,0.2773,0.316
+DEN,Golf,4,3,0.0,0.1592,0.1599
+DEN,Handball,33,2,2.0,0.7707,1.0258
+DEN,Judo,1,15,0.0,0.0358,0.0359
+DEN,Rowing,16,14,0.0,0.7419,1.1329
+DEN,Sailing,9,10,1.0,0.706,0.9583
+DEN,Shooting,3,15,0.0,0.262,0.2668
+DEN,Skateboarding,1,4,0.0,0.0368,0.0368
+DEN,Swimming,7,41,0.0,0.3167,0.4244
+DEN,Table Tennis,3,6,0.0,0.0492,0.0528
+DEN,Taekwondo,1,8,1.0,0.2799,0.2801
+DEN,Tennis,2,5,0.0,0.073,0.0764
+DEN,Triathlon,2,3,0.0,0.0355,0.0358
+DEN,Wrestling,1,18,1.0,0.2139,0.2141
+DJI,Athletics,4,49,0.0,0.0864,0.089
+DJI,Judo,1,15,0.0,0.008,0.008
+DJI,Swimming,2,41,0.0,0.0104,0.0159
+DMA,Athletics,2,49,1.0,0.0763,0.0935
+DMA,Swimming,2,41,0.0,0.0124,0.0237
+DOM,Artistic Gymnastics,1,15,0.0,0.0716,0.0717
+DOM,Athletics,9,49,1.0,0.7296,1.01
+DOM,Boxing,3,14,2.0,0.5628,0.6975
+DOM,Diving,3,8,0.0,0.0685,0.0761
+DOM,Equestrian,1,6,0.0,0.0118,0.0118
+DOM,Football,19,2,0.0,0.119,0.1191
+DOM,Judo,2,15,0.0,0.102,0.1044
+DOM,Shooting,1,15,0.0,0.0277,0.0278
+DOM,Swimming,2,41,0.0,0.0207,0.0236
+DOM,Taekwondo,2,8,0.0,0.2705,0.3337
+DOM,Volleyball,12,2,0.0,0.1164,0.1165
+DOM,Weightlifting,3,10,0.0,0.5826,0.7936
+DOM,Wrestling,1,18,0.0,0.0634,0.0634
+ECU,Athletics,15,49,2.0,0.8143,1.3297
+ECU,Boxing,3,14,0.0,0.2422,0.2855
+ECU,Cycling BMX Racing,1,2,0.0,0.0144,0.0144
+ECU,Cycling Road,1,4,0.0,0.0368,0.0368
+ECU,Equestrian,3,6,0.0,0.0358,0.0363
+ECU,Judo,1,15,0.0,0.0198,0.0198
+ECU,Marathon Swimming,1,2,0.0,0.026,0.026
+ECU,Modern Pentathlon,2,2,0.0,0.0775,0.0776
+ECU,Shooting,2,15,0.0,0.0837,0.0936
+ECU,Swimming,2,41,0.0,0.0162,0.0193
+ECU,Table Tennis,1,6,0.0,0.0131,0.0131
+ECU,Triathlon,1,3,0.0,0.0194,0.0194
+ECU,Weightlifting,3,10,2.0,0.9141,1.1234
+ECU,Wrestling,4,18,1.0,0.5276,0.59
+EGY,Archery,2,6,0.0,0.0347,0.0362
+EGY,Artistic Gymnastics,2,15,0.0,0.1249,0.1257
+EGY,Artistic Swimming,9,2,0.0,0.2113,0.311
+EGY,Athletics,6,49,0.0,0.1169,0.1411
+EGY,Beach Volleyball,2,2,0.0,0.0453,0.0456
+EGY,Boxing,3,14,0.0,0.1963,0.2222
+EGY,Canoe Sprint,1,10,0.0,0.0217,0.0217
+EGY,Cycling Track,2,12,0.0,0.0766,0.0769
+EGY,Diving,4,8,0.0,0.0956,0.1104
+EGY,Fencing,21,12,1.0,0.7863,1.7225
+EGY,Football,19,2,0.0,0.1251,0.1253
+EGY,Handball,15,2,0.0,0.1463,0.1465
+EGY,Judo,2,15,0.0,0.089,0.0909
+EGY,Modern Pentathlon,4,2,1.0,0.504,0.5426
+EGY,Rhythmic Gymnastics,6,2,0.0,0.2194,0.2424
+EGY,Rowing,3,14,0.0,0.0728,0.0761
+EGY,Sailing,2,10,0.0,0.04,0.0402
+EGY,Shooting,11,15,0.0,0.4613,0.7388
+EGY,Swimming,2,41,0.0,0.0255,0.0376
+EGY,Table Tennis,7,6,0.0,0.2208,0.2824
+EGY,Taekwondo,3,8,0.0,0.5437,0.672
+EGY,Tennis,1,5,0.0,0.021,0.021
+EGY,Trampoline Gymnastics,1,2,0.0,0.0668,0.0671
+EGY,Volleyball,13,2,0.0,0.101,0.1013
+EGY,Weightlifting,5,10,1.0,0.8016,1.2169
+EGY,Wrestling,11,18,0.0,0.8289,1.1554
+ERI,Athletics,8,49,0.0,0.1602,0.1652
+ERI,Cycling Road,1,4,0.0,0.0093,0.0093
+ERI,Swimming,2,41,0.0,0.0103,0.0178
+ESA,Archery,1,6,0.0,0.0142,0.0142
+ESA,Badminton,1,5,0.0,0.0087,0.0087
+ESA,Judo,1,15,0.0,0.008,0.008
+ESA,Sailing,1,10,0.0,0.0089,0.0089
+ESA,Shooting,1,15,0.0,0.0116,0.0118
+ESA,Surfing,1,2,0.0,0.028,0.028
+ESA,Swimming,2,41,0.0,0.0102,0.0156
+ESP,3x3 Basketball,4,2,1.0,0.3909,0.4071
+ESP,Archery,2,6,0.0,0.061,0.0637
+ESP,Artistic Gymnastics,8,15,0.0,0.6502,0.8714
+ESP,Artistic Swimming,9,2,1.0,0.4568,0.601
+ESP,Athletics,60,49,4.0,0.999,2.8903
+ESP,Badminton,2,5,0.0,0.0665,0.0666
+ESP,Basketball,24,2,0.0,0.4421,0.4734
+ESP,Beach Volleyball,6,2,0.0,0.2516,0.2622
+ESP,Boxing,6,14,2.0,0.7198,1.6021
+ESP,Canoe Slalom,5,6,1.0,0.7524,1.3709
+ESP,Canoe Sprint,16,10,2.0,0.9158,1.871
+ESP,Cycling Mountain Bike,2,2,0.0,0.1528,0.1533
+ESP,Cycling Road,5,4,0.0,0.1362,0.1516
+ESP,Cycling Track,2,12,0.0,0.1179,0.118
+ESP,Diving,4,8,0.0,0.0977,0.1132
+ESP,Equestrian,8,6,0.0,0.1541,0.1922
+ESP,Fencing,2,12,0.0,0.0612,0.0613
+ESP,Football,44,2,1.0,0.6146,0.6355
+ESP,Golf,4,3,0.0,0.1842,0.185
+ESP,Handball,33,2,1.0,0.5844,0.6321
+ESP,Hockey,34,2,0.0,0.2122,0.2151
+ESP,Judo,9,15,1.0,0.6858,1.0041
+ESP,Marathon Swimming,3,2,0.0,0.2492,0.2641
+ESP,Modern Pentathlon,1,2,0.0,0.0349,0.0349
+ESP,Rhythmic Gymnastics,7,2,0.0,0.3888,0.4209
+ESP,Rowing,9,14,0.0,0.2058,0.2467
+ESP,Sailing,13,10,1.0,0.7479,1.4794
+ESP,Shooting,4,15,0.0,0.2638,0.2721
+ESP,Skateboarding,6,4,0.0,0.406,0.5196
+ESP,Sport Climbing,2,6,0.0,0.4238,0.5048
+ESP,Surfing,3,2,0.0,0.2873,0.2957
+ESP,Swimming,18,41,0.0,0.5845,1.2764
+ESP,Table Tennis,2,6,0.0,0.0362,0.0363
+ESP,Taekwondo,4,8,0.0,0.6548,0.984
+ESP,Tennis,8,5,2.0,0.7362,1.1415
+ESP,Trampoline Gymnastics,2,2,0.0,0.2774,0.3078
+ESP,Triathlon,5,3,0.0,0.1493,0.1632
+ESP,Water Polo,26,2,1.0,0.5599,0.6565
+EST,Archery,1,6,0.0,0.0158,0.0158
+EST,Athletics,5,49,0.0,0.0869,0.0882
+EST,Badminton,1,5,0.0,0.0096,0.0097
+EST,Cycling Mountain Bike,1,2,0.0,0.0215,0.0215
+EST,Cycling Road,1,4,0.0,0.0103,0.0103
+EST,Equestrian,1,6,0.0,0.0088,0.0088
+EST,Fencing,1,12,0.0,0.0519,0.0519
+EST,Judo,1,15,0.0,0.0099,0.0099
+EST,Rowing,4,14,0.0,0.1964,0.2092
+EST,Sailing,2,10,0.0,0.0342,0.0345
+EST,Shooting,2,15,0.0,0.0733,0.0841
+EST,Swimming,2,41,0.0,0.0132,0.0156
+EST,Weightlifting,1,10,0.0,0.04,0.0401
+EST,Wrestling,1,18,0.0,0.0308,0.0308
+ETH,Athletics,32,49,4.0,0.999,4.648
+ETH,Swimming,1,41,0.0,0.0131,0.0132
+FIJ,Athletics,1,49,0.0,0.0153,0.0153
+FIJ,Judo,1,15,0.0,0.0139,0.0139
+FIJ,Rugby Sevens,27,2,1.0,0.5992,0.7577
+FIJ,Sailing,2,10,0.0,0.0309,0.031
+FIJ,Swimming,2,41,0.0,0.0154,0.0185
+FIJ,Table Tennis,1,6,0.0,0.0133,0.0133
+FIJ,Taekwondo,2,8,0.0,0.1525,0.169
+FIN,Archery,1,6,0.0,0.0166,0.0166
+FIN,Athletics,25,49,0.0,0.4521,0.6535
+FIN,Badminton,1,5,0.0,0.0105,0.0105
+FIN,Boxing,1,14,0.0,0.092,0.0921
+FIN,Cycling Mountain Bike,1,2,0.0,0.0229,0.0229
+FIN,Cycling Road,1,4,0.0,0.0122,0.0122
+FIN,Equestrian,6,6,0.0,0.1077,0.115
+FIN,Golf,4,3,0.0,0.1522,0.1534
+FIN,Judo,2,15,0.0,0.0593,0.0601
+FIN,Sailing,7,10,0.0,0.2997,0.3166
+FIN,Shooting,3,15,0.0,0.1409,0.1561
+FIN,Skateboarding,1,4,0.0,0.0245,0.0245
+FIN,Swimming,2,41,0.0,0.0232,0.0246
+FIN,Wrestling,2,18,0.0,0.1136,0.1143
+FRA,3x3 Basketball,8,2,1.0,0.6142,0.7999
+FRA,Archery,6,6,2.0,0.8913,1.7407
+FRA,Artistic Gymnastics,6,15,0.0,0.4584,0.5571
+FRA,Artistic Swimming,9,2,0.0,0.3656,0.5083
+FRA,Athletics,87,49,1.0,0.9935,3.4769
+FRA,Badminton,9,5,0.0,0.4131,0.5023
+FRA,Basketball,24,2,2.0,0.7014,0.9694
+FRA,Beach Volleyball,8,2,0.0,0.4943,0.5692
+FRA,Boxing,8,14,3.0,0.999,4.3953
+FRA,Canoe Slalom,6,6,3.0,0.9837,3.1338
+FRA,Canoe Sprint,7,10,0.0,0.5505,0.8871
+FRA,Cycling BMX Freestyle,2,2,1.0,0.6428,0.7073
+FRA,Cycling BMX Racing,6,2,3.0,0.5313,1.6819
+FRA,Cycling Mountain Bike,4,2,2.0,0.6991,0.8824
+FRA,Cycling Road,7,4,2.0,0.6388,1.2844
+FRA,Cycling Track,16,12,1.0,0.749,2.6682
+FRA,Diving,9,8,0.0,0.5387,0.832
+FRA,Equestrian,12,6,2.0,0.7832,2.0702
+FRA,Fencing,24,12,7.0,0.9632,6.4572
+FRA,Football,41,2,1.0,0.583,0.6057
+FRA,Golf,4,3,0.0,0.3707,0.3733
+FRA,Handball,33,2,1.0,0.763,1.0207
+FRA,Hockey,35,2,0.0,0.3438,0.3692
+FRA,Judo,14,15,10.0,0.999,8.6832
+FRA,Marathon Swimming,4,2,0.0,0.447,0.5822
+FRA,Modern Pentathlon,4,2,1.0,0.4676,0.5483
+FRA,Rhythmic Gymnastics,6,2,0.0,0.3286,0.3725
+FRA,Rowing,12,14,0.0,0.6593,1.0868
+FRA,Rugby Sevens,25,2,1.0,0.5768,0.6359
+FRA,Sailing,14,10,2.0,0.877,2.1606
+FRA,Shooting,15,15,1.0,0.7893,2.1106
+FRA,Skateboarding,7,4,0.0,0.6416,1.0114
+FRA,Sport Climbing,7,6,0.0,0.8562,1.3012
+FRA,Surfing,4,2,2.0,0.7598,0.9627
+FRA,Swimming,29,41,7.0,0.999,7.0631
+FRA,Table Tennis,6,6,2.0,0.7461,1.8611
+FRA,Taekwondo,4,8,2.0,0.8505,1.876
+FRA,Tennis,9,5,0.0,0.579,0.8169
+FRA,Trampoline Gymnastics,2,2,0.0,0.4028,0.4877
+FRA,Triathlon,6,3,2.0,0.6868,1.4647
+FRA,Volleyball,26,2,1.0,0.6725,0.8825
+FRA,Water Polo,26,2,0.0,0.4029,0.4462
+FRA,Weightlifting,4,10,0.0,0.5533,0.7285
+FRA,Wrestling,3,18,0.0,0.3178,0.3198
+FSM,Athletics,1,49,0.0,0.0103,0.0104
+FSM,Swimming,2,41,0.0,0.0104,0.0179
+GAB,Athletics,1,49,0.0,0.0103,0.0104
+GAB,Judo,1,15,0.0,0.008,0.0081
+GAB,Swimming,2,41,0.0,0.0104,0.0159
+GAB,Taekwondo,1,8,0.0,0.0459,0.046
+GAM,Athletics,3,49,0.0,0.0429,0.0441
+GAM,Judo,1,15,0.0,0.008,0.008
+GAM,Swimming,2,41,0.0,0.0104,0.0159
+GAM,Taekwondo,1,8,0.0,0.0458,0.0458
+GBR,Archery,6,6,0.0,0.5692,0.6936
+GBR,Artistic Gymnastics,10,15,2.0,0.999,4.0431
+GBR,Artistic Swimming,2,2,1.0,0.1906,0.1931
+GBR,Athletics,68,49,10.0,0.999,8.155
+GBR,Badminton,3,5,0.0,0.1453,0.1534
+GBR,Boxing,6,14,1.0,0.9583,1.953
+GBR,Canoe Slalom,4,6,4.0,0.928,2.5013
+GBR,Cycling BMX Freestyle,2,2,1.0,0.7098,0.8306
+GBR,Cycling BMX Racing,4,2,0.0,0.3135,0.5339
+GBR,Cycling Mountain Bike,4,2,1.0,0.6423,0.7992
+GBR,Cycling Road,7,4,1.0,0.5432,0.9119
+GBR,Cycling Track,20,12,8.0,0.8329,7.6876
+GBR,Diving,11,8,5.0,0.999,4.1653
+GBR,Equestrian,12,6,5.0,0.8838,4.2619
+GBR,Golf,4,3,1.0,0.7037,0.7258
+GBR,Hockey,34,2,0.0,0.4776,0.5084
+GBR,Judo,5,15,0.0,0.4609,0.532
+GBR,Marathon Swimming,3,2,0.0,0.3206,0.3549
+GBR,Modern Pentathlon,4,2,0.0,0.4371,0.5068
+GBR,Rowing,42,14,8.0,0.9488,6.5267
+GBR,Rugby Sevens,14,2,0.0,0.3018,0.3032
+GBR,Sailing,14,10,2.0,0.924,2.8121
+GBR,Shooting,6,15,2.0,0.6412,0.8331
+GBR,Skateboarding,3,4,1.0,0.584,0.7036
+GBR,Sport Climbing,4,6,1.0,0.9455,1.5443
+GBR,Swimming,30,41,5.0,0.999,6.492
+GBR,Table Tennis,2,6,0.0,0.0614,0.0617
+GBR,Taekwondo,4,8,1.0,0.8357,1.2717
+GBR,Tennis,7,5,0.0,0.5049,0.7754
+GBR,Trampoline Gymnastics,3,2,1.0,0.8853,1.328
+GBR,Triathlon,5,3,3.0,0.7993,2.377
+GBR,Weightlifting,1,10,1.0,0.335,0.335
+GBS,Athletics,1,49,0.0,0.0105,0.0105
+GBS,Judo,1,15,0.0,0.008,0.0081
+GBS,Swimming,1,41,0.0,0.0082,0.0083
+GBS,Taekwondo,1,8,0.0,0.046,0.046
+GBS,Wrestling,2,18,0.0,0.092,0.1036
+GEO,Athletics,1,49,0.0,0.0159,0.016
+GEO,Boxing,2,14,1.0,0.4336,0.4451
+GEO,Fencing,1,12,0.0,0.0211,0.0211
+GEO,Judo,10,15,3.0,0.999,2.3024
+GEO,Shooting,1,15,0.0,0.024,0.024
+GEO,Swimming,2,41,0.0,0.0187,0.0208
+GEO,Trampoline Gymnastics,1,2,0.0,0.0683,0.0683
+GEO,Weightlifting,3,10,1.0,0.8889,1.0013
+GEO,Wrestling,7,18,2.0,0.9755,1.5387
+GEQ,Athletics,2,49,0.0,0.0174,0.0192
+GEQ,Swimming,1,41,0.0,0.0081,0.0083
+GER,3x3 Basketball,4,2,1.0,0.4964,0.5354
+GER,Archery,4,6,1.0,0.66,0.7613
+GER,Artistic Gymnastics,8,15,0.0,0.6849,1.0315
+GER,Athletics,85,49,4.0,0.999,3.6338
+GER,Badminton,4,5,0.0,0.0766,0.0808
+GER,Basketball,24,2,0.0,0.3081,0.3317
+GER,Beach Volleyball,6,2,1.0,0.4648,0.541
+GER,Boxing,3,14,1.0,0.4891,0.5319
+GER,Canoe Slalom,5,6,2.0,0.9194,1.496
+GER,Canoe Sprint,18,10,4.0,0.9614,2.9856
+GER,Cycling BMX Freestyle,1,2,0.0,0.189,0.1891
+GER,Cycling BMX Racing,4,2,0.0,0.2662,0.336
+GER,Cycling Mountain Bike,3,2,0.0,0.1917,0.1927
+GER,Cycling Road,6,4,0.0,0.2535,0.3084
+GER,Cycling Track,18,12,2.0,0.7899,1.6437
+GER,Diving,9,8,0.0,0.7211,0.9101
+GER,Equestrian,12,6,5.0,0.8832,3.3836
+GER,Fencing,2,12,0.0,0.0702,0.0703
+GER,Football,20,2,1.0,0.5222,0.5228
+GER,Golf,4,3,1.0,0.5173,0.5237
+GER,Handball,33,2,1.0,0.6142,0.6675
+GER,Hockey,36,2,1.0,0.5953,0.6733
+GER,Judo,10,15,1.0,0.8213,1.4935
+GER,Marathon Swimming,4,2,1.0,0.5413,0.6144
+GER,Modern Pentathlon,4,2,0.0,0.3562,0.3668
+GER,Rhythmic Gymnastics,7,2,1.0,0.5666,0.64
+GER,Rowing,23,14,2.0,0.9123,1.9449
+GER,Sailing,14,10,0.0,0.6988,1.0501
+GER,Shooting,13,15,0.0,0.6907,1.5264
+GER,Skateboarding,2,4,0.0,0.1168,0.1218
+GER,Sport Climbing,3,6,0.0,0.3876,0.4499
+GER,Surfing,2,2,0.0,0.1803,0.1828
+GER,Swimming,25,41,2.0,0.9115,2.5627
+GER,Table Tennis,7,6,0.0,0.5899,0.8709
+GER,Taekwondo,1,8,0.0,0.1289,0.1289
+GER,Tennis,10,5,0.0,0.5861,0.9553
+GER,Trampoline Gymnastics,1,2,0.0,0.0862,0.0864
+GER,Triathlon,6,3,1.0,0.4945,0.6716
+GER,Volleyball,13,2,0.0,0.1362,0.1364
+GER,Wrestling,7,18,0.0,0.7293,1.3221
+GHA,Athletics,7,49,0.0,0.1276,0.131
+GHA,Swimming,2,41,0.0,0.0102,0.0156
+GRE,Artistic Gymnastics,1,15,1.0,0.3414,0.3421
+GRE,Artistic Swimming,2,2,0.0,0.0253,0.0254
+GRE,Athletics,13,49,2.0,0.774,1.3989
+GRE,Basketball,12,2,0.0,0.0793,0.0794
+GRE,Cycling Road,1,4,0.0,0.0186,0.0186
+GRE,Equestrian,1,6,0.0,0.0155,0.0156
+GRE,Fencing,1,12,0.0,0.0357,0.0358
+GRE,Judo,2,15,1.0,0.3773,0.3833
+GRE,Marathon Swimming,1,2,0.0,0.0714,0.0714
+GRE,Rowing,7,14,2.0,0.7079,1.0508
+GRE,Sailing,4,10,0.0,0.2078,0.2117
+GRE,Shooting,5,15,0.0,0.441,0.4982
+GRE,Swimming,16,41,1.0,0.5034,1.1006
+GRE,Table Tennis,1,6,0.0,0.0186,0.0186
+GRE,Tennis,4,5,0.0,0.1786,0.2152
+GRE,Water Polo,26,2,0.0,0.4235,0.4341
+GRE,Wrestling,3,18,1.0,0.5128,0.526
+GRN,Athletics,4,49,2.0,0.4474,0.6503
+GRN,Swimming,2,41,0.0,0.0126,0.0213
+GUA,Athletics,5,49,0.0,0.112,0.1162
+GUA,Badminton,1,5,0.0,0.0118,0.0118
+GUA,Judo,1,15,0.0,0.0153,0.0154
+GUA,Modern Pentathlon,2,2,0.0,0.0741,0.0745
+GUA,Sailing,1,10,0.0,0.0147,0.0147
+GUA,Shooting,4,15,2.0,0.4645,0.7935
+GUA,Swimming,2,41,0.0,0.0175,0.0341
+GUI,Archery,1,6,0.0,0.016,0.016
+GUI,Athletics,1,49,0.0,0.0112,0.0112
+GUI,Football,19,2,0.0,0.0996,0.0997
+GUI,Judo,2,15,0.0,0.0584,0.064
+GUI,Swimming,2,41,0.0,0.0134,0.0152
+GUM,Athletics,2,49,0.0,0.0171,0.018
+GUM,Canoe Sprint,1,10,0.0,0.0126,0.0126
+GUM,Judo,1,15,0.0,0.008,0.008
+GUM,Triathlon,1,3,0.0,0.0145,0.0145
+GUM,Weightlifting,1,10,0.0,0.0332,0.0332
+GUM,Wrestling,2,18,0.0,0.0905,0.1004
+GUY,Athletics,2,49,0.0,0.0175,0.0185
+GUY,Swimming,2,41,0.0,0.0104,0.0159
+GUY,Table Tennis,1,6,0.0,0.0113,0.0113
+HAI,Artistic Gymnastics,1,15,0.0,0.0352,0.0353
+HAI,Athletics,2,49,0.0,0.0178,0.0187
+HAI,Boxing,1,14,0.0,0.0316,0.0316
+HAI,Judo,1,15,0.0,0.008,0.008
+HAI,Swimming,2,41,0.0,0.0104,0.0159
+HKG,Artistic Gymnastics,1,15,0.0,0.0643,0.0644
+HKG,Athletics,1,49,0.0,0.0163,0.0163
+HKG,Badminton,6,5,0.0,0.1441,0.1725
+HKG,Cycling Road,2,4,0.0,0.028,0.0282
+HKG,Cycling Track,1,12,0.0,0.0588,0.0589
+HKG,Fencing,4,12,2.0,0.6619,0.8099
+HKG,Judo,1,15,0.0,0.0202,0.0202
+HKG,Rowing,1,14,0.0,0.016,0.016
+HKG,Sailing,5,10,0.0,0.1583,0.1641
+HKG,Swimming,7,41,2.0,0.5142,1.1481
+HKG,Table Tennis,4,6,0.0,0.1751,0.1917
+HKG,Taekwondo,1,8,0.0,0.08,0.08
+HKG,Triathlon,1,3,0.0,0.0203,0.0203
+HON,Athletics,1,49,0.0,0.0104,0.0104
+HON,Swimming,2,41,0.0,0.0104,0.0179
+HON,Wrestling,1,18,0.0,0.0263,0.0265
+HUN,Artistic Gymnastics,4,15,0.0,0.2806,0.2922
+HUN,Athletics,17,49,1.0,0.6646,0.8261
+HUN,Boxing,3,14,0.0,0.2217,0.2497
+HUN,Canoe Sprint,16,10,7.0,0.9592,5.7607
+HUN,Cycling Mountain Bike,1,2,0.0,0.0292,0.0292
+HUN,Cycling Road,2,4,0.0,0.0339,0.0339
+HUN,Equestrian,1,6,0.0,0.0133,0.0133
+HUN,Fencing,15,12,3.0,0.9545,3.3085
+HUN,Handball,34,2,0.0,0.2642,0.2743
+HUN,Judo,7,15,0.0,0.5351,0.6393
+HUN,Marathon Swimming,3,2,2.0,0.5741,0.7601
+HUN,Modern Pentathlon,4,2,1.0,0.4674,0.5062
+HUN,Rhythmic Gymnastics,1,2,0.0,0.0168,0.0168
+HUN,Rowing,1,14,0.0,0.0192,0.0192
+HUN,Sailing,2,10,0.0,0.0873,0.0873
+HUN,Shooting,5,15,1.0,0.3491,0.4445
+HUN,Swimming,21,41,3.0,0.999,3.0449
+HUN,Table Tennis,3,6,0.0,0.0422,0.0457
+HUN,Taekwondo,3,8,1.0,0.6026,0.8873
+HUN,Tennis,2,5,0.0,0.0629,0.0642
+HUN,Triathlon,3,3,0.0,0.0679,0.0694
+HUN,Water Polo,26,2,0.0,0.4711,0.503
+HUN,Wrestling,5,18,0.0,0.4653,0.5225
+INA,Archery,4,6,0.0,0.1943,0.2107
+INA,Artistic Gymnastics,1,15,0.0,0.0572,0.0572
+INA,Athletics,1,49,0.0,0.0153,0.0154
+INA,Badminton,9,5,1.0,0.8635,1.0775
+INA,Cycling Track,1,12,0.0,0.0244,0.0244
+INA,Judo,1,15,0.0,0.0195,0.0195
+INA,Rowing,1,14,0.0,0.015,0.015
+INA,Shooting,1,15,0.0,0.0234,0.0234
+INA,Sport Climbing,4,6,1.0,0.918,1.1245
+INA,Surfing,1,2,0.0,0.041,0.041
+INA,Swimming,2,41,0.0,0.0186,0.021
+INA,Weightlifting,3,10,1.0,0.8818,1.0738
+IND,Archery,6,6,0.0,0.378,0.4378
+IND,Athletics,29,49,1.0,0.8923,1.3255
+IND,Badminton,7,5,0.0,0.4788,0.5622
+IND,Boxing,6,14,0.0,0.5554,0.8353
+IND,Equestrian,1,6,0.0,0.0114,0.0114
+IND,Golf,4,3,0.0,0.1438,0.1441
+IND,Hockey,16,2,1.0,0.4394,0.4397
+IND,Judo,1,15,0.0,0.0274,0.0274
+IND,Rowing,1,14,0.0,0.0181,0.0181
+IND,Sailing,2,10,0.0,0.042,0.0421
+IND,Shooting,21,15,3.0,0.858,2.8143
+IND,Swimming,2,41,0.0,0.0248,0.034
+IND,Table Tennis,6,6,0.0,0.1635,0.2035
+IND,Tennis,3,5,0.0,0.0819,0.0926
+IND,Weightlifting,1,10,0.0,0.1403,0.1403
+IND,Wrestling,6,18,1.0,0.8024,1.366
+IRI,Archery,1,6,0.0,0.0184,0.0184
+IRI,Artistic Gymnastics,1,15,0.0,0.0561,0.0561
+IRI,Athletics,2,49,0.0,0.0242,0.0244
+IRI,Canoe Sprint,2,10,0.0,0.0505,0.0522
+IRI,Cycling Road,1,4,0.0,0.0128,0.0128
+IRI,Fencing,4,12,0.0,0.1156,0.1465
+IRI,Rowing,3,14,0.0,0.085,0.0875
+IRI,Shooting,4,15,0.0,0.3152,0.3702
+IRI,Sport Climbing,1,6,0.0,0.0792,0.0795
+IRI,Swimming,1,41,0.0,0.0137,0.0138
+IRI,Table Tennis,3,6,0.0,0.0461,0.0515
+IRI,Taekwondo,4,8,4.0,0.8696,2.2633
+IRI,Weightlifting,2,10,0.0,0.3836,0.4612
+IRI,Wrestling,12,18,8.0,0.999,6.7133
+IRL,Artistic Gymnastics,1,15,1.0,0.2872,0.2874
+IRL,Athletics,25,49,0.0,0.4899,0.6849
+IRL,Badminton,2,5,0.0,0.0272,0.0273
+IRL,Boxing,10,14,1.0,0.997,2.7711
+IRL,Canoe Slalom,4,6,0.0,0.3082,0.3289
+IRL,Cycling Road,3,4,0.0,0.0589,0.0597
+IRL,Cycling Track,5,12,0.0,0.1908,0.2143
+IRL,Diving,2,8,0.0,0.0358,0.0362
+IRL,Equestrian,9,6,0.0,0.2179,0.2417
+IRL,Golf,4,3,0.0,0.1674,0.1677
+IRL,Hockey,17,2,0.0,0.1131,0.1131
+IRL,Marathon Swimming,1,2,0.0,0.032,0.032
+IRL,Rowing,16,14,2.0,0.8933,1.6599
+IRL,Rugby Sevens,28,2,0.0,0.2926,0.3141
+IRL,Sailing,4,10,0.0,0.1956,0.1969
+IRL,Swimming,12,41,3.0,0.8199,1.855
+IRL,Taekwondo,1,8,0.0,0.1115,0.1116
+IRQ,Athletics,1,49,0.0,0.011,0.011
+IRQ,Football,19,2,0.0,0.0996,0.0997
+IRQ,Judo,1,15,0.0,0.0099,0.0099
+IRQ,Swimming,1,41,0.0,0.0091,0.0092
+IRQ,Weightlifting,1,10,0.0,0.0399,0.0399
+ISL,Athletics,1,49,0.0,0.0103,0.0104
+ISL,Shooting,1,15,0.0,0.0118,0.012
+ISL,Swimming,2,41,0.0,0.0104,0.0159
+ISL,Triathlon,1,3,0.0,0.0147,0.0147
+ISR,Archery,2,6,0.0,0.0423,0.0432
+ISR,Artistic Gymnastics,2,15,1.0,0.5133,0.5168
+ISR,Artistic Swimming,2,2,0.0,0.0229,0.023
+ISR,Athletics,7,49,0.0,0.1723,0.2117
+ISR,Badminton,1,5,0.0,0.0141,0.0141
+ISR,Cycling Mountain Bike,1,2,0.0,0.0301,0.0301
+ISR,Cycling Road,2,4,0.0,0.035,0.0351
+ISR,Cycling Track,1,12,0.0,0.0319,0.0319
+ISR,Equestrian,3,6,0.0,0.044,0.0442
+ISR,Fencing,1,12,0.0,0.0281,0.0281
+ISR,Football,19,2,0.0,0.1186,0.1186
+ISR,Judo,12,15,3.0,0.9609,2.4981
+ISR,Marathon Swimming,1,2,0.0,0.031,0.031
+ISR,Rhythmic Gymnastics,6,2,1.0,0.4826,0.5629
+ISR,Sailing,8,10,2.0,0.6792,1.0747
+ISR,Shooting,1,15,0.0,0.0338,0.0339
+ISR,Surfing,1,2,0.0,0.0484,0.0485
+ISR,Swimming,17,41,0.0,0.3205,0.6514
+ISR,Taekwondo,1,8,0.0,0.192,0.192
+ISR,Triathlon,1,3,0.0,0.0243,0.0243
+ISV,Archery,1,6,0.0,0.0144,0.0144
+ISV,Athletics,1,49,0.0,0.0103,0.0104
+ISV,Fencing,1,12,0.0,0.0115,0.0115
+ISV,Swimming,2,41,0.0,0.0104,0.0159
+ITA,Archery,4,6,0.0,0.4921,0.5879
+ITA,Artistic Gymnastics,10,15,3.0,0.999,2.8683
+ITA,Artistic Swimming,9,2,0.0,0.2498,0.378
+ITA,Athletics,79,49,3.0,0.999,4.5978
+ITA,Badminton,1,5,0.0,0.0191,0.0191
+ITA,Beach Volleyball,6,2,0.0,0.3071,0.333
+ITA,Boxing,8,14,0.0,0.6863,1.3282
+ITA,Canoe Slalom,4,6,1.0,0.5787,0.9492
+ITA,Canoe Sprint,3,10,1.0,0.4649,0.4873
+ITA,Cycling BMX Racing,2,2,0.0,0.0617,0.0654
+ITA,Cycling Mountain Bike,4,2,0.0,0.3842,0.4049
+ITA,Cycling Road,8,4,1.0,0.5872,0.8922
+ITA,Cycling Track,14,12,3.0,0.791,2.4488
+ITA,Diving,8,8,0.0,0.6061,0.9877
+ITA,Equestrian,5,6,0.0,0.0844,0.0926
+ITA,Fencing,24,12,5.0,0.9588,4.367
+ITA,Golf,3,3,0.0,0.1633,0.1639
+ITA,Judo,13,15,1.0,0.879,2.4574
+ITA,Marathon Swimming,4,2,1.0,0.5305,0.6752
+ITA,Modern Pentathlon,4,2,1.0,0.3408,0.3672
+ITA,Rhythmic Gymnastics,7,2,2.0,0.6638,0.9242
+ITA,Rowing,34,14,2.0,0.9144,2.234
+ITA,Sailing,12,10,2.0,0.7795,1.6516
+ITA,Shooting,15,15,4.0,0.9259,3.7622
+ITA,Skateboarding,2,4,0.0,0.1043,0.1111
+ITA,Sport Climbing,4,6,0.0,0.5664,0.7963
+ITA,Surfing,1,2,0.0,0.0646,0.0646
+ITA,Swimming,36,41,5.0,0.999,5.8135
+ITA,Table Tennis,2,6,0.0,0.0424,0.0427
+ITA,Taekwondo,3,8,1.0,0.6559,0.8831
+ITA,Tennis,9,5,2.0,0.7052,1.0535
+ITA,Triathlon,5,3,0.0,0.1658,0.1952
+ITA,Volleyball,26,2,1.0,0.6036,0.6967
+ITA,Water Polo,26,2,0.0,0.4281,0.4991
+ITA,Weightlifting,3,10,1.0,0.712,0.8138
+ITA,Wrestling,3,18,0.0,0.3025,0.3074
+IVB,Athletics,3,49,0.0,0.042,0.0443
+IVB,Sailing,1,10,0.0,0.0089,0.009
+JAM,Athletics,61,49,6.0,0.999,6.5817
+JAM,Diving,1,8,0.0,0.0186,0.0186
+JAM,Judo,1,15,0.0,0.0214,0.0215
+JAM,Swimming,2,41,0.0,0.0192,0.0237
+JOR,Artistic Gymnastics,1,15,0.0,0.0542,0.0544
+JOR,Athletics,1,49,0.0,0.0157,0.0157
+JOR,Boxing,3,14,0.0,0.2305,0.2365
+JOR,Swimming,2,41,0.0,0.0163,0.0313
+JOR,Table Tennis,1,6,0.0,0.0148,0.0148
+JOR,Taekwondo,4,8,1.0,0.7729,0.8906
+JPN,Archery,4,6,0.0,0.4915,0.5627
+JPN,Artistic Gymnastics,9,15,4.0,0.999,3.5629
+JPN,Artistic Swimming,9,2,0.0,0.4214,0.6318
+JPN,Athletics,56,49,1.0,0.9557,2.5026
+JPN,Badminton,12,5,2.0,0.895,1.6742
+JPN,Basketball,24,2,0.0,0.4161,0.4638
+JPN,Beach Volleyball,2,2,0.0,0.0662,0.0663
+JPN,Boxing,2,14,0.0,0.3022,0.3086
+JPN,Canoe Slalom,4,6,0.0,0.3908,0.5151
+JPN,Cycling BMX Freestyle,1,2,0.0,0.1661,0.1663
+JPN,Cycling BMX Racing,2,2,0.0,0.0609,0.0633
+JPN,Cycling Mountain Bike,1,2,0.0,0.036,0.036
+JPN,Cycling Road,2,4,0.0,0.0443,0.0443
+JPN,Cycling Track,15,12,0.0,0.6332,1.2178
+JPN,Diving,5,8,1.0,0.425,0.5503
+JPN,Equestrian,8,6,1.0,0.3977,0.519
+JPN,Fencing,18,12,5.0,0.925,3.2472
+JPN,Football,43,2,0.0,0.281,0.2844
+JPN,Golf,4,3,1.0,0.5794,0.5882
+JPN,Handball,14,2,0.0,0.1746,0.1747
+JPN,Hockey,16,2,0.0,0.1303,0.1304
+JPN,Judo,14,15,8.0,0.999,7.8569
+JPN,Marathon Swimming,2,2,0.0,0.1576,0.1596
+JPN,Modern Pentathlon,2,2,1.0,0.18,0.1811
+JPN,Rowing,5,14,0.0,0.1047,0.1061
+JPN,Rugby Sevens,26,2,0.0,0.2988,0.3108
+JPN,Sailing,7,10,1.0,0.4239,0.4777
+JPN,Shooting,3,15,0.0,0.1533,0.1545
+JPN,Skateboarding,10,4,4.0,0.999,3.0025
+JPN,Sport Climbing,4,6,1.0,0.9465,1.5164
+JPN,Surfing,4,2,0.0,0.5388,0.6045
+JPN,Swimming,27,41,1.0,0.992,3.9884
+JPN,Table Tennis,6,6,2.0,0.999,1.8696
+JPN,Tennis,6,5,0.0,0.3556,0.4835
+JPN,Trampoline Gymnastics,2,2,0.0,0.2811,0.3273
+JPN,Triathlon,3,3,0.0,0.0837,0.0851
+JPN,Volleyball,26,2,0.0,0.2989,0.3534
+JPN,Water Polo,13,2,0.0,0.1585,0.1588
+JPN,Weightlifting,3,10,0.0,0.4716,0.5328
+JPN,Wrestling,13,18,11.0,0.999,10.1451
+KAZ,Archery,3,6,0.0,0.1158,0.1193
+KAZ,Artistic Gymnastics,2,15,1.0,0.4622,0.4645
+KAZ,Athletics,7,49,0.0,0.2191,0.2712
+KAZ,Badminton,1,5,0.0,0.0154,0.0154
+KAZ,Boxing,10,14,2.0,0.999,2.8202
+KAZ,Canoe Sprint,6,10,0.0,0.343,0.392
+KAZ,Cycling Road,2,4,0.0,0.0369,0.0369
+KAZ,Cycling Track,1,12,0.0,0.0378,0.0378
+KAZ,Fencing,5,12,0.0,0.2168,0.2529
+KAZ,Judo,8,15,2.0,0.9118,1.5649
+KAZ,Modern Pentathlon,2,2,0.0,0.0941,0.0942
+KAZ,Rhythmic Gymnastics,1,2,0.0,0.0197,0.0197
+KAZ,Rowing,1,14,0.0,0.0256,0.0257
+KAZ,Shooting,9,15,1.0,0.6227,0.9441
+KAZ,Sport Climbing,1,6,0.0,0.0958,0.0964
+KAZ,Swimming,2,41,0.0,0.0477,0.0618
+KAZ,Table Tennis,1,6,0.0,0.0181,0.0181
+KAZ,Taekwondo,2,8,0.0,0.2681,0.3142
+KAZ,Tennis,4,5,0.0,0.1874,0.2326
+KAZ,Trampoline Gymnastics,1,2,0.0,0.0774,0.0774
+KAZ,Triathlon,1,3,0.0,0.0259,0.0259
+KAZ,Wrestling,8,18,1.0,0.9159,1.5791
+KEN,Athletics,44,49,11.0,0.999,9.1332
+KEN,Fencing,1,12,0.0,0.0239,0.0239
+KEN,Judo,1,15,0.0,0.0239,0.024
+KEN,Rugby Sevens,13,2,0.0,0.1502,0.1504
+KEN,Swimming,2,41,0.0,0.023,0.0292
+KEN,Volleyball,13,2,0.0,0.0788,0.0789
+KGZ,Athletics,1,49,0.0,0.0161,0.0162
+KGZ,Boxing,1,14,1.0,0.2216,0.2217
+KGZ,Judo,2,15,0.0,0.1045,0.1173
+KGZ,Swimming,2,41,0.0,0.0181,0.0348
+KGZ,Wrestling,10,18,5.0,0.999,5.0688
+KIR,Athletics,1,49,0.0,0.0103,0.0104
+KIR,Judo,1,15,0.0,0.008,0.0081
+KIR,Weightlifting,1,10,0.0,0.0332,0.0332
+KOR,Archery,6,6,7.0,0.999,6.5024
+KOR,Artistic Gymnastics,8,15,0.0,0.7834,0.9661
+KOR,Artistic Swimming,2,2,0.0,0.0292,0.0293
+KOR,Athletics,3,49,0.0,0.0723,0.0771
+KOR,Badminton,12,5,2.0,0.9116,1.5427
+KOR,Boxing,2,14,1.0,0.4325,0.4383
+KOR,Cycling Road,2,4,0.0,0.0388,0.0389
+KOR,Diving,6,8,0.0,0.2058,0.2685
+KOR,Equestrian,1,6,0.0,0.0151,0.0151
+KOR,Fencing,14,12,3.0,0.956,3.3674
+KOR,Golf,5,3,0.0,0.3915,0.4007
+KOR,Handball,17,2,0.0,0.1475,0.1476
+KOR,Judo,11,15,5.0,0.9895,2.4933
+KOR,Modern Pentathlon,4,2,1.0,0.4595,0.4973
+KOR,Sailing,1,10,0.0,0.0244,0.0244
+KOR,Shooting,16,15,6.0,0.9335,4.7793
+KOR,Sport Climbing,3,6,0.0,0.3529,0.4332
+KOR,Swimming,15,41,1.0,0.5259,1.0335
+KOR,Table Tennis,6,6,2.0,0.6805,1.2552
+KOR,Taekwondo,4,8,3.0,0.9253,2.3066
+KOR,Weightlifting,5,10,1.0,0.7454,1.163
+KOR,Wrestling,3,18,0.0,0.3544,0.3598
+KOS,Athletics,1,49,0.0,0.0129,0.013
+KOS,Boxing,1,14,0.0,0.04,0.04
+KOS,Judo,5,15,2.0,0.7246,1.0556
+KOS,Swimming,2,41,0.0,0.0124,0.021
+KSA,Athletics,2,49,0.0,0.0171,0.018
+KSA,Equestrian,3,6,0.0,0.0385,0.0387
+KSA,Swimming,2,41,0.0,0.0102,0.0156
+KSA,Taekwondo,1,8,0.0,0.0453,0.0453
+KUW,Athletics,2,49,0.0,0.0168,0.0177
+KUW,Fencing,1,12,0.0,0.0111,0.0112
+KUW,Rowing,1,14,0.0,0.008,0.0081
+KUW,Sailing,1,10,0.0,0.0088,0.0088
+KUW,Shooting,2,15,0.0,0.1053,0.1283
+KUW,Swimming,2,41,0.0,0.0102,0.0156
+LAO,Athletics,1,49,0.0,0.0104,0.0104
+LAO,Rhythmic Gymnastics,1,2,0.0,0.0128,0.0128
+LAO,Swimming,2,41,0.0,0.0104,0.0179
+LAT,3x3 Basketball,4,2,0.0,0.3377,0.3407
+LAT,Athletics,8,49,0.0,0.1645,0.1763
+LAT,Beach Volleyball,2,2,0.0,0.0423,0.0424
+LAT,Cycling BMX Freestyle,1,2,0.0,0.1043,0.1043
+LAT,Cycling BMX Racing,2,2,0.0,0.0427,0.0435
+LAT,Cycling Mountain Bike,1,2,0.0,0.0212,0.0212
+LAT,Cycling Road,2,4,0.0,0.0254,0.0256
+LAT,Diving,1,8,0.0,0.0151,0.0151
+LAT,Equestrian,1,6,0.0,0.0085,0.0085
+LAT,Modern Pentathlon,1,2,0.0,0.0227,0.0227
+LAT,Shooting,2,15,0.0,0.0718,0.0787
+LAT,Swimming,2,41,0.0,0.0132,0.0148
+LAT,Tennis,1,5,0.0,0.0168,0.0168
+LAT,Weightlifting,1,10,0.0,0.0927,0.0928
+LBA,Athletics,1,49,0.0,0.0105,0.0105
+LBA,Rowing,1,14,0.0,0.0081,0.0081
+LBA,Shooting,1,15,0.0,0.0118,0.0119
+LBA,Swimming,2,41,0.0,0.0103,0.0158
+LBA,Weightlifting,1,10,0.0,0.0336,0.0336
+LBN,Fencing,1,12,0.0,0.0111,0.0112
+LBN,Judo,1,15,0.0,0.0079,0.0079
+LBN,Shooting,1,15,0.0,0.0115,0.0116
+LBN,Swimming,2,41,0.0,0.0102,0.0156
+LBN,Table Tennis,1,6,0.0,0.0109,0.0109
+LBN,Taekwondo,1,8,0.0,0.0444,0.0444
+LBN,Tennis,2,5,0.0,0.0381,0.0415
+LBR,Athletics,8,49,0.0,0.1624,0.1676
+LCA,Athletics,2,49,2.0,0.2104,0.2624
+LCA,Sailing,1,10,0.0,0.0109,0.0109
+LCA,Swimming,1,41,0.0,0.0105,0.0109
+LES,Athletics,2,49,0.0,0.0174,0.0192
+LES,Taekwondo,1,8,0.0,0.0458,0.0459
+LIE,Cycling Mountain Bike,1,2,0.0,0.0188,0.0188
+LTU,3x3 Basketball,4,2,1.0,0.4306,0.4408
+LTU,Artistic Gymnastics,1,15,0.0,0.0703,0.0703
+LTU,Athletics,11,49,1.0,0.3948,0.4313
+LTU,Beach Volleyball,2,2,0.0,0.0518,0.0519
+LTU,Canoe Sprint,5,10,0.0,0.3355,0.37
+LTU,Cycling Road,1,4,0.0,0.0146,0.0146
+LTU,Cycling Track,2,12,0.0,0.0879,0.0882
+LTU,Equestrian,2,6,0.0,0.0201,0.0202
+LTU,Modern Pentathlon,2,2,0.0,0.1374,0.1375
+LTU,Rowing,8,14,1.0,0.6643,0.7545
+LTU,Sailing,2,10,0.0,0.0376,0.0376
+LTU,Swimming,7,41,0.0,0.1287,0.2038
+LTU,Wrestling,3,18,0.0,0.2488,0.2509
+LUX,Archery,1,6,0.0,0.0183,0.0183
+LUX,Athletics,4,49,0.0,0.1028,0.1062
+LUX,Cycling Road,2,4,0.0,0.0299,0.0304
+LUX,Equestrian,1,6,0.0,0.0098,0.0098
+LUX,Swimming,1,41,0.0,0.01,0.0103
+LUX,Table Tennis,3,6,0.0,0.057,0.0577
+LUX,Triathlon,1,3,0.0,0.0183,0.0183
+MAD,Athletics,2,49,0.0,0.0178,0.0187
+MAD,Judo,1,15,0.0,0.008,0.008
+MAD,Swimming,2,41,0.0,0.0104,0.0159
+MAD,Table Tennis,1,6,0.0,0.0112,0.0112
+MAD,Weightlifting,1,10,0.0,0.0334,0.0334
+MAR,Athletics,13,49,1.0,0.7388,0.9774
+MAR,Beach Volleyball,2,2,0.0,0.0416,0.0417
+MAR,Boxing,3,14,0.0,0.3188,0.3557
+MAR,Canoe Slalom,1,6,0.0,0.0277,0.0277
+MAR,Canoe Sprint,1,10,0.0,0.0202,0.0202
+MAR,Cycling BMX Racing,1,2,0.0,0.0153,0.0153
+MAR,Cycling Road,1,4,0.0,0.0135,0.0135
+MAR,Equestrian,2,6,0.0,0.0169,0.017
+MAR,Fencing,2,12,0.0,0.0433,0.0435
+MAR,Football,19,2,1.0,0.3318,0.332
+MAR,Golf,1,3,0.0,0.0336,0.0336
+MAR,Judo,3,15,0.0,0.1525,0.1601
+MAR,Rowing,1,14,0.0,0.0181,0.0181
+MAR,Shooting,1,15,0.0,0.0271,0.0272
+MAR,Skateboarding,1,4,0.0,0.0256,0.0256
+MAR,Surfing,1,2,0.0,0.0408,0.0408
+MAR,Swimming,2,41,0.0,0.0194,0.0223
+MAR,Taekwondo,2,8,0.0,0.1695,0.1878
+MAR,Triathlon,1,3,0.0,0.0192,0.0192
+MAR,Wrestling,1,18,0.0,0.0575,0.0575
+MAS,Archery,3,6,0.0,0.0827,0.0889
+MAS,Athletics,1,49,0.0,0.0139,0.014
+MAS,Badminton,8,5,2.0,0.8476,1.4956
+MAS,Cycling Road,1,4,0.0,0.011,0.011
+MAS,Cycling Track,3,12,0.0,0.2213,0.238
+MAS,Diving,2,8,0.0,0.0796,0.0826
+MAS,Golf,2,3,0.0,0.056,0.0562
+MAS,Sailing,2,10,0.0,0.0321,0.0323
+MAS,Shooting,1,15,0.0,0.0194,0.0195
+MAS,Swimming,2,41,0.0,0.0158,0.0193
+MAS,Weightlifting,1,10,0.0,0.0478,0.0479
+MAW,Athletics,1,49,0.0,0.0103,0.0104
+MAW,Swimming,2,41,0.0,0.0104,0.0179
+MDA,Archery,2,6,0.0,0.0362,0.0401
+MDA,Athletics,5,49,0.0,0.0872,0.0905
+MDA,Canoe Sprint,3,10,1.0,0.4687,0.5047
+MDA,Equestrian,1,6,0.0,0.01,0.01
+MDA,Judo,3,15,2.0,0.5091,0.5919
+MDA,Shooting,1,15,0.0,0.0226,0.0226
+MDA,Swimming,2,41,0.0,0.0178,0.0211
+MDA,Table Tennis,1,6,0.0,0.0137,0.0137
+MDA,Weightlifting,1,10,0.0,0.0577,0.0578
+MDA,Wrestling,7,18,1.0,0.732,1.1213
+MDV,Athletics,1,49,0.0,0.0103,0.0104
+MDV,Badminton,1,5,0.0,0.0088,0.0088
+MDV,Swimming,2,41,0.0,0.0104,0.0159
+MDV,Table Tennis,1,6,0.0,0.0113,0.0113
+MEX,Archery,6,6,1.0,0.7129,0.8894
+MEX,Artistic Gymnastics,3,15,0.0,0.2009,0.2039
+MEX,Artistic Swimming,9,2,0.0,0.192,0.2692
+MEX,Athletics,18,49,0.0,0.3698,0.4191
+MEX,Badminton,1,5,0.0,0.0125,0.0125
+MEX,Boxing,4,14,1.0,0.5215,0.5989
+MEX,Canoe Slalom,1,6,0.0,0.0296,0.0296
+MEX,Canoe Sprint,2,10,0.0,0.0504,0.0508
+MEX,Cycling Mountain Bike,2,2,0.0,0.0583,0.0583
+MEX,Cycling Road,1,4,0.0,0.0147,0.0147
+MEX,Cycling Track,5,12,0.0,0.1701,0.1931
+MEX,Diving,9,8,2.0,0.9085,1.4199
+MEX,Equestrian,3,6,0.0,0.0364,0.0365
+MEX,Fencing,1,12,0.0,0.0241,0.0241
+MEX,Golf,4,3,0.0,0.141,0.1413
+MEX,Judo,2,15,1.0,0.343,0.3455
+MEX,Marathon Swimming,2,2,0.0,0.1128,0.1134
+MEX,Modern Pentathlon,4,2,0.0,0.3622,0.3735
+MEX,Rhythmic Gymnastics,5,2,0.0,0.1825,0.1926
+MEX,Rowing,3,14,0.0,0.0938,0.0983
+MEX,Sailing,2,10,0.0,0.0425,0.0425
+MEX,Shooting,5,15,0.0,0.246,0.2805
+MEX,Surfing,1,2,0.0,0.0416,0.0416
+MEX,Swimming,4,41,0.0,0.0817,0.1366
+MEX,Table Tennis,2,6,0.0,0.0297,0.0298
+MEX,Taekwondo,2,8,0.0,0.3055,0.3889
+MEX,Triathlon,4,3,0.0,0.1387,0.1402
+MEX,Weightlifting,1,10,0.0,0.1422,0.1422
+MEX,Wrestling,2,18,0.0,0.1755,0.1762
+MGL,Archery,1,6,0.0,0.0167,0.0167
+MGL,Athletics,3,49,0.0,0.0485,0.0494
+MGL,Boxing,2,14,0.0,0.2058,0.2111
+MGL,Cycling Road,1,4,0.0,0.012,0.012
+MGL,Judo,10,15,1.0,0.8697,2.0236
+MGL,Shooting,3,15,0.0,0.1463,0.1613
+MGL,Swimming,2,41,0.0,0.0163,0.0191
+MGL,Weightlifting,1,10,0.0,0.0505,0.0505
+MGL,Wrestling,9,18,0.0,0.7237,0.9097
+MHL,Athletics,1,49,0.0,0.0104,0.0104
+MHL,Swimming,2,41,0.0,0.0104,0.0179
+MHL,Weightlifting,1,10,0.0,0.0333,0.0333
+MKD,Athletics,1,49,0.0,0.0105,0.0105
+MKD,Judo,1,15,0.0,0.008,0.0081
+MKD,Shooting,1,15,0.0,0.0118,0.0119
+MKD,Swimming,1,41,0.0,0.0082,0.0083
+MKD,Taekwondo,1,8,0.0,0.0863,0.0863
+MKD,Wrestling,1,18,0.0,0.0263,0.0265
+MLI,Athletics,1,49,0.0,0.011,0.011
+MLI,Boxing,1,14,0.0,0.0377,0.0378
+MLI,Football,19,2,0.0,0.0996,0.0997
+MLI,Swimming,2,41,0.0,0.0132,0.0156
+MLI,Taekwondo,1,8,0.0,0.0542,0.0543
+MLT,Athletics,1,49,0.0,0.0103,0.0104
+MLT,Judo,1,15,0.0,0.008,0.0081
+MLT,Shooting,1,15,0.0,0.0118,0.012
+MLT,Swimming,2,41,0.0,0.0104,0.0159
+MNE,Athletics,1,49,0.0,0.0127,0.0127
+MNE,Boxing,1,14,0.0,0.0438,0.0439
+MNE,Sailing,1,10,0.0,0.0118,0.0118
+MNE,Swimming,2,41,0.0,0.0146,0.0178
+MNE,Tennis,1,5,0.0,0.0186,0.0186
+MNE,Water Polo,13,2,0.0,0.1317,0.1319
+MON,Athletics,1,49,0.0,0.0105,0.0105
+MON,Judo,1,15,0.0,0.008,0.0081
+MON,Marathon Swimming,1,2,0.0,0.0205,0.0205
+MON,Rowing,1,14,0.0,0.0081,0.0081
+MON,Swimming,1,41,0.0,0.0082,0.0083
+MON,Table Tennis,1,6,0.0,0.0113,0.0113
+MOZ,Athletics,1,49,0.0,0.0107,0.0107
+MOZ,Boxing,2,14,0.0,0.0993,0.0998
+MOZ,Judo,1,15,0.0,0.008,0.008
+MOZ,Sailing,1,10,0.0,0.0089,0.0089
+MOZ,Swimming,2,41,0.0,0.0104,0.0159
+MRI,Athletics,2,49,0.0,0.0214,0.023
+MRI,Badminton,2,5,0.0,0.0242,0.0253
+MRI,Cycling Road,2,4,0.0,0.0292,0.0297
+MRI,Judo,1,15,0.0,0.0107,0.0108
+MRI,Sailing,2,10,0.0,0.0375,0.0377
+MRI,Swimming,2,41,0.0,0.014,0.024
+MRI,Triathlon,1,3,0.0,0.0178,0.0178
+MTN,Athletics,1,49,0.0,0.0103,0.0104
+MTN,Swimming,1,41,0.0,0.0081,0.0083
+MYA,Badminton,1,5,0.0,0.0088,0.0088
+MYA,Swimming,1,41,0.0,0.0081,0.0083
+NAM,Athletics,1,49,0.0,0.0154,0.0155
+NAM,Cycling Mountain Bike,1,2,0.0,0.0189,0.0189
+NAM,Cycling Road,1,4,0.0,0.0095,0.0095
+NAM,Marathon Swimming,1,2,0.0,0.0205,0.0205
+NCA,Athletics,1,49,0.0,0.0107,0.0107
+NCA,Judo,1,15,0.0,0.008,0.008
+NCA,Rowing,1,14,0.0,0.0081,0.0081
+NCA,Shooting,1,15,0.0,0.0117,0.0118
+NCA,Surfing,1,2,0.0,0.0281,0.0281
+NCA,Swimming,2,41,0.0,0.0104,0.0159
+NED,3x3 Basketball,4,2,1.0,0.4677,0.499
+NED,Archery,4,6,0.0,0.4773,0.5091
+NED,Artistic Gymnastics,10,15,0.0,0.7488,1.2056
+NED,Artistic Swimming,2,2,1.0,0.1556,0.1569
+NED,Athletics,46,49,6.0,0.999,5.146
+NED,Badminton,2,5,0.0,0.0346,0.0346
+NED,Beach Volleyball,6,2,0.0,0.3307,0.347
+NED,Boxing,1,14,0.0,0.1784,0.1784
+NED,Canoe Slalom,3,6,0.0,0.2085,0.2271
+NED,Canoe Sprint,2,10,0.0,0.0808,0.0815
+NED,Cycling BMX Racing,6,2,1.0,0.4584,0.6125
+NED,Cycling Mountain Bike,2,2,0.0,0.0837,0.0841
+NED,Cycling Road,7,4,1.0,0.7691,1.1163
+NED,Cycling Track,12,12,5.0,0.8233,3.7181
+NED,Diving,1,8,0.0,0.0255,0.0255
+NED,Equestrian,12,6,1.0,0.5854,0.7993
+NED,Fencing,1,12,0.0,0.034,0.034
+NED,Golf,1,3,0.0,0.0592,0.0592
+NED,Handball,17,2,0.0,0.1568,0.157
+NED,Hockey,35,2,2.0,0.7152,1.0494
+NED,Judo,10,15,0.0,0.6887,1.042
+NED,Marathon Swimming,1,2,1.0,0.3015,0.3018
+NED,Rowing,33,14,8.0,0.9521,5.6362
+NED,Sailing,11,10,4.0,0.914,2.3856
+NED,Skateboarding,2,4,0.0,0.1083,0.113
+NED,Swimming,19,41,2.0,0.8485,2.6026
+NED,Table Tennis,1,6,0.0,0.0216,0.0216
+NED,Tennis,6,5,0.0,0.3246,0.4146
+NED,Triathlon,4,3,0.0,0.1474,0.151
+NED,Volleyball,13,2,0.0,0.1165,0.1167
+NED,Water Polo,13,2,1.0,0.3769,0.3781
+NEP,Athletics,1,49,0.0,0.0107,0.0107
+NEP,Badminton,1,5,0.0,0.0088,0.0088
+NEP,Judo,1,15,0.0,0.008,0.008
+NEP,Shooting,1,15,0.0,0.0117,0.0118
+NEP,Swimming,2,41,0.0,0.0104,0.0159
+NEP,Table Tennis,1,6,0.0,0.0112,0.0112
+NGR,Athletics,35,49,0.0,0.5644,0.7338
+NGR,Badminton,1,5,0.0,0.0117,0.0117
+NGR,Basketball,12,2,0.0,0.0777,0.0778
+NGR,Boxing,2,14,0.0,0.1384,0.1399
+NGR,Canoe Sprint,2,10,0.0,0.0467,0.0474
+NGR,Cycling Road,1,4,0.0,0.0136,0.0136
+NGR,Cycling Track,1,12,0.0,0.0246,0.0246
+NGR,Football,18,2,0.0,0.2178,0.218
+NGR,Swimming,2,41,0.0,0.0203,0.033
+NGR,Table Tennis,4,6,0.0,0.0711,0.0775
+NGR,Taekwondo,1,8,0.0,0.0718,0.0718
+NGR,Weightlifting,2,10,0.0,0.1554,0.1734
+NGR,Wrestling,6,18,0.0,0.5677,0.7297
+NIG,Athletics,1,49,0.0,0.0107,0.0107
+NIG,Fencing,1,12,0.0,0.0115,0.0115
+NIG,Judo,1,15,0.0,0.008,0.008
+NIG,Swimming,2,41,0.0,0.0104,0.0159
+NIG,Taekwondo,2,8,0.0,0.199,0.2035
+NOR,Athletics,25,49,3.0,0.9803,2.496
+NOR,Beach Volleyball,2,2,1.0,0.255,0.2558
+NOR,Boxing,2,14,0.0,0.1992,0.2019
+NOR,Canoe Sprint,4,10,0.0,0.1533,0.1708
+NOR,Cycling Mountain Bike,1,2,0.0,0.034,0.034
+NOR,Cycling Road,4,4,0.0,0.0972,0.1018
+NOR,Cycling Track,1,12,0.0,0.0364,0.0364
+NOR,Diving,1,8,0.0,0.0231,0.0231
+NOR,Equestrian,2,6,0.0,0.0269,0.027
+NOR,Golf,4,3,0.0,0.1546,0.1553
+NOR,Handball,31,2,1.0,0.6949,0.7174
+NOR,Marathon Swimming,1,2,0.0,0.0325,0.0325
+NOR,Rowing,10,14,0.0,0.6429,0.8293
+NOR,Sailing,5,10,1.0,0.3828,0.4015
+NOR,Shooting,6,15,0.0,0.3071,0.3748
+NOR,Swimming,3,41,0.0,0.0825,0.1125
+NOR,Taekwondo,1,8,0.0,0.1288,0.1288
+NOR,Tennis,1,5,0.0,0.0275,0.0275
+NOR,Triathlon,4,3,0.0,0.2576,0.2611
+NOR,Weightlifting,1,10,1.0,0.2919,0.2921
+NOR,Wrestling,1,18,1.0,0.2147,0.215
+NRU,Athletics,1,49,0.0,0.0103,0.0104
+NZL,Artistic Gymnastics,1,15,0.0,0.0561,0.0561
+NZL,Artistic Swimming,2,2,0.0,0.0228,0.0229
+NZL,Athletics,17,49,2.0,0.7805,1.51
+NZL,Canoe Slalom,2,6,1.0,0.4213,0.5282
+NZL,Canoe Sprint,10,10,3.0,0.9305,2.6988
+NZL,Cycling BMX Racing,3,2,0.0,0.1105,0.1194
+NZL,Cycling Mountain Bike,2,2,0.0,0.0653,0.0656
+NZL,Cycling Road,4,4,0.0,0.0828,0.0858
+NZL,Cycling Track,15,12,5.0,0.8074,3.0992
+NZL,Diving,1,8,0.0,0.0192,0.0192
+NZL,Equestrian,5,6,0.0,0.0692,0.0724
+NZL,Football,40,2,0.0,0.2408,0.2423
+NZL,Golf,3,3,1.0,0.6374,0.6469
+NZL,Hockey,19,2,0.0,0.1105,0.1107
+NZL,Judo,2,15,0.0,0.0933,0.0939
+NZL,Rowing,20,14,4.0,0.945,3.3271
+NZL,Rugby Sevens,25,2,1.0,0.6167,0.6596
+NZL,Sailing,12,10,2.0,0.8283,1.6148
+NZL,Shooting,2,15,0.0,0.1372,0.1449
+NZL,Sport Climbing,2,6,0.0,0.2698,0.3248
+NZL,Surfing,2,2,0.0,0.1327,0.135
+NZL,Swimming,9,41,0.0,0.1925,0.3446
+NZL,Tennis,2,5,0.0,0.0978,0.0992
+NZL,Trampoline Gymnastics,2,2,0.0,0.3994,0.431
+NZL,Triathlon,4,3,1.0,0.3483,0.364
+NZL,Weightlifting,1,10,0.0,0.059,0.059
+NZL,Wrestling,1,18,0.0,0.074,0.0741
+OMA,Athletics,2,49,0.0,0.0175,0.0192
+OMA,Shooting,1,15,0.0,0.0118,0.012
+OMA,Swimming,1,41,0.0,0.0081,0.0084
+PAK,Athletics,2,49,1.0,0.0768,0.0858
+PAK,Shooting,3,15,0.0,0.1317,0.1707
+PAK,Swimming,2,41,0.0,0.0124,0.0206
+PAN,Artistic Gymnastics,1,15,0.0,0.041,0.0412
+PAN,Athletics,2,49,0.0,0.0203,0.0213
+PAN,Boxing,1,14,1.0,0.1474,0.1475
+PAN,Cycling Road,1,4,0.0,0.0104,0.0104
+PAN,Judo,1,15,0.0,0.0103,0.0103
+PAN,Swimming,2,41,0.0,0.0121,0.0202
+PAR,Athletics,2,49,0.0,0.0188,0.0191
+PAR,Beach Volleyball,2,2,0.0,0.0423,0.0424
+PAR,Football,19,2,0.0,0.0968,0.0968
+PAR,Golf,1,3,0.0,0.0276,0.0276
+PAR,Judo,1,15,0.0,0.0099,0.0099
+PAR,Rowing,2,14,0.0,0.0311,0.0317
+PAR,Swimming,2,41,0.0,0.0132,0.0148
+PER,Athletics,9,49,0.0,0.2053,0.2275
+PER,Badminton,1,5,0.0,0.0101,0.0101
+PER,Fencing,1,12,0.0,0.0165,0.0165
+PER,Judo,1,15,0.0,0.0128,0.0128
+PER,Marathon Swimming,1,2,0.0,0.0251,0.0251
+PER,Rowing,3,14,0.0,0.0819,0.0847
+PER,Sailing,3,10,1.0,0.1409,0.1424
+PER,Shooting,2,15,0.0,0.0777,0.0884
+PER,Surfing,3,2,0.0,0.2174,0.2221
+PER,Swimming,2,41,0.0,0.0154,0.0187
+PHI,Artistic Gymnastics,4,15,2.0,0.7952,1.4517
+PHI,Athletics,3,49,0.0,0.0461,0.0469
+PHI,Boxing,5,14,2.0,0.8777,1.5663
+PHI,Fencing,1,12,0.0,0.0193,0.0193
+PHI,Golf,2,3,0.0,0.0649,0.0675
+PHI,Judo,1,15,0.0,0.0183,0.0184
+PHI,Rowing,1,14,0.0,0.0148,0.0149
+PHI,Swimming,2,41,0.0,0.0176,0.0232
+PHI,Weightlifting,3,10,0.0,0.6113,1.0772
+PLE,Athletics,2,49,0.0,0.0171,0.018
+PLE,Boxing,1,14,0.0,0.0312,0.0312
+PLE,Judo,1,15,0.0,0.008,0.008
+PLE,Shooting,1,15,0.0,0.0116,0.0118
+PLE,Swimming,2,41,0.0,0.0102,0.0156
+PLE,Taekwondo,1,8,0.0,0.0453,0.0453
+PLW,Athletics,1,49,0.0,0.0103,0.0104
+PLW,Swimming,2,41,0.0,0.0104,0.0179
+PNG,Athletics,1,49,0.0,0.0107,0.0107
+PNG,Boxing,1,14,0.0,0.0316,0.0316
+PNG,Swimming,2,41,0.0,0.0104,0.0159
+PNG,Taekwondo,2,8,0.0,0.1198,0.1229
+PNG,Weightlifting,1,10,0.0,0.0334,0.0334
+POL,3x3 Basketball,4,2,0.0,0.2653,0.2725
+POL,Archery,1,6,0.0,0.0268,0.0268
+POL,Athletics,62,49,1.0,0.999,3.0875
+POL,Beach Volleyball,2,2,0.0,0.0563,0.0564
+POL,Boxing,5,14,1.0,0.5366,0.7318
+POL,Canoe Slalom,3,6,1.0,0.4544,0.5312
+POL,Canoe Sprint,12,10,0.0,0.7332,1.0358
+POL,Cycling Mountain Bike,2,2,0.0,0.1263,0.1271
+POL,Cycling Road,5,4,0.0,0.1592,0.19
+POL,Cycling Track,9,12,1.0,0.5755,1.0178
+POL,Diving,1,8,0.0,0.0214,0.0214
+POL,Equestrian,11,6,0.0,0.1837,0.2013
+POL,Fencing,12,12,1.0,0.7311,1.1976
+POL,Golf,1,3,0.0,0.05,0.05
+POL,Judo,4,15,0.0,0.1749,0.1795
+POL,Marathon Swimming,1,2,0.0,0.0355,0.0355
+POL,Modern Pentathlon,4,2,0.0,0.3187,0.3408
+POL,Rowing,6,14,1.0,0.4494,0.5174
+POL,Sailing,10,10,0.0,0.6088,0.7858
+POL,Shooting,7,15,0.0,0.3511,0.4233
+POL,Sport Climbing,2,6,2.0,0.7757,1.0662
+POL,Swimming,20,41,0.0,0.3679,0.8741
+POL,Table Tennis,5,6,0.0,0.094,0.1151
+POL,Tennis,4,5,1.0,0.2581,0.3089
+POL,Triathlon,1,3,0.0,0.0242,0.0242
+POL,Volleyball,26,2,1.0,0.5177,0.5874
+POL,Weightlifting,1,10,0.0,0.0659,0.0659
+POL,Wrestling,5,18,0.0,0.4332,0.4912
+POR,Artistic Gymnastics,1,15,0.0,0.0767,0.0767
+POR,Athletics,22,49,1.0,0.8195,1.6233
+POR,Canoe Sprint,4,10,0.0,0.2407,0.2532
+POR,Cycling Mountain Bike,1,2,0.0,0.0259,0.0259
+POR,Cycling Road,3,4,0.0,0.0523,0.0552
+POR,Cycling Track,4,12,2.0,0.4886,0.7407
+POR,Equestrian,6,6,0.0,0.1028,0.1096
+POR,Judo,7,15,1.0,0.8061,1.3782
+POR,Marathon Swimming,1,2,0.0,0.0278,0.0278
+POR,Sailing,4,10,0.0,0.1285,0.1302
+POR,Shooting,1,15,0.0,0.0318,0.032
+POR,Skateboarding,2,4,0.0,0.0635,0.0669
+POR,Surfing,2,2,0.0,0.1149,0.1158
+POR,Swimming,4,41,0.0,0.0909,0.1562
+POR,Table Tennis,5,6,0.0,0.1189,0.1347
+POR,Tennis,2,5,0.0,0.0504,0.0517
+POR,Trampoline Gymnastics,1,2,0.0,0.0694,0.0695
+POR,Triathlon,4,3,0.0,0.1555,0.1584
+PRK,Artistic Gymnastics,1,15,0.0,0.1517,0.1521
+PRK,Athletics,1,49,0.0,0.0175,0.0175
+PRK,Boxing,2,14,1.0,0.447,0.4495
+PRK,Diving,3,8,2.0,0.4439,0.4856
+PRK,Judo,1,15,0.0,0.0221,0.0222
+PRK,Table Tennis,3,6,1.0,0.3691,0.3725
+PRK,Wrestling,3,18,2.0,0.5964,0.7169
+PUR,Archery,1,6,0.0,0.0171,0.0171
+PUR,Athletics,8,49,1.0,0.6334,0.6721
+PUR,Basketball,24,2,0.0,0.2039,0.2134
+PUR,Boxing,2,14,0.0,0.1331,0.1348
+PUR,Diving,1,8,0.0,0.0172,0.0172
+PUR,Golf,1,3,0.0,0.0333,0.0333
+PUR,Judo,2,15,0.0,0.0767,0.0776
+PUR,Sailing,1,10,0.0,0.0153,0.0153
+PUR,Shooting,1,15,0.0,0.0246,0.0246
+PUR,Skateboarding,1,4,0.0,0.0252,0.0252
+PUR,Swimming,2,41,0.0,0.0172,0.0183
+PUR,Table Tennis,3,6,0.0,0.0414,0.0429
+PUR,Wrestling,4,18,1.0,0.4839,0.52
+QAT,Athletics,7,49,1.0,0.5963,0.8549
+QAT,Beach Volleyball,2,2,0.0,0.088,0.088
+QAT,Shooting,2,15,0.0,0.09,0.1171
+QAT,Swimming,1,41,0.0,0.0126,0.0131
+QAT,Weightlifting,1,10,0.0,0.1205,0.1206
+ROU,Archery,1,6,0.0,0.0241,0.0241
+ROU,Artistic Gymnastics,6,15,1.0,0.6512,0.9342
+ROU,Athletics,12,49,0.0,0.2866,0.3823
+ROU,Boxing,1,14,0.0,0.0946,0.0946
+ROU,Canoe Sprint,3,10,0.0,0.1254,0.1268
+ROU,Cycling Mountain Bike,1,2,0.0,0.0331,0.0331
+ROU,Fencing,1,12,0.0,0.1016,0.1016
+ROU,Judo,1,15,0.0,0.0372,0.0373
+ROU,Rhythmic Gymnastics,1,2,0.0,0.0196,0.0196
+ROU,Rowing,35,14,5.0,0.9505,3.5151
+ROU,Sailing,1,10,0.0,0.0246,0.0246
+ROU,Swimming,3,41,2.0,0.4055,0.499
+ROU,Table Tennis,5,6,0.0,0.132,0.1576
+ROU,Tennis,4,5,0.0,0.2106,0.2404
+ROU,Triathlon,1,3,0.0,0.0262,0.0262
+ROU,Water Polo,13,2,0.0,0.1632,0.1633
+ROU,Weightlifting,2,10,1.0,0.5138,0.5397
+ROU,Wrestling,5,18,0.0,0.5327,0.6045
+RSA,Archery,1,6,0.0,0.0207,0.0207
+RSA,Artistic Gymnastics,1,15,0.0,0.0598,0.0598
+RSA,Athletics,34,49,2.0,0.9401,2.1801
+RSA,Badminton,1,5,0.0,0.0125,0.0125
+RSA,Canoe Sprint,4,10,0.0,0.138,0.1422
+RSA,Cycling BMX Freestyle,1,2,0.0,0.1546,0.1547
+RSA,Cycling BMX Racing,1,2,0.0,0.0155,0.0155
+RSA,Cycling Mountain Bike,2,2,1.0,0.2008,0.2011
+RSA,Cycling Road,3,4,0.0,0.0545,0.0552
+RSA,Cycling Track,1,12,0.0,0.0284,0.0284
+RSA,Diving,1,8,0.0,0.019,0.019
+RSA,Equestrian,1,6,0.0,0.0114,0.0114
+RSA,Fencing,1,12,0.0,0.0233,0.0233
+RSA,Golf,4,3,0.0,0.1579,0.1582
+RSA,Hockey,33,2,0.0,0.2114,0.2135
+RSA,Judo,1,15,0.0,0.0268,0.0268
+RSA,Rowing,3,14,0.0,0.1678,0.1776
+RSA,Rugby Sevens,26,2,1.0,0.5136,0.5306
+RSA,Skateboarding,3,4,0.0,0.1468,0.1544
+RSA,Sport Climbing,4,6,0.0,0.5885,0.7528
+RSA,Surfing,3,2,0.0,0.3853,0.395
+RSA,Swimming,8,41,2.0,0.6827,1.0829
+RSA,Triathlon,3,3,0.0,0.1327,0.1338
+RSA,Wrestling,1,18,0.0,0.0646,0.0646
+RWA,Athletics,2,49,0.0,0.0178,0.0187
+RWA,Cycling Road,2,4,0.0,0.0226,0.023
+RWA,Fencing,1,12,0.0,0.0115,0.0115
+RWA,Swimming,2,41,0.0,0.0104,0.0159
+SAM,Athletics,1,49,0.0,0.011,0.011
+SAM,Boxing,1,14,0.0,0.0377,0.0378
+SAM,Canoe Sprint,2,10,0.0,0.0472,0.049
+SAM,Judo,1,15,0.0,0.0099,0.0099
+SAM,Rugby Sevens,12,2,0.0,0.1554,0.1556
+SAM,Sailing,2,10,0.0,0.0342,0.0345
+SAM,Swimming,2,41,0.0,0.0132,0.0156
+SAM,Weightlifting,2,10,0.0,0.1434,0.1784
+SAM,Wrestling,1,18,0.0,0.0308,0.0308
+SEN,Athletics,3,49,0.0,0.04,0.0415
+SEN,Canoe Slalom,1,6,0.0,0.0227,0.0227
+SEN,Canoe Sprint,1,10,0.0,0.0123,0.0123
+SEN,Fencing,1,12,0.0,0.0112,0.0112
+SEN,Judo,1,15,0.0,0.008,0.008
+SEN,Swimming,2,41,0.0,0.0103,0.0178
+SEN,Table Tennis,1,6,0.0,0.011,0.011
+SEN,Taekwondo,1,8,0.0,0.0445,0.0445
+SEY,Athletics,1,49,0.0,0.0103,0.0104
+SEY,Swimming,2,41,0.0,0.0104,0.0179
+SGP,Athletics,2,49,0.0,0.0224,0.0229
+SGP,Badminton,4,5,0.0,0.0601,0.0798
+SGP,Canoe Sprint,1,10,0.0,0.0177,0.0177
+SGP,Equestrian,1,6,0.0,0.0098,0.0098
+SGP,Fencing,2,12,0.0,0.0437,0.0462
+SGP,Golf,1,3,0.0,0.0298,0.0298
+SGP,Rowing,1,14,0.0,0.0124,0.0124
+SGP,Sailing,2,10,1.0,0.106,0.1149
+SGP,Shooting,1,15,0.0,0.0194,0.0196
+SGP,Swimming,5,41,0.0,0.1154,0.2521
+SGP,Table Tennis,3,6,0.0,0.0501,0.0579
+SKN,Athletics,2,49,0.0,0.0174,0.0192
+SKN,Swimming,1,41,0.0,0.0081,0.0083
+SLE,Athletics,1,49,0.0,0.0104,0.0104
+SLE,Judo,1,15,0.0,0.008,0.0081
+SLE,Swimming,2,41,0.0,0.0104,0.0179
+SLO,Archery,2,6,0.0,0.0361,0.0376
+SLO,Artistic Gymnastics,1,15,0.0,0.0776,0.0777
+SLO,Athletics,7,49,0.0,0.1826,0.2217
+SLO,Canoe Slalom,4,6,0.0,0.5881,0.7327
+SLO,Cycling Mountain Bike,1,2,0.0,0.0274,0.0274
+SLO,Cycling Road,6,4,0.0,0.375,0.4674
+SLO,Golf,2,3,0.0,0.0659,0.0661
+SLO,Handball,32,2,0.0,0.2497,0.2525
+SLO,Judo,6,15,1.0,0.7955,1.1899
+SLO,Rhythmic Gymnastics,1,2,0.0,0.0173,0.0173
+SLO,Rowing,2,14,0.0,0.0547,0.0561
+SLO,Sailing,6,10,1.0,0.4066,0.4593
+SLO,Sport Climbing,3,6,1.0,0.9274,1.1423
+SLO,Swimming,5,41,0.0,0.1153,0.2279
+SLO,Table Tennis,3,6,0.0,0.0466,0.052
+SLO,Taekwondo,1,8,0.0,0.1079,0.1079
+SLO,Volleyball,13,2,0.0,0.1021,0.1022
+SMR,Archery,1,6,0.0,0.0144,0.0144
+SMR,Athletics,1,49,0.0,0.0103,0.0104
+SMR,Shooting,1,15,0.0,0.0375,0.0383
+SMR,Swimming,1,41,0.0,0.0081,0.0083
+SMR,Wrestling,1,18,0.0,0.0661,0.0663
+SOL,Athletics,1,49,0.0,0.0103,0.0104
+SOL,Swimming,1,41,0.0,0.0081,0.0083
+SOM,Athletics,1,49,0.0,0.0103,0.0104
+SRB,3x3 Basketball,4,2,0.0,0.3583,0.3622
+SRB,Athletics,6,49,0.0,0.1565,0.1899
+SRB,Basketball,24,2,1.0,0.5741,0.6272
+SRB,Boxing,3,14,0.0,0.2138,0.2279
+SRB,Canoe Sprint,8,10,0.0,0.5187,0.707
+SRB,Cycling Road,2,4,0.0,0.0351,0.0352
+SRB,Judo,6,15,0.0,0.3247,0.399
+SRB,Rowing,3,14,0.0,0.0877,0.0928
+SRB,Shooting,3,15,1.0,0.358,0.3781
+SRB,Swimming,5,41,0.0,0.0954,0.1792
+SRB,Table Tennis,1,6,0.0,0.0158,0.0158
+SRB,Taekwondo,3,8,1.0,0.7343,0.9698
+SRB,Tennis,2,5,1.0,0.2377,0.249
+SRB,Volleyball,26,2,0.0,0.4892,0.5105
+SRB,Water Polo,13,2,1.0,0.5738,0.5766
+SRB,Wrestling,5,18,0.0,0.5108,0.6174
+SRI,Athletics,3,49,0.0,0.0419,0.0432
+SRI,Badminton,1,5,0.0,0.0088,0.0088
+SRI,Swimming,2,41,0.0,0.0103,0.0158
+SSD,Athletics,2,49,0.0,0.0223,0.0235
+SSD,Basketball,12,2,0.0,0.0718,0.0719
+STP,Athletics,1,49,0.0,0.0103,0.0104
+STP,Canoe Sprint,1,10,0.0,0.0126,0.0126
+STP,Judo,1,15,0.0,0.008,0.0081
+SUD,Athletics,1,49,0.0,0.0104,0.0104
+SUD,Rowing,1,14,0.0,0.0081,0.0081
+SUD,Swimming,2,41,0.0,0.0104,0.0179
+SUI,Artistic Gymnastics,6,15,0.0,0.5591,0.7018
+SUI,Athletics,36,49,0.0,0.5193,0.6447
+SUI,Badminton,2,5,0.0,0.0301,0.0304
+SUI,Beach Volleyball,4,2,1.0,0.3153,0.3211
+SUI,Canoe Slalom,2,6,0.0,0.1023,0.1065
+SUI,Cycling BMX Freestyle,1,2,0.0,0.2585,0.2586
+SUI,Cycling BMX Racing,6,2,1.0,0.3723,0.5926
+SUI,Cycling Mountain Bike,4,2,0.0,0.6866,0.7516
+SUI,Cycling Road,7,4,0.0,0.5077,0.704
+SUI,Cycling Track,4,12,0.0,0.1385,0.1561
+SUI,Equestrian,9,6,1.0,0.4981,0.5967
+SUI,Fencing,2,12,0.0,0.0704,0.0706
+SUI,Golf,3,3,0.0,0.1246,0.125
+SUI,Judo,3,15,0.0,0.2006,0.2037
+SUI,Modern Pentathlon,2,2,0.0,0.0989,0.0991
+SUI,Rowing,17,14,1.0,0.7847,1.4812
+SUI,Sailing,7,10,0.0,0.3523,0.3864
+SUI,Shooting,5,15,2.0,0.5869,0.8044
+SUI,Sport Climbing,1,6,0.0,0.0967,0.0975
+SUI,Swimming,8,41,1.0,0.4859,0.8822
+SUI,Tennis,2,5,0.0,0.1523,0.1872
+SUI,Triathlon,6,3,1.0,0.4673,0.6846
+SUR,Athletics,1,49,0.0,0.0103,0.0104
+SUR,Badminton,1,5,0.0,0.0088,0.0088
+SUR,Cycling Track,1,12,0.0,0.0151,0.0152
+SUR,Swimming,2,41,0.0,0.0104,0.0159
+SVK,Archery,1,6,0.0,0.0159,0.0159
+SVK,Athletics,6,49,0.0,0.1677,0.1755
+SVK,Boxing,1,14,0.0,0.0496,0.0496
+SVK,Canoe Slalom,4,6,1.0,0.8082,0.8931
+SVK,Cycling Road,2,4,0.0,0.0264,0.0265
+SVK,Judo,1,15,0.0,0.0131,0.0131
+SVK,Sailing,1,10,0.0,0.0128,0.0128
+SVK,Shooting,6,15,0.0,0.4261,0.5305
+SVK,Skateboarding,1,4,0.0,0.0242,0.0242
+SVK,Swimming,2,41,0.0,0.0157,0.0181
+SVK,Table Tennis,1,6,0.0,0.0132,0.0132
+SVK,Tennis,1,5,0.0,0.0186,0.0186
+SVK,Wrestling,1,18,0.0,0.0401,0.0402
+SWE,Athletics,22,49,1.0,0.8542,1.5593
+SWE,Beach Volleyball,2,2,1.0,0.2011,0.2018
+SWE,Boxing,2,14,0.0,0.1866,0.1883
+SWE,Canoe Slalom,1,6,0.0,0.0375,0.0375
+SWE,Canoe Sprint,4,10,0.0,0.1512,0.1628
+SWE,Cycling Mountain Bike,1,2,1.0,0.1956,0.1957
+SWE,Cycling Road,2,4,0.0,0.0655,0.0656
+SWE,Diving,1,8,0.0,0.0214,0.0214
+SWE,Equestrian,12,6,0.0,0.5811,0.6799
+SWE,Golf,4,3,0.0,0.2864,0.2882
+SWE,Handball,33,2,0.0,0.2454,0.2547
+SWE,Judo,2,15,1.0,0.3206,0.3233
+SWE,Marathon Swimming,1,2,0.0,0.0321,0.0321
+SWE,Modern Pentathlon,1,2,0.0,0.032,0.032
+SWE,Sailing,8,10,2.0,0.7351,0.9353
+SWE,Shooting,7,15,1.0,0.5428,0.7795
+SWE,Skateboarding,1,4,0.0,0.0336,0.0336
+SWE,Swimming,13,41,2.0,0.7963,1.5157
+SWE,Table Tennis,6,6,2.0,0.6435,1.1856
+SWE,Triathlon,1,3,0.0,0.0237,0.0237
+SWE,Wrestling,2,18,0.0,0.2359,0.2366
+SWZ,Athletics,1,49,0.0,0.0103,0.0104
+SWZ,Swimming,2,41,0.0,0.0104,0.0179
+SYR,Artistic Gymnastics,1,15,0.0,0.0354,0.0355
+SYR,Athletics,1,49,0.0,0.0105,0.0105
+SYR,Equestrian,1,6,0.0,0.008,0.008
+SYR,Judo,1,15,0.0,0.008,0.0081
+SYR,Swimming,1,41,0.0,0.0082,0.0083
+SYR,Weightlifting,1,10,0.0,0.0819,0.0819
+TAN,Athletics,4,49,0.0,0.0864,0.089
+TAN,Judo,1,15,0.0,0.008,0.008
+TAN,Swimming,2,41,0.0,0.0104,0.0159
+TGA,Athletics,1,49,0.0,0.0104,0.0104
+TGA,Boxing,1,14,0.0,0.0315,0.0315
+TGA,Swimming,2,41,0.0,0.0104,0.0179
+THA,Athletics,2,49,0.0,0.0257,0.0259
+THA,Badminton,9,5,1.0,0.6946,0.8864
+THA,Boxing,8,14,1.0,0.8733,1.6027
+THA,Cycling BMX Racing,2,2,0.0,0.0508,0.0516
+THA,Cycling Road,2,4,0.0,0.0305,0.0306
+THA,Cycling Track,1,12,0.0,0.0269,0.0269
+THA,Equestrian,1,6,0.0,0.0114,0.0114
+THA,Golf,4,3,0.0,0.1628,0.1632
+THA,Judo,1,15,0.0,0.0238,0.0238
+THA,Modern Pentathlon,1,2,0.0,0.0298,0.0298
+THA,Rowing,1,14,0.0,0.0176,0.0176
+THA,Sailing,4,10,0.0,0.1225,0.1235
+THA,Shooting,3,15,0.0,0.1669,0.1708
+THA,Skateboarding,1,4,0.0,0.0297,0.0297
+THA,Swimming,2,41,0.0,0.0183,0.0192
+THA,Table Tennis,3,6,0.0,0.0463,0.0479
+THA,Taekwondo,3,8,1.0,0.786,0.9236
+THA,Weightlifting,4,10,3.0,0.9946,1.4314
+TJK,Athletics,1,49,0.0,0.0281,0.0283
+TJK,Boxing,3,14,1.0,0.5097,0.5277
+TJK,Judo,6,15,2.0,0.7409,1.1458
+TJK,Swimming,2,41,0.0,0.0198,0.0372
+TJK,Taekwondo,1,8,0.0,0.0924,0.0924
+TJK,Wrestling,1,18,0.0,0.0609,0.0613
+TKM,Athletics,1,49,0.0,0.0105,0.0105
+TKM,Judo,2,15,0.0,0.0453,0.051
+TKM,Swimming,2,41,0.0,0.0103,0.0158
+TKM,Weightlifting,1,10,0.0,0.0819,0.0819
+TLS,Athletics,1,49,0.0,0.0104,0.0104
+TLS,Swimming,2,41,0.0,0.0104,0.0179
+TLS,Taekwondo,1,8,0.0,0.0459,0.046
+TOG,Athletics,1,49,0.0,0.0103,0.0104
+TOG,Rowing,1,14,0.0,0.0081,0.0081
+TOG,Swimming,2,41,0.0,0.0104,0.0159
+TOG,Triathlon,1,3,0.0,0.0147,0.0147
+TPE,Archery,6,6,0.0,0.7064,0.8975
+TPE,Artistic Gymnastics,2,15,1.0,0.4788,0.4872
+TPE,Athletics,4,49,0.0,0.1104,0.1144
+TPE,Badminton,6,5,1.0,0.6989,0.9513
+TPE,Boxing,6,14,3.0,0.9334,2.3774
+TPE,Canoe Slalom,2,6,0.0,0.0999,0.1045
+TPE,Canoe Sprint,1,10,0.0,0.0257,0.0257
+TPE,Fencing,1,12,0.0,0.0283,0.0283
+TPE,Golf,4,3,0.0,0.3539,0.3551
+TPE,Judo,3,15,0.0,0.383,0.3938
+TPE,Shooting,8,15,1.0,0.6093,0.9867
+TPE,Swimming,2,41,0.0,0.0244,0.0279
+TPE,Table Tennis,6,6,0.0,0.4293,0.5643
+TPE,Taekwondo,1,8,0.0,0.1894,0.1895
+TPE,Tennis,4,5,0.0,0.1953,0.2625
+TPE,Weightlifting,3,10,1.0,0.8636,1.0579
+TTO,Athletics,13,49,0.0,0.2987,0.3397
+TTO,Cycling Track,2,12,0.0,0.0848,0.0852
+TTO,Swimming,2,41,0.0,0.0145,0.0173
+TUN,Archery,1,6,0.0,0.0177,0.0177
+TUN,Athletics,3,49,0.0,0.0471,0.0488
+TUN,Boxing,1,14,0.0,0.0641,0.0642
+TUN,Canoe Slalom,1,6,0.0,0.0298,0.0298
+TUN,Canoe Sprint,1,10,0.0,0.0186,0.0186
+TUN,Fencing,2,12,1.0,0.2215,0.2398
+TUN,Judo,2,15,0.0,0.0932,0.1036
+TUN,Marathon Swimming,1,2,0.0,0.027,0.027
+TUN,Rowing,3,14,0.0,0.0937,0.0987
+TUN,Shooting,1,15,0.0,0.0225,0.0226
+TUN,Swimming,2,41,0.0,0.0331,0.0386
+TUN,Taekwondo,4,8,2.0,0.868,1.3837
+TUN,Tennis,1,5,0.0,0.0202,0.0203
+TUN,Weightlifting,1,10,0.0,0.0576,0.0577
+TUN,Wrestling,3,18,0.0,0.3474,0.3847
+TUR,Archery,4,6,1.0,0.594,0.6571
+TUR,Artistic Gymnastics,5,15,0.0,0.5478,0.6044
+TUR,Athletics,16,49,0.0,0.4038,0.4658
+TUR,Badminton,1,5,0.0,0.0166,0.0166
+TUR,Boxing,7,14,3.0,0.975,2.0885
+TUR,Cycling Road,1,4,0.0,0.0193,0.0193
+TUR,Fencing,2,12,0.0,0.081,0.0812
+TUR,Judo,8,15,0.0,0.5629,0.7442
+TUR,Marathon Swimming,2,2,0.0,0.144,0.145
+TUR,Modern Pentathlon,2,2,0.0,0.1021,0.1022
+TUR,Rowing,1,14,0.0,0.0266,0.0266
+TUR,Sailing,8,10,0.0,0.4026,0.4778
+TUR,Shooting,7,15,1.0,0.5759,0.8624
+TUR,Swimming,8,41,0.0,0.2195,0.3513
+TUR,Table Tennis,1,6,0.0,0.0193,0.0193
+TUR,Taekwondo,5,8,1.0,0.8433,1.4962
+TUR,Volleyball,13,2,0.0,0.1073,0.1074
+TUR,Weightlifting,1,10,0.0,0.1422,0.1423
+TUR,Wrestling,11,18,2.0,0.999,2.8447
+TUV,Athletics,2,49,0.0,0.0174,0.0192
+UAE,Athletics,1,49,0.0,0.0126,0.0126
+UAE,Cycling Road,1,4,0.0,0.012,0.012
+UAE,Equestrian,3,6,0.0,0.0487,0.0488
+UAE,Judo,6,15,0.0,0.4713,0.7985
+UAE,Swimming,2,41,0.0,0.014,0.0215
+UGA,Athletics,21,49,2.0,0.9008,2.8148
+UGA,Cycling Road,1,4,0.0,0.0113,0.0113
+UGA,Rowing,1,14,0.0,0.0126,0.0126
+UGA,Swimming,2,41,0.0,0.0162,0.0198
+UKR,Archery,2,6,0.0,0.0459,0.0473
+UKR,Artistic Gymnastics,6,15,1.0,0.6535,1.0365
+UKR,Artistic Swimming,2,2,0.0,0.0828,0.0832
+UKR,Athletics,26,49,3.0,0.9414,2.1188
+UKR,Badminton,1,5,0.0,0.014,0.014
+UKR,Boxing,3,14,1.0,0.5386,0.6366
+UKR,Canoe Slalom,1,6,0.0,0.0356,0.0356
+UKR,Canoe Sprint,8,10,1.0,0.7955,1.1509
+UKR,Cycling Mountain Bike,2,2,0.0,0.0672,0.0673
+UKR,Cycling Road,2,4,0.0,0.0346,0.0347
+UKR,Diving,8,8,0.0,0.3916,0.5345
+UKR,Fencing,8,12,2.0,0.8352,1.4141
+UKR,Football,18,2,0.0,0.1109,0.111
+UKR,Judo,5,15,0.0,0.4031,0.436
+UKR,Modern Pentathlon,3,2,0.0,0.2166,0.2182
+UKR,Rhythmic Gymnastics,6,2,0.0,0.3197,0.3545
+UKR,Rowing,6,14,0.0,0.1524,0.1751
+UKR,Shooting,6,15,1.0,0.4768,0.7115
+UKR,Sport Climbing,2,6,0.0,0.2796,0.3446
+UKR,Swimming,5,41,0.0,0.2208,0.3352
+UKR,Table Tennis,3,6,0.0,0.0454,0.0504
+UKR,Tennis,5,5,0.0,0.2758,0.3313
+UKR,Weightlifting,1,10,0.0,0.0638,0.0638
+UKR,Wrestling,9,18,3.0,0.999,2.5816
+URU,Athletics,3,49,0.0,0.0409,0.0419
+URU,Canoe Sprint,1,10,0.0,0.0141,0.0141
+URU,Cycling Road,1,4,0.0,0.0103,0.0103
+URU,Judo,1,15,0.0,0.01,0.01
+URU,Rowing,1,14,0.0,0.0098,0.0098
+URU,Rugby Sevens,14,2,0.0,0.1343,0.1345
+URU,Sailing,3,10,0.0,0.0644,0.0647
+URU,Swimming,2,41,0.0,0.0133,0.015
+URU,Taekwondo,1,8,0.0,0.0549,0.055
+USA,3x3 Basketball,8,2,1.0,0.6412,0.7076
+USA,Archery,4,6,2.0,0.7975,0.9057
+USA,Artistic Gymnastics,10,15,9.0,0.999,9.1048
+USA,Artistic Swimming,9,2,1.0,0.5666,0.7937
+USA,Athletics,126,49,34.0,0.999,30.4344
+USA,Badminton,7,5,0.0,0.242,0.2642
+USA,Basketball,24,2,2.0,0.7533,1.4255
+USA,Beach Volleyball,8,2,0.0,0.5793,0.6868
+USA,Boxing,8,14,1.0,0.974,2.6062
+USA,Canoe Slalom,2,6,1.0,0.4285,0.4861
+USA,Canoe Sprint,3,10,1.0,0.5505,0.5734
+USA,Cycling BMX Freestyle,4,2,1.0,0.7336,0.7874
+USA,Cycling BMX Racing,7,2,0.0,0.4155,0.5799
+USA,Cycling Mountain Bike,4,2,1.0,0.5861,0.6591
+USA,Cycling Road,6,4,2.0,0.6435,1.0532
+USA,Cycling Track,7,12,2.0,0.7022,1.179
+USA,Diving,11,8,1.0,0.9369,2.085
+USA,Equestrian,12,6,1.0,0.7198,1.4353
+USA,Fencing,20,12,4.0,0.9556,3.5352
+USA,Football,39,2,1.0,0.6574,0.6773
+USA,Golf,7,3,1.0,0.999,1.2865
+USA,Hockey,16,2,0.0,0.1993,0.1994
+USA,Judo,4,15,0.0,0.3636,0.3678
+USA,Marathon Swimming,3,2,0.0,0.3486,0.3569
+USA,Modern Pentathlon,1,2,0.0,0.052,0.052
+USA,Rhythmic Gymnastics,1,2,0.0,0.0315,0.0315
+USA,Rowing,42,14,2.0,0.9087,1.9742
+USA,Rugby Sevens,26,2,1.0,0.5153,0.5267
+USA,Sailing,13,10,1.0,0.7056,0.9728
+USA,Shooting,17,15,5.0,0.9508,3.9185
+USA,Skateboarding,12,4,3.0,0.999,1.78
+USA,Sport Climbing,8,6,2.0,0.999,1.8646
+USA,Surfing,5,2,1.0,0.7332,0.8665
+USA,Swimming,46,41,28.0,0.999,35.9386
+USA,Table Tennis,4,6,0.0,0.1417,0.1483
+USA,Taekwondo,4,8,1.0,0.7839,1.2717
+USA,Tennis,11,5,2.0,0.871,1.4332
+USA,Trampoline Gymnastics,2,2,0.0,0.3998,0.4475
+USA,Triathlon,5,3,1.0,0.5532,0.7935
+USA,Volleyball,26,2,2.0,0.7177,0.8232
+USA,Water Polo,26,2,1.0,0.6359,0.6853
+USA,Weightlifting,5,10,2.0,0.9519,1.4986
+USA,Wrestling,16,18,7.0,0.999,7.5906
+UZB,Archery,2,6,0.0,0.047,0.0483
+UZB,Artistic Gymnastics,3,15,0.0,0.2607,0.2677
+UZB,Athletics,4,49,0.0,0.1302,0.1411
+UZB,Boxing,11,14,5.0,0.999,4.783
+UZB,Canoe Sprint,3,10,0.0,0.1222,0.1239
+UZB,Cycling Road,3,4,0.0,0.0582,0.06
+UZB,Diving,1,8,0.0,0.0236,0.0236
+UZB,Fencing,1,12,0.0,0.0338,0.0338
+UZB,Football,21,2,0.0,0.1368,0.1368
+UZB,Judo,12,15,3.0,0.9699,2.4421
+UZB,Modern Pentathlon,1,2,0.0,0.0315,0.0315
+UZB,Rhythmic Gymnastics,6,2,0.0,0.2013,0.2134
+UZB,Rowing,3,14,0.0,0.1259,0.1312
+UZB,Swimming,2,41,0.0,0.0341,0.0437
+UZB,Taekwondo,5,8,2.0,0.8762,1.4503
+UZB,Weightlifting,3,10,1.0,0.7681,0.9551
+UZB,Wrestling,7,18,2.0,0.9105,1.5363
+VAN,Athletics,1,49,0.0,0.0105,0.0105
+VAN,Judo,1,15,0.0,0.008,0.0081
+VAN,Swimming,2,41,0.0,0.0103,0.0158
+VAN,Table Tennis,1,6,0.0,0.0113,0.0113
+VAN,Weightlifting,1,10,0.0,0.0336,0.0336
+VEN,Athletics,6,49,0.0,0.3201,0.3382
+VEN,Boxing,2,14,0.0,0.2025,0.2059
+VEN,Equestrian,2,6,0.0,0.0198,0.0199
+VEN,Fencing,5,12,0.0,0.1535,0.1832
+VEN,Judo,1,15,0.0,0.0105,0.0105
+VEN,Shooting,2,15,0.0,0.0755,0.0823
+VEN,Swimming,3,41,0.0,0.0505,0.0582
+VEN,Taekwondo,1,8,0.0,0.0567,0.0567
+VEN,Weightlifting,5,10,0.0,0.6763,0.8535
+VEN,Wrestling,4,18,0.0,0.2846,0.313
+VIE,Archery,2,6,0.0,0.0377,0.038
+VIE,Athletics,1,49,0.0,0.0129,0.0129
+VIE,Badminton,2,5,0.0,0.0254,0.0265
+VIE,Boxing,2,14,0.0,0.1522,0.1528
+VIE,Canoe Sprint,1,10,0.0,0.0169,0.0169
+VIE,Cycling Road,1,4,0.0,0.0122,0.0122
+VIE,Judo,1,15,0.0,0.0113,0.0114
+VIE,Rowing,1,14,0.0,0.0111,0.0111
+VIE,Shooting,2,15,0.0,0.1408,0.1656
+VIE,Swimming,2,41,0.0,0.0146,0.0224
+VIE,Weightlifting,1,10,0.0,0.0471,0.0471
+VIN,Athletics,2,49,0.0,0.0175,0.0192
+VIN,Swimming,2,41,0.0,0.0104,0.0179
+YEM,Athletics,1,49,0.0,0.0104,0.0104
+YEM,Judo,1,15,0.0,0.008,0.0081
+YEM,Shooting,1,15,0.0,0.0118,0.012
+YEM,Swimming,1,41,0.0,0.0081,0.0084
+ZAM,Athletics,6,49,1.0,0.2231,0.234
+ZAM,Boxing,2,14,0.0,0.1311,0.1351
+ZAM,Football,20,2,0.0,0.107,0.107
+ZAM,Judo,1,15,0.0,0.0135,0.0135
+ZAM,Swimming,2,41,0.0,0.0161,0.0184
+ZIM,Athletics,4,49,0.0,0.0864,0.089
+ZIM,Rowing,1,14,0.0,0.0081,0.0081
+ZIM,Swimming,2,41,0.0,0.0104,0.0159

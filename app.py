@@ -3,7 +3,7 @@ import os
 import gradio as gr
 
 from src.filters import MEDAL_TYPES, country_choices, filter_data, sport_choices
-from src.tabs import athletes, overview, schedule, world
+from src.tabs import athletes, forecast, overview, schedule, world
 
 HEAD = """
 <script>
@@ -24,6 +24,7 @@ def refresh(nocs, sports, medal_types, query, day):
         + world.update(selection, nocs)
         + athletes.update(selection, sports, query)
         + schedule.update(selection, day)
+        + forecast.update(nocs, sports)
     )
 
 
@@ -52,14 +53,14 @@ with gr.Blocks(title="Olympic Forecast Engine") as demo:
     with gr.Tab("Schedule & Venues"):
         day, schedule_outputs = schedule.build()
     with gr.Tab("Forecast"):
-        gr.Markdown("Coming soon.")
+        forecast_outputs = forecast.build()
 
     filters = [country, sport, medal]
     gr.on(
         [demo.load] + [item.change for item in filters],
         refresh,
         inputs=filters + [query, day],
-        outputs=overview_outputs + world_outputs + athlete_outputs + schedule_outputs,
+        outputs=overview_outputs + world_outputs + athlete_outputs + schedule_outputs + forecast_outputs,
         trigger_mode="always_last",
     )
     query.change(search_athletes, filters + [query], athlete_outputs[0], trigger_mode="always_last")
