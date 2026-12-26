@@ -1,0 +1,19 @@
+{
+  "lightgbm": {
+    "colsample_bytree": 0.5153679654475725,
+    "learning_rate": 0.008501029173569874,
+    "min_child_samples": 200,
+    "n_estimators": 800,
+    "num_leaves": 31,
+    "reg_lambda": 6.6938198146849075,
+    "subsample": 0.610288082495876
+  },
+  "count": {
+    "learning_rate": 0.06562309871171755,
+    "min_child_samples": 10,
+    "n_estimators": 700,
+    "num_leaves": 7,
+    "objective": "tweedie",
+    "reg_lambda": 0.04144980425964508
+  }
+}

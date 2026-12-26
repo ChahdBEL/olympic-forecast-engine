@@ -9,3 +9,5 @@ catboost==1.2.10
 shap==0.54.1
 pycountry==26.2.16
 pytest==9.2.0
+joblib==1.6.0
+scipy==1.18.1

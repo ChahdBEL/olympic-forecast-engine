@@ -28,6 +28,14 @@ Raw files are stored in `data/raw/paris2024/` and `data/raw/history/`. `data/ven
 ## Experiment tracking
 W&B project: https://wandb.ai/chahdbel-projects/olympic-forecast
 
+## Train the models
+    python -m src.train compare                   # baselines and four models on 2016 and 2020
+    python -m src.train sweep stage1 --count 30   # P(at least one medal)
+    python -m src.train sweep stage2 --count 25   # number of medals
+    python -m src.train final                     # 2024 test (once), refit on all data, register the model
+
+One row is a (year, NOC, sport) with at least one athlete entered, 1996-2024. Features use only information known before the Games. Validation uses expanding time windows (2016, 2020); 2024 is the final test.
+
 ## Cleaning rules
 - One medal per (year, NOC, sport, event, medal type).
 - `medals.csv` is the reference for 2024 (1,044 medals); `medals_total.csv` misses one Indonesian medal.
