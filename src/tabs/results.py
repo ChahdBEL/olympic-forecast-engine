@@ -42,7 +42,7 @@ def display(table):
 def update(nocs, sports, medal_types):
     table = select(nocs, sports, medal_types)
     if table.empty:
-        note = "No results for this selection."
+        note = "No results for this selection. Press Reset filters or choose another sport or country."
     else:
         note = f"Showing {min(len(table), LIMIT)} of {len(table)} rows."
         if not (sports or nocs):

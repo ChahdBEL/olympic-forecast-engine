@@ -46,7 +46,8 @@ def style(figure, title):
 
 def empty_figure(title, message="No medals for this selection"):
     figure = go.Figure()
-    figure.add_annotation(text=message, showarrow=False, font_size=16)
+    figure.add_annotation(text=f"{message}.<br>Reset the filters or choose another option.", showarrow=False, font_size=14)
+    figure.update_layout(height=240)
     figure.update_xaxes(visible=False)
     figure.update_yaxes(visible=False)
     return style(figure, title)
