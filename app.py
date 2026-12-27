@@ -67,20 +67,28 @@ with gr.Blocks(title="Olympic Forecast Engine") as demo:
         reset = gr.Button("Reset filters", visible=False, scale=0, min_width=140)
     with gr.Tabs() as tabs:
         with gr.Tab("Overview"):
+            gr.Markdown("## Paris 2024 at a glance\nWho took part and who won the medals?")
             overview_outputs = overview.build()
         with gr.Tab("Forecast", id="forecast"):
+            gr.Markdown("## LA 2028 medal forecast\nWho is likely to win the most medals next?")
             forecast_outputs = forecast.build()
         with gr.Tab("Global & Continental"):
+            gr.Markdown("## Medals around the world\nWhere did the medals go, by continent and country?")
             world_outputs = world.build()
         with gr.Tab("Athletes"):
+            gr.Markdown("## Athletes\nWho competed, and how old were they?")
             query, athlete_outputs = athletes.build()
         with gr.Tab("Schedule & Venues"):
+            gr.Markdown("## Schedule and venues\nWhen and where did each sport take place?")
             day, schedule_outputs = schedule.build()
         with gr.Tab("Results"):
+            gr.Markdown("## Results\nWho faced whom, and what was the score?")
             result_outputs = results.build()
         with gr.Tab("Spotlight & Duel"):
+            gr.Markdown("## Algeria and head-to-head\nHow did Algeria do, and how do two countries compare?")
             duel_inputs, duel_outputs = spotlight.build()
         with gr.Tab("Time Machine"):
+            gr.Markdown("## Time Machine\nHow close would the model have been at past Games?")
             year, time_outputs = timemachine.build()
     to_forecast.click(lambda: gr.Tabs(selected="forecast"), None, tabs)
 

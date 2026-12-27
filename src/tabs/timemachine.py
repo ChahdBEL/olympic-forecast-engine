@@ -50,14 +50,14 @@ def update(year, nocs, sports):
 
 
 def build():
-    gr.Markdown(
-        "What would the model have said before the Games? Each year is predicted by a model trained only on earlier "
-        "Games. 2024 is the only true test: 2016 and 2020 were used to choose the model's settings. The model predicts total medals, so the medal type filter does not apply here."
-    )
     year = gr.Dropdown(YEARS, value=2024, label="Games")
     error = gr.Markdown()
     plot = gr.Plot(show_label=False)
     with gr.Row():
         over = gr.Dataframe(interactive=False, label="Over-performers (more medals than predicted)")
         under = gr.Dataframe(interactive=False, label="Under-performers (fewer medals than predicted)")
+    gr.Markdown(
+        "What would the model have said before the Games? Each year is predicted by a model trained only on earlier "
+        "Games. 2024 is the only true test: 2016 and 2020 were used to choose the model's settings. The model predicts total medals, so the medal type filter does not apply here."
+    )
     return year, [error, plot, over, under]
