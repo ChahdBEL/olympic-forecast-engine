@@ -26,6 +26,7 @@ def refresh(nocs, sports, medal_types, query, day, first, second, year):
         + athletes.update(selection, sports, query)
         + schedule.update(selection, day)
         + forecast.update(nocs, sports)
+        + [forecast.headline(nocs, sports)]
         + results.update(nocs, sports, medal_types)
         + spotlight.duel(first, second, sports, medal_types)
         + timemachine.update(year, nocs, sports)

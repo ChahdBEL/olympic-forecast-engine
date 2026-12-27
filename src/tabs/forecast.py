@@ -65,6 +65,23 @@ def chart(table, sports):
     return style(figure, title)
 
 
+def headline(nocs, sports):
+    table = medal_table(nocs, sports)
+    if table.empty:
+        return "<p class='sheet'>No forecast for this selection. Press Reset filters or choose another country or sport.</p>"
+    top = table.iloc[0]
+    name, value = escape(str(top["Country"])), top["expected"]
+    if sports:
+        sport = escape(str(top["sport"]))
+        text = f"Highest in this selection: {name} in {sport}. There is no range for single-sport rows."
+        number = f"{value:.1f}"
+    else:
+        text = (f"{name} has the highest forecast{' in this selection' if nocs else ''}. Likely between "
+                f"{top['low']:.0f} and {top['high']:.0f} medals (80% range). It won {top['medals_2024']:.0f} in 2024.")
+        number = f"{value:.0f}"
+    return f"<div class='sheet'><p class='lead'>{name}: about {number} medals</p><p>{text}</p></div>"
+
+
 def display(table, sports):
     if sports:
         return pd.DataFrame({
@@ -92,19 +109,22 @@ def prefill(noc, sport):
 
 
 def result_html(noc, sport, result):
-    reasons = "".join(
-        f"<li>{escape(label)}: <b>{escape(str(value))}</b> {'raises' if effect > 0 else 'lowers'} the chance</li>"
-        for label, value, effect in result["reasons"]
-    )
+    def listed(raises):
+        items = "".join(
+            f"<li>{escape(label[:1].upper() + label[1:])}: <b>{escape(str(value))}</b></li>"
+            for label, value, effect in result["reasons"] if (effect > 0) == raises
+        )
+        return f"<p>What {'raises' if raises else 'lowers'} the chance:</p><ul>{items}</ul>" if items else ""
+
     warnings = "".join(f"<p><b>Warning:</b> {escape(text)}</p>" for text in result["warnings"])
     return (
         "<div class='sheet'>"
         f"<h3>{escape(noc)} in {escape(sport)}, LA 2028</h3>"
         f"<p class='lead'>{result['probability']:.0%} chance of at least one medal</p>"
-        f"<p>Expected medals: <b>{result['expected']:.2f}</b> (80% range {result['low']} to {result['high']})<br>"
-        f"Confidence in the yes/no answer: <b>{result['confidence']:.0%}</b></p>{warnings}"
-        f"<p>Main factors (SHAP):</p><ul>{reasons}</ul>"
-        "<p class='note'>These describe how the model behaves. They do not prove cause and effect.</p></div>"
+        f"<p>About <b>{result['expected']:.2f}</b> medals expected, likely between {result['low']} and "
+        f"{result['high']} (80% range).</p>{warnings}{listed(True)}{listed(False)}"
+        f"<p class='note'>The model is {result['confidence']:.0%} sure of its yes or no answer. "
+        "These factors describe how the model behaves. They do not prove cause and effect.</p></div>"
     )
 
 
@@ -130,6 +150,7 @@ def rate(record, vote):
 
 
 def build():
+    summary = gr.HTML()
     plot = gr.Plot(show_label=False)
     table = gr.Dataframe(interactive=False, label="Forecast table")
     with gr.Accordion("How this forecast is built and what it assumes", open=False):
@@ -160,4 +181,4 @@ def build():
     button.click(run_prediction, [noc, sport] + fields, [output, last, votes, note])
     up.click(lambda record: rate(record, "up"), last, [last, votes, note])
     down.click(lambda record: rate(record, "down"), last, [last, votes, note])
-    return [plot, table]
+    return [plot, table, summary]
