@@ -73,3 +73,11 @@ button[data-icon="time"] { --icon: url("gradio_api/file=assets/icons/time.svg");
 @media (prefers-reduced-motion: reduce) {
   .gradio-container *, .gradio-container *::before { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
+.gradio-container .tab-wrapper { display: flex; flex-wrap: wrap; justify-content: flex-start; column-gap: 8px; height: auto; padding-bottom: 0; border-bottom: 1px solid var(--border-color-primary); }
+.gradio-container .tab-wrapper :is(.tab-container:not(.visually-hidden), .overflow-menu, .overflow-dropdown, .overflow-dropdown.hide) { display: contents !important; }
+.gradio-container .tab-wrapper .overflow-menu > button { display: none; }
+.gradio-container .tab-wrapper .tab-container::after { display: none; }
+.gradio-container .tab-wrapper .overflow-dropdown button { background: none; border: 0; color: var(--body-text-color); cursor: pointer; }
+.gradio-container .tab-wrapper button.selected { box-shadow: inset 0 -2px 0 var(--color-accent); color: var(--color-accent); }
+.dark .gradio-container .tab-wrapper button.selected { color: #B1A4E4; }
+.gradio-container .tab-wrapper :is([role="tablist"], .overflow-dropdown) button { width: auto; margin: 0; flex: 0 0 auto; }
