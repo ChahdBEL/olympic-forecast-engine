@@ -9,6 +9,7 @@ from src.data import ROOT, load
 from src.filters import country_choices
 from src.monitoring import log_feedback, log_prediction
 from src.predict import DROPPED_SPORTS, NEW_SPORTS, bundle, inputs_for, predict
+from src.theme import STONE
 from src.tabs.overview import empty_figure, style
 
 FIELDS = [
@@ -58,7 +59,7 @@ def chart(table, sports):
         figure = px.bar(top, x="expected", y="noc", orientation="h", error_x="plus", error_x_minus="minus",
                         hover_data={"Country": True, "plus": False, "minus": False},
                         labels={"expected": "Medals (line: 80% range)", "noc": ""})
-        figure.update_traces(error_x_color="#9AA0A6")
+        figure.update_traces(error_x_color=STONE)
     figure.update_yaxes(autorange="reversed")
     figure.update_layout(height=520)
     return style(figure, title)
@@ -97,13 +98,13 @@ def result_html(noc, sport, result):
     )
     warnings = "".join(f"<p><b>Warning:</b> {escape(text)}</p>" for text in result["warnings"])
     return (
-        "<div style='padding:16px;border-radius:10px;border:1px solid var(--border-color-primary)'>"
-        f"<h3 style='margin-top:0'>{escape(noc)} in {escape(sport)}, LA 2028</h3>"
-        f"<p style='font-size:1.6rem;margin:0'>{result['probability']:.0%} chance of at least one medal</p>"
+        "<div class='sheet'>"
+        f"<h3>{escape(noc)} in {escape(sport)}, LA 2028</h3>"
+        f"<p class='lead'>{result['probability']:.0%} chance of at least one medal</p>"
         f"<p>Expected medals: <b>{result['expected']:.2f}</b> (80% range {result['low']} to {result['high']})<br>"
         f"Confidence in the yes/no answer: <b>{result['confidence']:.0%}</b></p>{warnings}"
-        f"<p style='margin-bottom:4px'>Main factors (SHAP):</p><ul>{reasons}</ul>"
-        "<p style='opacity:.7'>These describe how the model behaves. They do not prove cause and effect.</p></div>"
+        f"<p>Main factors (SHAP):</p><ul>{reasons}</ul>"
+        "<p class='note'>These describe how the model behaves. They do not prove cause and effect.</p></div>"
     )
 
 
@@ -129,9 +130,10 @@ def rate(record, vote):
 
 
 def build():
-    gr.Markdown(ASSUMPTIONS)
     plot = gr.Plot(show_label=False)
     table = gr.Dataframe(interactive=False, label="Forecast table")
+    with gr.Accordion("How this forecast is built and what it assumes", open=False):
+        gr.Markdown(ASSUMPTIONS)
     gr.Markdown("## Try your own scenario\nPick a country and a sport, change any number, then predict.")
     sports = [sport for sport in bundle()["sports"] if sport not in DROPPED_SPORTS]
     with gr.Row():
@@ -150,8 +152,8 @@ def build():
     output = gr.HTML()
     last = gr.State(None)
     with gr.Row(visible=False) as votes:
-        up = gr.Button("👍 Useful")
-        down = gr.Button("👎 Not useful")
+        up = gr.Button("Useful", icon=str(ROOT / "assets" / "icons" / "up.svg"))
+        down = gr.Button("Not useful", icon=str(ROOT / "assets" / "icons" / "down.svg"))
     note = gr.Markdown()
     gr.Markdown("Predictions and ratings are logged to Weights & Biases to monitor the model.")
     gr.on([noc.change, sport.change], prefill, [noc, sport], fields, trigger_mode="always_last")

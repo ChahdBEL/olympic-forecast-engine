@@ -3,6 +3,7 @@ from pathlib import Path
 
 import gradio as gr
 
+from src.data import ROOT
 from src.filters import filter_data
 from src.tabs.forecast import display, medal_table
 
@@ -17,7 +18,7 @@ def export(nocs, sports, medal_types):
 
 
 def build(filters):
-    button = gr.Button("Download filtered data (CSV)")
+    button = gr.Button("Download filtered data (CSV)", icon=str(ROOT / "assets" / "icons" / "download.svg"))
     files = gr.File(file_count="multiple", visible=False, label="Files")
     button.click(export, filters, files)
     for item in filters:

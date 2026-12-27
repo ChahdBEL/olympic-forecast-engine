@@ -65,3 +65,6 @@ PSI above 0.25 is a common rule of thumb for a large shift. Small samples make P
 - ROC is merged with RUS and FRG with GER. AIN has no history.
 - Equestrian disciplines are merged; Trampolining is renamed Trampoline Gymnastics.
 - A height or weight of 0 is treated as missing.
+
+## Design
+The look is defined in `src/theme.py` (colors, fonts, chart template) and `assets/` (stylesheet, icons, favicon). The accent is the violet of the Paris 2024 athletics track; gold, silver and bronze are used only for medal data. The font is Archivo (SIL Open Font License, `assets/fonts/OFL.txt`), served by the app itself.

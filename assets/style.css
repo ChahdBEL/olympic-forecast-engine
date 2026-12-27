@@ -1,0 +1,75 @@
+@font-face {
+  font-family: "Archivo";
+  src: url("gradio_api/file=assets/fonts/archivo-latin.woff2") format("woff2");
+  font-weight: 100 900;
+  font-stretch: 62% 125%;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2212;
+}
+@font-face {
+  font-family: "Archivo";
+  src: url("gradio_api/file=assets/fonts/archivo-latin-ext.woff2") format("woff2");
+  font-weight: 100 900;
+  font-stretch: 62% 125%;
+  font-display: swap;
+  unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1EFF, U+2020, U+20A0-20C0, U+2C60-2C7F, U+A720-A7FF;
+}
+
+.gradio-container { font-variant-numeric: tabular-nums; }
+.gradio-container .form { background: transparent; border: 0; box-shadow: none; }
+.gradio-container [role="tablist"] button.selected { color: var(--color-accent); }
+.dark .gradio-container [role="tablist"] button.selected, .gradio-container.dark [role="tablist"] button.selected { color: #B1A4E4; }
+.gradio-container h2, .gradio-container h3 { font-stretch: 112%; font-weight: 700; letter-spacing: -0.005em; }
+.gradio-container h2 { font-size: 1.45rem; margin: 20px 0 4px; }
+.gradio-container h3 { font-size: 1.15rem; margin: 0 0 8px; }
+.gradio-container .prose p { max-width: 72ch; }
+
+.masthead { position: relative; overflow: hidden; background: #4F3F94; color: #FFFFFF; border-radius: 8px; padding: 28px 28px 24px; }
+.masthead svg { position: absolute; right: 0; bottom: 0; height: 100%; width: auto; max-width: 46%; }
+.masthead h1 { position: relative; margin: 0; color: #FFFFFF; font-size: clamp(1.6rem, 4vw, 2.6rem); font-stretch: 125%; font-weight: 800; line-height: 1.05; }
+.masthead p { position: relative; margin: 10px 0 0; color: #FFFFFF; max-width: 46ch; font-size: 1rem; }
+.gradio-container .to-forecast { align-self: flex-start; width: auto; min-width: 0; flex-grow: 0; padding: 10px 18px; font-weight: 600; }
+
+.score { display: flex; flex-wrap: wrap; border-block: 2px solid var(--body-text-color); margin: 0; }
+.score > div { flex: 1 1 130px; padding: 14px 16px; }
+.score dt { color: var(--body-text-color-subdued); font-size: .85rem; }
+.score dd { margin: 2px 0 0; font-size: clamp(1.6rem, 6vw, 2.1rem); font-weight: 800; font-stretch: 115%; line-height: 1.1; white-space: nowrap; }
+
+.sheet { border-block: 2px solid var(--body-text-color); padding: 16px 0; }
+.sheet .lead { font-size: 1.7rem; font-weight: 800; font-stretch: 115%; line-height: 1.2; margin: 0 0 6px; }
+.sheet .note { color: var(--body-text-color-subdued); }
+.profile { display: flex; flex-wrap: wrap; gap: 24px; }
+.profile img { width: 140px; border-radius: 6px; }
+.profile dl { display: grid; grid-template-columns: auto 1fr; gap: 4px 16px; margin: 0; }
+.profile dt { color: var(--body-text-color-subdued); }
+.profile dd { margin: 0; }
+.avatar { width: 140px; height: 140px; border-radius: 50%; background: #4F3F94; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 2.5rem; font-weight: 700; }
+.credit { font-size: .75rem; }
+
+.gradio-container :is([role="tablist"], .overflow-dropdown) button { display: inline-flex; align-items: center; gap: 5px; flex: none; min-height: 44px; padding-inline: 7px; font-size: .9rem; font-weight: 600; white-space: nowrap; transition: color .15s; }
+.gradio-container button[data-icon]::before { content: ""; position: static; flex: none; width: 15px; height: 15px; background: currentColor; -webkit-mask: var(--icon) center / contain no-repeat; mask: var(--icon) center / contain no-repeat; }
+button[data-icon="overview"] { --icon: url("gradio_api/file=assets/icons/overview.svg"); }
+button[data-icon="forecast"] { --icon: url("gradio_api/file=assets/icons/forecast.svg"); }
+button[data-icon="world"] { --icon: url("gradio_api/file=assets/icons/world.svg"); }
+button[data-icon="athletes"] { --icon: url("gradio_api/file=assets/icons/athletes.svg"); }
+button[data-icon="schedule"] { --icon: url("gradio_api/file=assets/icons/schedule.svg"); }
+button[data-icon="results"] { --icon: url("gradio_api/file=assets/icons/results.svg"); }
+button[data-icon="duel"] { --icon: url("gradio_api/file=assets/icons/duel.svg"); }
+button[data-icon="time"] { --icon: url("gradio_api/file=assets/icons/time.svg"); }
+
+.gradio-container button { transition: background-color .15s, transform .1s; }
+.gradio-container button:active { transform: translateY(1px); }
+.gradio-container :is(button, a, input, textarea, [tabindex]):focus-visible { outline: 3px solid #9284D6; outline-offset: 2px; }
+
+.js-plotly-plot :is(.gtitle, .xtitle, .ytitle, .xtick text, .ytick text, .legendtext, .annotation-text, .angularaxistick text, .cbtitle text) { fill: var(--body-text-color) !important; }
+.js-plotly-plot .modebar { opacity: 0; transition: opacity .15s; }
+.js-plotly-plot:hover .modebar, .js-plotly-plot:focus-within .modebar { opacity: 1; }
+
+@media (max-width: 768px) {
+  .masthead { padding: 20px 18px; }
+  .masthead svg { opacity: .35; max-width: 70%; }
+  .gradio-container button { min-height: 44px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .gradio-container *, .gradio-container *::before { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}

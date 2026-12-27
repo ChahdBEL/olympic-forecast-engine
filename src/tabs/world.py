@@ -5,6 +5,7 @@ import plotly.express as px
 from src.data import ROOT
 from src.filters import MEDAL_TYPES
 from src.tabs.overview import COLORS, empty_figure, style
+from src.theme import SCALE
 
 
 def with_geography(medals):
@@ -28,7 +29,7 @@ def world_map(medals):
     figure = px.choropleth(
         totals, locations="iso3", color="Total", hover_name="country",
         hover_data={"iso3": False, "Gold": True, "Silver": True, "Bronze": True, "Total": True},
-        color_continuous_scale="YlOrRd",
+        color_continuous_scale=SCALE,
     )
     figure.update_geos(
         projection_type="natural earth", showframe=False, resolution=50,

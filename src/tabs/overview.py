@@ -22,14 +22,11 @@ def kpis(selection, sports):
 
 
 def kpi_cards(values):
-    cards = "".join(
-        "<div style='flex:1;min-width:130px;padding:16px;border-radius:10px;"
-        "border:1px solid var(--border-color-primary)'>"
-        f"<div style='opacity:.7'>{label}</div>"
-        f"<div style='font-size:2rem;font-weight:700'>{value if isinstance(value, str) else f'{value:,}'}</div></div>"
+    cells = "".join(
+        f"<div><dt>{label}</dt><dd>{value if isinstance(value, str) else f'{value:,}'}</dd></div>"
         for label, value in values.items()
     )
-    return f"<div style='display:flex;flex-wrap:wrap;gap:12px'>{cards}</div>"
+    return f"<dl class='score'>{cells}</dl>"
 
 
 def style(figure, title):
@@ -37,7 +34,7 @@ def style(figure, title):
         title=title,
         paper_bgcolor="rgba(0,0,0,0)",
         plot_bgcolor="rgba(0,0,0,0)",
-        font_color="#888888",
+        font_color="#8A879C",
         legend_title_text="",
     )
     figure.update_xaxes(gridcolor="rgba(128,128,128,0.25)", zerolinecolor="rgba(128,128,128,0.4)")

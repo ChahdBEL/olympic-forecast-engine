@@ -6,9 +6,10 @@ import plotly.express as px
 
 from src.data import load
 from src.photos import find_photo
+from src.theme import CLAY, TRACK_MID
 from src.tabs.overview import empty_figure, style
 
-GENDER_COLORS = {"Female": "#E4572E", "Male": "#4C78A8"}
+GENDER_COLORS = {"Female": CLAY, "Male": TRACK_MID}
 LIMIT = 50
 
 
@@ -43,8 +44,7 @@ def measure(value, unit):
 
 def avatar(name):
     initials = "".join(word[0] for word in name.split()[:2]).upper()
-    return ("<div style='width:140px;height:140px;border-radius:50%;background:#4C78A8;color:white;"
-            f"display:flex;align-items:center;justify-content:center;font-size:2.5rem'>{escape(initials)}</div>")
+    return f"<div class='avatar' aria-hidden='true'>{escape(initials)}</div>"
 
 
 def card(code):
@@ -59,8 +59,8 @@ def card(code):
         photo = find_photo(name, athlete["birth_date"], athlete["disciplines"])
     picture = avatar(name)
     if photo:
-        picture = (f"<img src='{escape(photo[0])}' alt='{escape(name)}' style='width:140px;border-radius:10px'>"
-                   f"<div style='font-size:.75rem'><a href='{escape(photo[1])}' target='_blank'>Photo: Wikipedia</a></div>")
+        picture = (f"<img src='{escape(photo[0])}' alt='{escape(name)}'>"
+                   f"<div class='credit'><a href='{escape(photo[1])}' target='_blank'>Photo: Wikipedia</a></div>")
     coach = athlete["coach"]
     coach = "Not available" if pd.isna(coach) else coach.replace("<br>", ", ")
     rows = {
@@ -72,12 +72,9 @@ def card(code):
         "Weight": measure(athlete["weight"], "kg"),
         "Coach": coach,
     }
-    details = "".join(
-        f"<div><span style='opacity:.7'>{label}:</span> {escape(str(value))}</div>" for label, value in rows.items()
-    )
-    return ("<div style='display:flex;gap:24px;flex-wrap:wrap;padding:16px;border-radius:10px;"
-            f"border:1px solid var(--border-color-primary)'><div>{picture}</div>"
-            f"<div><h3 style='margin-top:0'>{escape(name)}</h3>{details}</div></div>")
+    details = "".join(f"<dt>{label}</dt><dd>{escape(str(value))}</dd>" for label, value in rows.items())
+    return (f"<div class='sheet profile'><div>{picture}</div>"
+            f"<div><h3>{escape(name)}</h3><dl>{details}</dl></div></div>")
 
 
 def age_violin(athletes):

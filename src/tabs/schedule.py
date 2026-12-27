@@ -3,7 +3,8 @@ import pandas as pd
 import plotly.express as px
 
 from src.data import ROOT, load
-from src.tabs.overview import empty_figure, style
+from src.tabs.overview import COLORS, empty_figure, style
+from src.theme import TRACK_MID
 
 ALL = "All Games"
 COORDS = ROOT / "data" / "venue_coords.csv"
@@ -36,7 +37,7 @@ def timeline(sessions, day):
         table["type"] = table["event_medal"].map({0: "Other", 1: "Final", 3: "Bronze match"})
         figure = px.timeline(
             table, x_start="start", x_end="end", y="discipline", color="type",
-            color_discrete_map={"Other": "#4C78A8", "Final": "#D4AF37", "Bronze match": "#CD7F32"},
+            color_discrete_map={"Other": TRACK_MID, "Final": COLORS["Gold"], "Bronze match": COLORS["Bronze"]},
             hover_data=["event", "phase", "venue_name"],
         )
     rows = table["discipline"].nunique()
