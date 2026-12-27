@@ -1,4 +1,5 @@
 import os
+from html import escape
 
 import gradio as gr
 
@@ -16,6 +17,16 @@ MASTHEAD = (
     "<h1>Olympic Forecast Engine</h1>"
     "<p>Explore every medal from Paris 2024, then see who is likely to win in Los Angeles 2028.</p></header>"
 )
+
+
+def filter_summary(nocs, sports, medal_types):
+    names = {value: label for label, value in (c if isinstance(c, tuple) else (c, c) for c in country_choices())}
+    chips = [names.get(noc, noc) for noc in nocs or []] + list(sports or [])
+    if set(medal_types or []) != set(MEDAL_TYPES):
+        chips += list(medal_types or []) or ["No medal type"]
+    text = "".join(f"<span class='chip'>{escape(str(chip))}</span>" for chip in chips)
+    html = f"<p class='chips'>Filtered by {text}</p>" if chips else "<p class='chips'>Showing all countries, sports and medals.</p>"
+    return html, gr.update(visible=bool(chips))
 
 
 def refresh(nocs, sports, medal_types, query, day, first, second, year):
@@ -51,6 +62,9 @@ with gr.Blocks(title="Olympic Forecast Engine") as demo:
 
     gr.HTML(MASTHEAD, padding=False)
     to_forecast = gr.Button("See the LA 2028 forecast", variant="primary", elem_classes="to-forecast")
+    with gr.Row(equal_height=True, elem_classes="filterbar"):
+        active = gr.HTML()
+        reset = gr.Button("Reset filters", visible=False, scale=0, min_width=140)
     with gr.Tabs() as tabs:
         with gr.Tab("Overview"):
             overview_outputs = overview.build()
@@ -71,6 +85,8 @@ with gr.Blocks(title="Olympic Forecast Engine") as demo:
     to_forecast.click(lambda: gr.Tabs(selected="forecast"), None, tabs)
 
     filters = [country, sport, medal]
+    reset.click(lambda: ([], [], MEDAL_TYPES), None, filters)
+    gr.on([demo.load] + [item.change for item in filters], filter_summary, filters, [active, reset])
     gr.on(
         [demo.load] + [item.change for item in filters],
         refresh,

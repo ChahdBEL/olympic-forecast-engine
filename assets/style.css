@@ -87,3 +87,7 @@ button[data-icon="time"] { --icon: url("gradio_api/file=assets/icons/time.svg");
   .gradio-container .fit table { table-layout: fixed; width: 100% !important; min-width: 0 !important; }
   .gradio-container .swipe::before { content: "Swipe the table sideways to see all columns."; font-size: .85rem; color: var(--body-text-color-subdued); }
 }
+.chips { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 0; }
+.chip { border: 1px solid var(--border-color-primary); border-radius: 4px; padding: 2px 8px; font-weight: 600; }
+.gradio-container .filterbar { align-items: center; }
+.gradio-container .sidebar .toggle-button { min-width: 44px; min-height: 44px; }
