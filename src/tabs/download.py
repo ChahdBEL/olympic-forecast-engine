@@ -14,12 +14,15 @@ def export(nocs, sports, medal_types):
     filter_data(nocs, sports, medal_types).medals.to_csv(medals, index=False)
     forecast = folder / "la2028_forecast.csv"
     display(medal_table(nocs, sports), sports).to_csv(forecast, index=False)
-    return gr.update(value=[str(medals), str(forecast)], visible=True)
+    return gr.update(value=str(medals), visible=True), gr.update(value=str(forecast), visible=True)
 
 
 def build(filters):
-    button = gr.Button("Download filtered data (CSV)", icon=str(ROOT / "assets" / "icons" / "download.svg"))
-    files = gr.File(file_count="multiple", visible=False, label="Files")
+    icon = str(ROOT / "assets" / "icons" / "download.svg")
+    button = gr.Button("Prepare CSV files", icon=icon)
+    medals = gr.DownloadButton("Medals (CSV)", visible=False)
+    forecast = gr.DownloadButton("Forecast (CSV)", visible=False)
+    files = [medals, forecast]
     button.click(export, filters, files)
     for item in filters:
-        item.change(lambda: gr.update(value=None, visible=False), None, files)
+        item.change(lambda: [gr.update(value=None, visible=False)] * 2, None, files)

@@ -46,7 +46,7 @@
 .avatar { width: 140px; height: 140px; border-radius: 50%; background: #4F3F94; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 2.5rem; font-weight: 700; }
 .credit { font-size: .75rem; }
 
-.gradio-container :is([role="tablist"], .overflow-dropdown) button { display: inline-flex; align-items: center; gap: 5px; flex: none; min-height: 44px; padding-inline: 7px; font-size: .9rem; font-weight: 600; white-space: nowrap; transition: color .15s; }
+.gradio-container :is([role="tablist"], .overflow-dropdown) button { display: inline-flex; align-items: center; gap: 4px; flex: none; min-height: 44px; padding-inline: 5px; font-size: .86rem; font-weight: 600; white-space: nowrap; transition: color .15s; }
 .gradio-container button[data-icon]::before { content: ""; position: static; flex: none; width: 15px; height: 15px; background: currentColor; -webkit-mask: var(--icon) center / contain no-repeat; mask: var(--icon) center / contain no-repeat; }
 button[data-icon="overview"] { --icon: url("gradio_api/file=assets/icons/overview.svg"); }
 button[data-icon="forecast"] { --icon: url("gradio_api/file=assets/icons/forecast.svg"); }

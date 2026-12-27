@@ -42,5 +42,5 @@ def test_time_machine_matches_the_reported_test_error():
 
 
 def test_download_writes_two_files():
-    update = download.export(["ALG"], None, MEDAL_TYPES)
-    assert len(update["value"]) == 2
+    updates = download.export(["ALG"], None, MEDAL_TYPES)
+    assert [update["value"].endswith(".csv") for update in updates] == [True, True]

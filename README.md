@@ -48,7 +48,7 @@ Why last Games' athletes: in a backtest on 2012, 2016 and 2020 it gave a lower c
 - **Results**: Paris 2024 rounds and head-to-head matches, following the sidebar filters.
 - **Spotlight & Duel**: Algeria's history and LA 2028 chances, and a side by side comparison of two countries.
 - **Time Machine**: what the model predicted for 2016, 2020 (validation) and 2024 (test), with over and under-performers. Rebuild with `python -m src.backtest` after changing the model.
-- **CSV download**: the filtered medals and the LA 2028 forecast.
+- **CSV download** (Prepare CSV files): the filtered medals and the LA 2028 forecast.
 
 ## Monitoring
 Each prediction in the app is logged to W&B: inputs, result, latency, model version and the 👍/👎 rating, plus drift scores (PSI of the last 100 queries against the training data, from 20 queries on). Logging runs in the background: if W&B is unavailable the app keeps working. Set `WANDB_API_KEY` as a secret on the host. Deployed traffic is tagged `live`, local traffic `test`.
