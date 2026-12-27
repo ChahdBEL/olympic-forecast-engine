@@ -9,7 +9,7 @@ from src.data import ROOT, load
 from src.filters import country_choices
 from src.monitoring import log_feedback, log_prediction
 from src.predict import DROPPED_SPORTS, NEW_SPORTS, bundle, inputs_for, predict
-from src.theme import STONE
+from src.theme import STONE, TRACK_MID
 from src.tabs.overview import empty_figure, style
 
 FIELDS = [
@@ -51,15 +51,19 @@ def chart(table, sports):
         return empty_figure(title, "No forecast for this selection")
     top = table.head(15).copy()
     if sports:
-        top["label"] = top["noc"] + " - " + top["sport"]
+        if top["sport"].nunique() == 1:
+            title = f"LA 2028: expected medals in {top['sport'].iloc[0]}"
+            top["label"] = top["noc"]
+        else:
+            top["label"] = top["noc"] + " - " + top["sport"]
         figure = px.bar(top, x="expected", y="label", orientation="h", labels={"expected": "Medals", "label": ""})
     else:
         top["plus"] = (top["high"] - top["expected"]).clip(lower=0)
         top["minus"] = (top["expected"] - top["low"]).clip(lower=0)
-        figure = px.bar(top, x="expected", y="noc", orientation="h", error_x="plus", error_x_minus="minus",
+        figure = px.scatter(top, x="expected", y="noc", error_x="plus", error_x_minus="minus",
                         hover_data={"Country": True, "plus": False, "minus": False},
-                        labels={"expected": "Medals (line: 80% range)", "noc": ""})
-        figure.update_traces(error_x_color=STONE)
+                        labels={"expected": "Medals (dot: expected, line: 80% range)", "noc": ""})
+        figure.update_traces(marker={"size": 11, "color": TRACK_MID}, error_x={"color": STONE, "thickness": 4, "width": 0})
     figure.update_yaxes(autorange="reversed")
     figure.update_layout(height=520)
     return style(figure, title)
