@@ -53,7 +53,7 @@ def update(nocs, sports, medal_types):
 def build():
     note = gr.Markdown()
     table = gr.Dataframe(
-        interactive=False, label="Paris 2024 results", wrap=True, max_height=600,
+        interactive=False, label="Paris 2024 results", elem_classes="swipe", wrap=True, max_height=600,
         column_widths=["95px", "110px", "150px", "160px", "60px", "80px", "160px", "85px", "90px", "60px"],
     )
     return [note, table]

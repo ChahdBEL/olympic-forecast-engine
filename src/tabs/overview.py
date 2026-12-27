@@ -36,6 +36,8 @@ def style(figure, title):
         plot_bgcolor="rgba(0,0,0,0)",
         font_color="#8A879C",
         legend_title_text="",
+        legend={"orientation": "h", "x": 0, "y": 1.02, "yanchor": "bottom"},
+        margin_t=84,
     )
     figure.update_xaxes(gridcolor="rgba(128,128,128,0.25)", zerolinecolor="rgba(128,128,128,0.4)")
     figure.update_yaxes(gridcolor="rgba(128,128,128,0.25)", zerolinecolor="rgba(128,128,128,0.4)")

@@ -58,7 +58,7 @@ def spotlight_chances():
     table = load("forecast_rows")
     top = table[table["noc"] == SPOTLIGHT].nlargest(8, "probability")
     figure = px.bar(top, x="probability", y="sport", orientation="h",
-                    labels={"probability": "Chance of at least one medal", "sport": ""})
+                    labels={"probability": "Medal chance", "sport": ""})
     figure.update_xaxes(tickformat=".0%")
     figure.update_yaxes(autorange="reversed")
     return style(figure, "Algeria: best chances in LA 2028")
@@ -116,7 +116,7 @@ def build():
     with gr.Row():
         first = gr.Dropdown(country_choices(), value="ALG", label="First country")
         second = gr.Dropdown(country_choices(), value="MAR", label="Second country")
-    summary = gr.Dataframe(interactive=False, label="Side by side")
+    summary = gr.Dataframe(interactive=False, label="Side by side", wrap=True, elem_classes="fit")
     with gr.Row():
         line = gr.Plot(show_label=False)
         bars = gr.Plot(show_label=False)

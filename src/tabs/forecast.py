@@ -156,7 +156,7 @@ def rate(record, vote):
 def build():
     summary = gr.HTML()
     plot = gr.Plot(show_label=False)
-    table = gr.Dataframe(interactive=False, label="Forecast table")
+    table = gr.Dataframe(interactive=False, label="Forecast table", wrap=True, elem_classes="fit")
     with gr.Accordion("How this forecast is built and what it assumes", open=False):
         gr.Markdown(ASSUMPTIONS)
     gr.Markdown("## Try your own scenario\nPick a country and a sport, change any number, then predict.")

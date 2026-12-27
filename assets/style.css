@@ -81,3 +81,9 @@ button[data-icon="time"] { --icon: url("gradio_api/file=assets/icons/time.svg");
 .gradio-container .tab-wrapper button.selected { box-shadow: inset 0 -2px 0 var(--color-accent); color: var(--color-accent); }
 .dark .gradio-container .tab-wrapper button.selected { color: #B1A4E4; }
 .gradio-container .tab-wrapper :is([role="tablist"], .overflow-dropdown) button { width: auto; margin: 0; flex: 0 0 auto; }
+@media (hover: none) { .js-plotly-plot .modebar { display: none; } }
+@media (max-width: 768px) {
+  .gradio-container .fit :is(th, td, th *, td *) { min-width: 0 !important; font-size: .74rem; padding-inline: 2px; white-space: normal; overflow-wrap: anywhere; }
+  .gradio-container .fit table { table-layout: fixed; width: 100% !important; min-width: 0 !important; }
+  .gradio-container .swipe::before { content: "Swipe the table sideways to see all columns."; font-size: .85rem; color: var(--body-text-color-subdued); }
+}
