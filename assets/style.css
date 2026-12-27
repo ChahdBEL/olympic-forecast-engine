@@ -91,3 +91,7 @@ button[data-icon="time"] { --icon: url("gradio_api/file=assets/icons/time.svg");
 .chip { border: 1px solid var(--border-color-primary); border-radius: 4px; padding: 2px 8px; font-weight: 600; }
 .gradio-container .filterbar { align-items: center; }
 .gradio-container .sidebar .toggle-button { min-width: 44px; min-height: 44px; }
+.masthead { padding: 18px 24px; }
+.masthead h1 { font-size: clamp(1.4rem, 3vw, 2.2rem); }
+.masthead p { margin-top: 6px; }
+@media (max-width: 768px) { .masthead { padding: 14px 16px; } .masthead p { font-size: .88rem; line-height: 1.4; } }

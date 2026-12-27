@@ -61,13 +61,13 @@ with gr.Blocks(title="Olympic Forecast Engine") as demo:
         download.build([country, sport, medal])
 
     gr.HTML(MASTHEAD, padding=False)
-    to_forecast = gr.Button("See the LA 2028 forecast", variant="primary", elem_classes="to-forecast")
     with gr.Row(equal_height=True, elem_classes="filterbar"):
         active = gr.HTML()
         reset = gr.Button("Reset filters", visible=False, scale=0, min_width=140)
     with gr.Tabs() as tabs:
         with gr.Tab("Overview"):
             gr.Markdown("## Paris 2024 at a glance\nWho took part and who won the medals?")
+            to_forecast = gr.Button("See the LA 2028 forecast", variant="primary", elem_classes="to-forecast")
             overview_outputs = overview.build()
         with gr.Tab("Forecast", id="forecast"):
             gr.Markdown("## LA 2028 medal forecast\nWho is likely to win the most medals next?")
