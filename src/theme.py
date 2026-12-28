@@ -18,6 +18,7 @@ HEAD = """
 const tabIcons = {
   "Overview": "overview", "Forecast": "forecast", "Global & Continental": "world", "Athletes": "athletes",
   "Schedule & Venues": "schedule", "Results": "results", "Spotlight & Duel": "duel", "Time Machine": "time",
+  "About the model": "about",
 };
 new MutationObserver(() => {
   document.querySelectorAll('[role="tablist"] button, .overflow-dropdown button').forEach((button) => {

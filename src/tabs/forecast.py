@@ -100,9 +100,31 @@ def display(table, sports):
     }).head(100)
 
 
+def last_medals():
+    panel = load("panel")
+    return panel[panel["medals"] > 0].groupby(["noc", "sport"])["year"].max()
+
+
+def breakthroughs(nocs, sports):
+    table = load("forecast_rows")
+    table = table[table["medals_2024"] == 0]
+    if nocs:
+        table = table[table["noc"].isin(nocs)]
+    if sports:
+        table = table[table["sport"].isin(sports)]
+    table = with_country(table.sort_values("probability", ascending=False).head(10))
+    last = last_medals()
+    years = [last.get((noc, sport)) for noc, sport in zip(table["noc"], table["sport"])]
+    return pd.DataFrame({
+        "Country": table["Country"], "Sport": table["sport"], "Athletes (2024)": table["athletes"],
+        "Last medal in this sport": ["None since 1984" if year is None else str(int(year)) for year in years],
+        "Chance of a medal": (table["probability"] * 100).round().astype(int).astype(str) + "%",
+    })
+
+
 def update(nocs, sports):
     table = medal_table(nocs, sports)
-    return [chart(table, sports), display(table, sports)]
+    return [chart(table, sports), display(table, sports), breakthroughs(nocs, sports)]
 
 
 def prefill(noc, sport):
@@ -157,6 +179,9 @@ def build():
     summary = gr.HTML()
     plot = gr.Plot(show_label=False)
     table = gr.Dataframe(interactive=False, label="Forecast table", wrap=True, elem_classes="fit")
+    gr.Markdown("## Possible breakthroughs\nNo medal in that sport at Paris 2024, but the best chances for 2028. "
+                "These are still long shots when the chance is below 50%.")
+    rising = gr.Dataframe(interactive=False, label="Breakthrough candidates", wrap=True, elem_classes="fit")
     with gr.Accordion("How this forecast is built and what it assumes", open=False):
         gr.Markdown(ASSUMPTIONS)
     gr.Markdown("## Try your own scenario\nPick a country and a sport, change any number, then predict.")
@@ -185,4 +210,4 @@ def build():
     button.click(run_prediction, [noc, sport] + fields, [output, last, votes, note])
     up.click(lambda record: rate(record, "up"), last, [last, votes, note])
     down.click(lambda record: rate(record, "down"), last, [last, votes, note])
-    return [plot, table, summary]
+    return [plot, table, rising, summary]

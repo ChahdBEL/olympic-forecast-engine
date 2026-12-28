@@ -1,7 +1,12 @@
 # Olympic Forecast Engine (SEDS 2026)
 
 Gradio app to explore Paris 2024 and forecast medals per country and sport for LA 2028.
-Status: work in progress.
+
+![Tests](https://github.com/ChahdBEL/olympic-forecast-engine/actions/workflows/tests.yml/badge.svg)
+
+- Live app: https://olympic-forecast-engine.onrender.com (free hosting: the first visit after a quiet period takes about a minute)
+- W&B project: https://wandb.ai/chahdbel-projects/olympic-forecast
+- W&B report (training and monitoring): https://forge.coreweave.com/wandb/chahdbel-projects/olympic-forecast/reports/Olympic-Forecast-Engine-training-and-monitoring--VmlldzoxODQ4NDAwMA
 
 ## Run locally
 Requires Python 3.12.
@@ -17,6 +22,7 @@ Requires Python 3.12.
 | Paris 2024 (piterfm) | https://www.kaggle.com/datasets/piterfm/paris-2024-olympic-summer-games | CC BY-NC-SA 4.0 |
 | Olympics history 1896-2022 (josephcheng123456, from Olympedia.org) | https://www.kaggle.com/datasets/josephcheng123456/olympic-historical-dataset-from-olympediaorg | CC0 |
 | Paris 2024 competition venues (data.gouv.fr), venue coordinates only | https://www.data.gouv.fr/datasets/paris-2024-sites-de-competition | Licence Ouverte 2.0 |
+| Gracenote Virtual Medal Table, July 2024 (30 predicted totals, used only for comparison) | https://www.nielsen.com/news-center/2024/virtual-medal-table-forecast/ | Published figures, quoted with attribution |
 
 Raw files are stored in `data/raw/paris2024/` and `data/raw/history/`. `data/venue_coords.csv` holds the coordinates of the 35 competition venues, matched by site code (nearby sites of one venue are averaged). Processed files are in `data/processed/` and are cleaned and aggregated from these sources. The raw Paris 2024 files, and the parts derived from them, are shared under CC BY-NC-SA 4.0 for non-commercial use.
 
@@ -24,9 +30,6 @@ Raw files are stored in `data/raw/paris2024/` and `data/raw/history/`. `data/ven
     python -m src.data             # builds data/processed/
     python -m pytest               # data checks
     python -m src.artifacts        # logs raw and processed data to W&B
-
-## Experiment tracking
-W&B project: https://wandb.ai/chahdbel-projects/olympic-forecast
 
 ## Train the models
     python -m src.train compare                   # baselines and four models on 2016 and 2020
@@ -38,13 +41,15 @@ One row is a (year, NOC, sport) with at least one athlete entered, 1996-2024. Fe
 
 ## Forecast LA 2028
     python -m src.simulate             # 10,000 simulated Games, saved in data/processed/
-    python -m src.backtest             # past Games predictions for the Time Machine
+    python -m src.backtest             # past Games predictions and 2024 ranges
 
 Each (country, sport) has a chance of at least one medal and an expected count; totals are scaled to the medals available in each sport. A shared random effect per country widens the ranges; its size was chosen so the 80% range covers about 80% of medal-winning countries in 2016 and 2020. Assumptions: 2024 athletes, 2024 events plus the LA 2028 additions for athletics, swimming, boxing, archery, golf, artistic gymnastics, table tennis and sport climbing ([IOC](https://www.olympics.com/ioc/news/la28-event-programme-marks-strong-commitment-towards-innovation-and-gender-equality)). Sports with no 2024 entry are not forecast.
 
 Why last Games' athletes: in a backtest on 2012, 2016 and 2020 it gave a lower country MAE (1.34) than averaging the last 2 (1.36), last 3 (1.40) or all editions since 1996 (1.43). France hosted in 2024, so its forecast may still be too high. Explanations are SHAP values from LightGBM.
 
 ## Extra views
+- **About the model**: comparison with simple rules and with Gracenote on 2024, calibration, range coverage, largest errors, limits and version.
+- **Possible breakthroughs** (Forecast tab): the best LA 2028 chances among country and sport pairs with no medal at Paris 2024.
 - **Results**: Paris 2024 rounds and head-to-head matches, following the sidebar filters.
 - **Spotlight & Duel**: Algeria's history and LA 2028 chances, and a side by side comparison of two countries.
 - **Time Machine**: what the model predicted for 2016, 2020 (validation) and 2024 (test), with over and under-performers. Rebuild with `python -m src.backtest` after changing the model.

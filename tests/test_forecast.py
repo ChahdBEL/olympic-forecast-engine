@@ -35,7 +35,8 @@ def test_invalid_inputs_are_rejected():
 
 def test_tab_updates_for_filters():
     for nocs, sports in [(None, None), (["ALG"], None), (["ALG"], ["Judo"]), (["ZZZ"], None)]:
-        figure, table = forecast.update(nocs, sports)
+        figure, table, rising = forecast.update(nocs, sports)
         assert figure is not None
         assert len(table) <= 100
+        assert len(rising) <= 10
     assert "No forecast" in forecast.run_prediction("ALG", "Chess", *([1] * 7), False)[0]

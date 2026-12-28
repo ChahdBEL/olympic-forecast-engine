@@ -56,6 +56,7 @@ button[data-icon="schedule"] { --icon: url("gradio_api/file=assets/icons/schedul
 button[data-icon="results"] { --icon: url("gradio_api/file=assets/icons/results.svg"); }
 button[data-icon="duel"] { --icon: url("gradio_api/file=assets/icons/duel.svg"); }
 button[data-icon="time"] { --icon: url("gradio_api/file=assets/icons/time.svg"); }
+button[data-icon="about"] { --icon: url("gradio_api/file=assets/icons/about.svg"); }
 
 .gradio-container button { transition: background-color .15s, transform .1s; }
 .gradio-container button:active { transform: translateY(1px); }
@@ -106,3 +107,4 @@ button[data-icon="time"] { --icon: url("gradio_api/file=assets/icons/time.svg");
 .gradio-container .tab-wrapper button[data-icon="results"] { order: 6; }
 .gradio-container .tab-wrapper button[data-icon="duel"] { order: 7; }
 .gradio-container .tab-wrapper button[data-icon="time"] { order: 8; }
+.gradio-container .tab-wrapper button[data-icon="about"] { order: 9; }

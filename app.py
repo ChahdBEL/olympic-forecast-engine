@@ -5,7 +5,7 @@ import gradio as gr
 
 from src import theme
 from src.filters import MEDAL_TYPES, country_choices, filter_data, sport_choices
-from src.tabs import athletes, download, forecast, overview, results, schedule, spotlight, timemachine, world
+from src.tabs import about, athletes, download, forecast, overview, results, schedule, spotlight, timemachine, world
 
 LANES = "".join(
     f"<path d='M{x} 160C{x} {160 - (320 - x) * .62:.0f} {x + (320 - x) * .42:.0f} {160 - (320 - x) * .62 - 22:.0f} 320 {x * .46 - 10:.0f}'/>"
@@ -90,6 +90,9 @@ with gr.Blocks(title="Olympic Forecast Engine") as demo:
         with gr.Tab("Time Machine"):
             gr.Markdown("## Time Machine\nHow close would the model have been at past Games?")
             year, time_outputs = timemachine.build()
+        with gr.Tab("About the model"):
+            gr.Markdown("## About the model\nHow good is the forecast, and where does it fail?")
+            about.build()
     to_forecast.click(lambda: gr.Tabs(selected="forecast"), None, tabs)
 
     filters = [country, sport, medal]
