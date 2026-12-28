@@ -52,7 +52,7 @@ def change_day(nocs, sports, medal_types, day):
     return schedule.timeline(filter_data(nocs, sports, medal_types).sessions, day)
 
 
-with gr.Blocks(title="Olympic Forecast Engine") as demo:
+with gr.Blocks(title="Olympic Forecast Engine", delete_cache=(3600, 3600)) as demo:
     with gr.Sidebar(width=264):
         gr.Markdown("### Filters")
         country = gr.Dropdown(country_choices(), value=[], multiselect=True, label="Country (NOC)")

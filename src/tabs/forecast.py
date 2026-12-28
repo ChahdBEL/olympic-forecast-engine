@@ -7,7 +7,7 @@ import plotly.express as px
 
 from src.data import ROOT, load
 from src.filters import country_choices
-from src.monitoring import log_feedback, log_prediction
+from src.monitoring import limiter, log_feedback, log_prediction
 from src.predict import DROPPED_SPORTS, NEW_SPORTS, bundle, inputs_for, predict
 from src.theme import STONE, TRACK_MID
 from src.tabs.overview import empty_figure, style
@@ -149,7 +149,8 @@ def result_html(noc, sport, result):
         f"<p class='lead'>{result['probability']:.0%} chance of at least one medal</p>"
         f"<p>About <b>{result['expected']:.2f}</b> medals expected, likely between {result['low']} and "
         f"{result['high']} (80% range).</p>{warnings}{listed(True)}{listed(False)}"
-        f"<p class='note'>The model is {result['confidence']:.0%} sure of its yes or no answer. "
+        f"<p class='note'>Confidence in the more likely outcome, medal or no medal: {result['confidence']:.0%}. "
+        "See About the model for how these chances matched 2024. "
         "These factors describe how the model behaves. They do not prove cause and effect.</p></div>"
     )
 
@@ -161,7 +162,7 @@ def run_prediction(noc, sport, *numbers):
         result, message = predict(noc, sport, values), None
     except ValueError as error:
         result, message = None, f"<p><b>{escape(str(error))}</b></p>"
-    record = log_prediction(noc, sport, values, result, (time.perf_counter() - start) * 1000)
+    record = log_prediction(noc, sport, values, result, (time.perf_counter() - start) * 1000, limiter.allow())
     if result is None:
         return message, None, gr.update(visible=False), ""
     return result_html(str(noc).upper(), str(sport), result), record, gr.update(visible=True), ""
@@ -170,8 +171,8 @@ def run_prediction(noc, sport, *numbers):
 def rate(record, vote):
     if record is None:
         return None, gr.update(visible=False), ""
-    sent = log_feedback(record, vote)
-    note = "Thanks, your feedback was recorded." if sent else "Thanks. Feedback logging is not available right now."
+    sent = limiter.allow() and log_feedback(record, vote)
+    note = "Thanks for your feedback." if sent else "Thanks. Feedback logging is not available right now."
     return None, gr.update(visible=False), note
 
 

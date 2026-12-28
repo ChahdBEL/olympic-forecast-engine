@@ -108,3 +108,4 @@ button[data-icon="about"] { --icon: url("gradio_api/file=assets/icons/about.svg"
 .gradio-container .tab-wrapper button[data-icon="duel"] { order: 7; }
 .gradio-container .tab-wrapper button[data-icon="time"] { order: 8; }
 .gradio-container .tab-wrapper button[data-icon="about"] { order: 9; }
+.gradio-container .maplibregl-ctrl-attrib-inner a { text-decoration: underline !important; }

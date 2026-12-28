@@ -30,6 +30,10 @@ LABELS = {
     "next_host": "hosting the following Games", "sport": "the sport itself",
 }
 SIMULATIONS = 10000
+LIMITS = {
+    "athletes": 500, "delegation": 1500, "events": 100, "medals_prev1": 200, "medals_prev2": 200,
+    "medals_prev3": 200, "gold_prev1": 200,
+}
 
 
 @lru_cache(maxsize=1)
@@ -175,8 +179,11 @@ def predict(noc, sport, values, seed=42):
     if sport not in bundle()["sports"] or sport in DROPPED_SPORTS:
         raise ValueError(f"No forecast for '{sport}': the model has no history for it in the LA 2028 programme.")
     numbers = [values[name] for name in values if name != "host"]
-    if any(number is None or number < 0 for number in numbers):
+    if any(number is None or not np.isfinite(number) or number < 0 for number in numbers):
         raise ValueError("All numbers must be filled in and cannot be negative.")
+    for name, limit in LIMITS.items():
+        if values[name] > limit:
+            raise ValueError(f"{LABELS.get(name, name).capitalize()}: the largest value accepted is {limit}.")
     if values["events"] < 1:
         raise ValueError("The sport needs at least one event.")
     if values["athletes"] < 1:

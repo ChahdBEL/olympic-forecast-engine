@@ -45,7 +45,7 @@ One row is a (year, NOC, sport) with at least one athlete entered, 1996-2024. Fe
 
 Each (country, sport) has a chance of at least one medal and an expected count; totals are scaled to the medals available in each sport. A shared random effect per country widens the ranges; its size was chosen so the 80% range covers about 80% of medal-winning countries in 2016 and 2020. Assumptions: 2024 athletes, 2024 events plus the LA 2028 additions for athletics, swimming, boxing, archery, golf, artistic gymnastics, table tennis and sport climbing ([IOC](https://www.olympics.com/ioc/news/la28-event-programme-marks-strong-commitment-towards-innovation-and-gender-equality)). Sports with no 2024 entry are not forecast.
 
-Why last Games' athletes: in a backtest on 2012, 2016 and 2020 it gave a lower country MAE (1.34) than averaging the last 2 (1.36), last 3 (1.40) or all editions since 1996 (1.43). France hosted in 2024, so its forecast may still be too high. Explanations are SHAP values from LightGBM.
+Why last Games' athletes (`python -m src.delegation`): in a backtest on 2012, 2016 and 2020 it gave a lower country MAE (1.34) than averaging the last 2 (1.36), last 3 (1.40) or all editions since 1996 (1.43). France hosted in 2024, so its forecast may still be too high. Explanations are SHAP values from LightGBM.
 
 ## Extra views
 - **About the model**: comparison with simple rules and with Gracenote on 2024, calibration, range coverage, largest errors, limits and version.
@@ -60,6 +60,8 @@ Each prediction in the app is logged to W&B: inputs, result, latency, model vers
 
     python -m src.traffic --count 100              # labelled test queries like normal use
     python -m src.traffic --count 100 --shifted    # very large teams, to show that drift is detected
+
+Only known country codes and sports are logged (anything else becomes `OTHER`), and the app sends at most 30 predictions or ratings per minute.
 
 PSI above 0.25 is a common rule of thumb for a large shift. Small samples make PSI noisy.
 

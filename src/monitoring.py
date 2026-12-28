@@ -4,19 +4,22 @@ import netrc
 import os
 import queue
 import threading
+import time
 import uuid
 from collections import deque
 from datetime import datetime, timezone
 from pathlib import Path
 
 import numpy as np
+import pandas as pd
 
 from src.artifacts import PROJECT
-from src.data import load
+from src.data import ROOT, load
 from src.features import model_table
-from src.predict import MODEL_FILE
+from src.predict import MODEL_FILE, bundle
 
-MODEL_ARTIFACT = "medal-model:v0"
+MODEL_NAME = "medal-model"
+LOGS_PER_MINUTE = 30
 INPUTS = ["athletes", "delegation", "events", "medals_prev1", "medals_prev2", "medals_prev3", "gold_prev1", "host"]
 PREDICTION_COLUMNS = ["time", "id", "source", "noc", "sport"] + INPUTS + [
     "probability", "expected", "latency_ms", "model_version", "status"]
@@ -39,7 +42,38 @@ def traffic_source():
 def model_version():
     if not MODEL_FILE.exists():
         return "missing"
-    return f"{MODEL_ARTIFACT}+{hashlib.sha256(MODEL_FILE.read_bytes()).hexdigest()[:8]}"
+    return f"{MODEL_NAME}+{hashlib.sha256(MODEL_FILE.read_bytes()).hexdigest()[:8]}"
+
+
+def known_noc(noc):
+    code = str(noc or "").strip().upper()
+    codes = set(pd.read_csv(ROOT / "data" / "noc_countries.csv")["noc"]) | set(load("panel")["noc"])
+    return code if code in codes else "OTHER"
+
+
+def known_sport(sport):
+    name = str(sport or "").strip()
+    return name if name in bundle()["sports"] else "OTHER"
+
+
+class RateLimit:
+    def __init__(self, limit, seconds):
+        self.limit, self.seconds = limit, seconds
+        self.times = deque()
+        self.lock = threading.Lock()
+
+    def allow(self, now=None):
+        now = time.monotonic() if now is None else now
+        with self.lock:
+            while self.times and now - self.times[0] >= self.seconds:
+                self.times.popleft()
+            if len(self.times) >= self.limit:
+                return False
+            self.times.append(now)
+            return True
+
+
+limiter = RateLimit(LOGS_PER_MINUTE, 60)
 
 
 def has_credentials():
@@ -166,17 +200,18 @@ def now():
     return datetime.now(timezone.utc).isoformat(timespec="seconds")
 
 
-def log_prediction(noc, sport, values, result, latency_ms):
+def log_prediction(noc, sport, values, result, latency_ms, send=True):
     record = {
         "time": now(), "id": uuid.uuid4().hex[:12], "source": traffic_source(),
-        "noc": str(noc or "")[:40], "sport": str(sport or "")[:60],
+        "noc": known_noc(noc), "sport": known_sport(sport),
         **{name: None if values.get(name) is None else float(values[name]) for name in INPUTS},
         "probability": result["probability"] if result else None,
         "expected": result["expected"] if result else None,
         "latency_ms": round(latency_ms, 1), "model_version": model_version(),
         "status": "ok" if result else "error",
     }
-    monitor.send("prediction", record)
+    if send:
+        monitor.send("prediction", record)
     return record
 
 

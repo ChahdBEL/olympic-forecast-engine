@@ -1,4 +1,6 @@
+import shutil
 import tempfile
+import time
 from pathlib import Path
 
 import gradio as gr
@@ -7,9 +9,20 @@ from src.data import ROOT
 from src.filters import filter_data
 from src.tabs.forecast import display, medal_table
 
+EXPORTS = Path(tempfile.gettempdir()) / "olympic-exports"
+KEEP_SECONDS = 3600
+
+
+def new_folder():
+    EXPORTS.mkdir(exist_ok=True)
+    for folder in EXPORTS.iterdir():
+        if time.time() - folder.stat().st_mtime > KEEP_SECONDS:
+            shutil.rmtree(folder, ignore_errors=True)
+    return Path(tempfile.mkdtemp(dir=EXPORTS))
+
 
 def export(nocs, sports, medal_types):
-    folder = Path(tempfile.mkdtemp())
+    folder = new_folder()
     medals = folder / "paris2024_medals.csv"
     filter_data(nocs, sports, medal_types).medals.to_csv(medals, index=False)
     forecast = folder / "la2028_forecast.csv"
