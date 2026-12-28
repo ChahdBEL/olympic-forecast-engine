@@ -62,7 +62,7 @@ def chart(table, sports):
         top["minus"] = (top["expected"] - top["low"]).clip(lower=0)
         figure = px.scatter(top, x="expected", y="noc", error_x="plus", error_x_minus="minus",
                         hover_data={"Country": True, "plus": False, "minus": False},
-                        labels={"expected": "Medals (dot: expected, line: 80% range)", "noc": ""})
+                        labels={"expected": "Medals (80% range)", "noc": ""})
         figure.update_traces(marker={"size": 11, "color": TRACK_MID}, error_x={"color": STONE, "thickness": 4, "width": 0})
     figure.update_yaxes(autorange="reversed")
     figure.update_layout(height=520)

@@ -83,9 +83,12 @@ button[data-icon="time"] { --icon: url("gradio_api/file=assets/icons/time.svg");
 .gradio-container .tab-wrapper :is([role="tablist"], .overflow-dropdown) button { width: auto; margin: 0; flex: 0 0 auto; }
 @media (hover: none) { .js-plotly-plot .modebar { display: none; } }
 @media (max-width: 768px) {
-  .gradio-container .fit :is(th, td, th *, td *) { min-width: 0 !important; font-size: .74rem; padding-inline: 2px; white-space: normal; overflow-wrap: anywhere; }
-  .gradio-container .fit table { table-layout: fixed; width: 100% !important; min-width: 0 !important; }
-  .gradio-container .swipe::before { content: "Swipe the table sideways to see all columns."; font-size: .85rem; color: var(--body-text-color-subdued); }
+  .fit th, .fit td { width: auto !important; min-width: 0 !important; max-width: none !important; font-size: .7rem; padding-inline: 2px; }
+  .fit th:first-child, .fit td:first-child { width: 31% !important; }
+  .fit th *, .fit td *, .fit .body-cell * { font-family: var(--font) !important; font-size: .7rem; padding-inline: 1px !important; white-space: normal; text-overflow: clip; }
+  .fit .body-cell .cell-wrap { padding-inline: 3px !important; }
+  .fit table { table-layout: fixed; width: 100% !important; min-width: 0 !important; }
+  .swipe::before { content: "Swipe the table sideways to see all columns."; font-size: .85rem; color: var(--body-text-color-subdued); }
 }
 .chips { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 0; }
 .chip { border: 1px solid var(--border-color-primary); border-radius: 4px; padding: 2px 8px; font-weight: 600; }
