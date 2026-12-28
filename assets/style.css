@@ -95,3 +95,11 @@ button[data-icon="time"] { --icon: url("gradio_api/file=assets/icons/time.svg");
 .masthead h1 { font-size: clamp(1.4rem, 3vw, 2.2rem); }
 .masthead p { margin-top: 6px; }
 @media (max-width: 768px) { .masthead { padding: 14px 16px; } .masthead p { font-size: .88rem; line-height: 1.4; } }
+.gradio-container .tab-wrapper button[data-icon="overview"] { order: 1; }
+.gradio-container .tab-wrapper button[data-icon="forecast"] { order: 2; }
+.gradio-container .tab-wrapper button[data-icon="world"] { order: 3; }
+.gradio-container .tab-wrapper button[data-icon="athletes"] { order: 4; }
+.gradio-container .tab-wrapper button[data-icon="schedule"] { order: 5; }
+.gradio-container .tab-wrapper button[data-icon="results"] { order: 6; }
+.gradio-container .tab-wrapper button[data-icon="duel"] { order: 7; }
+.gradio-container .tab-wrapper button[data-icon="time"] { order: 8; }
